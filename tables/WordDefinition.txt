@@ -565,7 +565,7 @@
 379@3@nu %@n@«command», military forces -ed.@@
 380@1@@2n@K is an «officer» of military group F.@@K-F
 381@1@@2n@B is a «squadron» of F.@@B-F
-382@1@@ms@«greater than or equal to» ( ), inequality oper., math.@@
+382@1@@ms@«greater than or equal to» (≥), inequality oper., math.@@
 383@1@@2a@G is more «militaristic» than J.@@G-J
 383@2@@n@a «militarist», one who is -ic.@@
 384@1@@2n@B is a military «company»/«company of soldiers» in military force F.@@B-F
@@ -3894,7 +3894,7 @@
 2108@2@@n@a «truth», an empirical truth under rules ....@@
 2108@3@lopu %@n@«truth», empirical, mass term.@@
 2108@4@pu %@n@a «truth», empirical, a property.@@
-2109@1@@2n@B is 10E 15th «quantity» of F. (ISV «femto»).@@B-F
+2109@1@@2n@B is 10E-15th «quantity» of F. (ISV «femto»).@@B-F
 2110@1@@af@a combining form of {fe}, «five».@@
 2111@1@@2n@B is a «quintet»/«pentad»/«five member» subset of set F, a cardinal predicate; e.g. {Da fera lea golfu} -- X is a fivesome at golf/of golfers.@@
 2112@1@@2n@C measures five «cents», 5/100ths of monetary unit F.@@C-F
@@ -4268,7 +4268,7 @@
 2292@1@@2n@B is a «flower» of F.@@B-F
 2292@2@@a@«floral», pert. to flowers.@@
 2293@1@@af@a combining form of {fluro}, «fluorine».@@
-2294@1@@1@B is some «fluorine», element 8 (Fl).@@B-
+2294@1@@1@B is some «fluorine», element 9 (F).@@B-
 2295@1@@a@«four» (4), in math. expressions.@@
 2295@2@@af@the «digit four» (4), as in {fofeso} (456).@@
 2295@3@@l@«four» (4) (of), a description quantifier. E.g. {Fo le fumna pa merji} -- (Some) Four of the women were married; {Fo fumna pa hijra} -- (Some) Four women were here independently. Cf., {focu}.@@
@@ -5280,7 +5280,7 @@
 2822@1@@1n@B measures C in «gallon»(s), a unit of liquid volume more or less than 4 liters, depending on location. Specify {merko} or {gleco}.@@B-C
 2822@2@@n@n «gallons», something measuring n .... E.g. {Vedma dio mi fe galno je gasoline} -- Sell to me five gallons of gasoline.@@
 2822@3@gleco %@2n@... measure(s) ... in Imperial «gallon»(s) (80 Imperial Fl. oz.), default 1.@@
-2822@4@merko %@2n@... measure(s) ... in US «gallon»(s) (64 US Fl. oz.), default 1.@@
+2822@4@merko %@2n@... measure(s) ... in US «gallon»(s) (128 US Fl. oz.), default 1.@@
 2823@1@@2n@B is a «department»/«faculty»/«division»/«branch»/«section» of organization F.@@B-F
 2824@1@@2n@K is a «role»/«position» in (organization) F.@@K-F
 2825@1@@1@B is a «gamete», a sexual reproductive cell.@@B-
@@ -6497,7 +6497,7 @@
 3435@1@@1v@K «cackle».@@K-
 3435@2@po %@n@a «cackle».@@
 3436@1@@af@a combining form of {hedro}, «hedron».@@
-3437@1@@2n@B is 10E 18th «quantity» of F. (ISV atto).@@B-F
+3437@1@@2n@B is 10E-18th «quantity» of F. (ISV atto).@@B-F
 3438@1@@af@a combining form of {herfa}, «hair».@@
 3439@1@@2n@B is a «plant»/«herb», an instance of vegetation of habitat S.@@B-S
 3439@2@@a@«vegetative»/«vegetal»/«vegetable», pert. to plants in general.@@
@@ -10101,7 +10101,7 @@
 5404@1@@af@a combining form of {mikti}, «millionth».@@
 5405@1@@1a@B is «microcephalic»/«microcephalous», small headed.@@B-
 5406@1@@2v@F is a «mixture» of ingredients B. (pl.).@@F-B
-5407@1@@2n@B is a «millionth» part of F, (10E 6) international prefix.@@B-F
+5407@1@@2n@B is a «millionth» part of F, (10E-6) international prefix.@@B-F
 5408@1@@af@a combining form of {milti}, «thousanth».@@
 5409@1@@2a@B is «gentle»/«mild» to/with D.@@B-D
 5409@2@lopu %@n@«mildness»/«gentleness», mass term of properties.@@
@@ -10114,7 +10114,7 @@
 5412@2@po %@n@an instance of «trembling».@@
 5413@1@@2n@F is a «meal» composed of food/ s B.@@F-B
 5414@1@@2n@B measures C in «milligram»(s), default 1.@@B-C
-5415@1@@2n@B is a «thousandth» part of F, (10E 3) international prefix.@@B-F
+5415@1@@2n@B is a «thousandth» part of F, (10E-3) international prefix.@@B-F
 5416@1@@2n@B measures C «milliliter»(s) in volume, default 1.@@B-C
 5417@1@@af@a combining form of {minmi}, «minimum».@@
 5418@1@@2n@B is a «particle» of F.@@B-F
@@ -10741,7 +10741,7 @@
 5756@1@@1n@B is some «knitted material»/«knitwear».@@B-
 5757@1@@3v@K «knit» P from S.@@K-PS
 5758@1@@3v@K «tie»/join S to D by a knot.@@K-SD
-5759@1@@2n@B is a «billionth»(US)/«thousand millionth»(UK) part of F, (10E 9) international prefix.@@B-F
+5759@1@@2n@B is a «billionth»(US)/«thousand millionth»(UK) part of F, (10E-9) international prefix.@@B-F
 5760@1@@av@«now»/«next», sign of new topic/paragraph, a discourse op. before sents.@@
 5761@1@@1a@B is «contemporary»/«current», existing at the present time.@@B-
 5762@1@@av@«ago», as in '2 days ago', for ' ... ago'.@@
@@ -12516,8 +12516,8 @@
 6676@6@po nu %@n@a «partisanship», being a partisan.@@
 6677@1@@3n@B is a «punctuation mark» of form N for purpose P.@@B-NP
 6678@1@@2n@B measure(s) C in «pint»(s), default 1. Specify {gleco} or {merko}.@@B-C
-6678@2@gleco %@2n@measure(s) ... in Imperial «pint»(s) (10 Imperial Fl. oz.), default 1.@@
-6678@3@merko %@2n@measure(s) ... in US «pint»(s) (8 US Fl. oz.), default 1.@@
+6678@2@gleco %@2n@measure(s) ... in Imperial «pint»(s) (20 Imperial Fl. oz.), default 1.@@
+6678@3@merko %@2n@measure(s) ... in US «pint»(s) (16 US Fl. oz.), default 1.@@
 6679@1@@af@a combining form of {pasko}, «before».@@
 6680@1@@3v@K learn B before learning B («learn before»).@@K-BB
 6681@1@@2v@K «forecast»/«foretell»/«prophesy»/«predict» V.@@K-V
@@ -13042,7 +13042,7 @@
 6953@1@@3v@K «harry» D for reason/goal P.@@K-DP
 6953@2@@n@«harrier» (of ...), one who -ies.@@
 6954@1@@af@a combining form of {pikti}, «trillionth».@@
-6955@1@@2n@B is a «trillionth»(US)/«billionth»(UK) part of F, (10E 12) international prefix.@@B-F
+6955@1@@2n@B is a «trillionth»(US)/«billionth»(UK) part of F, (10E-12) international prefix.@@B-F
 6956@1@@af@a combining form of {pilno}, «plain».@@
 6957@1@@1n@V is a «slap»/«smack»/«blow» made with an open hand or flat object.@@V-
 6958@1@@2n@B is a «fin»/«flipper» of creature F.@@B-F
@@ -13117,7 +13117,7 @@
 7006@2@@a@«pacifistic», of creeds.@@
 7006@3@lo %@n@«pacifism», general term.@@
 7007@1@@2n@F is 2E50 fold «quantity» of B (ISV pebi).@@F-B
-7008@1@@2n@F is a 10E15 fold «quantity» of B (international prefix tera).@@F-B
+7008@1@@2n@F is a 10E15 fold «quantity» of B (international prefix peta).@@F-B
 7009@1@lao %@na@a «Pithecanthropus», an extinct man ape the order of seals, walruses etc.@@
 7010@1@@3n@B is a «pithecoid», an ape like creature of type/genus F from S.@@B-FS
 7010@2@@a@«pithecoid», pert. to -s.@@
@@ -13437,7 +13437,7 @@
 7171@5@nu %@a@«producible», conv. of produce.@@
 7171@6@nu %@n@a «product», any produced thing.@@
 7171@7@po %@n@a «production»/«generation», an act/process of -ing.@@
-7172@1@@1n@B is some «promethium», element 61 (Pr).@@B-
+7172@1@@1n@B is some «promethium», element 61 (Pm).@@B-
 7173@1@@1n@B is some «propane», a combustible gas.@@B-
 7174@1@@1n@B is a science of «economics».@@B-
 7174@2@@a@«economical», pert. to economics.@@
@@ -18277,7 +18277,7 @@
 9823@1@@1n@B is a «zebra», non specific term.@@B-
 9824@1@@l@«z», Latin lower case letter, one of a pool of symbols.@@
 9825@1@@l@«zeta», Greek lower case letter, one of a pool of symbols.@@
-9826@1@@2n@B is the 10E 21st «quantity» of F (ISV zepto).@@B-F
+9826@1@@2n@B is the 10E-21st «quantity» of F (ISV zepto).@@B-F
 9827@1@@2n@F is 10E21 fold «quantity» of B (ISV zetta).@@F-B
 9828@1@-zi@af@the mark of «Greek» lower case vowel names as in {azi}/{ezi}/{izi}/etc.@@
 9828@2@-zi@af@the point like interval space time suffix, as in {fazi} -- 'right away'.@@
