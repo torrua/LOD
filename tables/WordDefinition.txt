@@ -502,7 +502,7 @@
 333@1@@l@«beta», Greek lower case letter, one of a pool of symbols.@@
 334@1@@af@a combining form of {berti}, «carry».@@
 335@1@@1n@B is a «Moor», one of a North African people.@@B-
-336@1@@1@V is «Moorish» culture, of a North African people.@@V-
+336@1@@1n@V is «Moorish» culture, of a North African people.@@V-
 337@1@@1n@B is a «ewe», a female sheep.@@B-
 338@1@@1a@B is «ovine»/«sheepish», like a sheep.@@B-
 339@1@@1n@B is a «lamb», an infant sheep.@@B-
@@ -1023,7 +1023,7 @@
 621@5@pu %@n@a «brownness», a specific property.@@
 622@1@@1n@B is a «bronchus», a main branch of the windpipe.@@B-
 622@2@@a@«bronchial», pert. to bronchi.@@
-623@1@@1@D is «bronchopneumonic», has «bronchopneumonia».@@D-
+623@1@@1a@D is «bronchopneumonic», has «bronchopneumonia».@@D-
 623@2@lopo %@n@«bronchopneumonia», collective term.@@
 624@1@@1n@V is a «breaker»/breaking «wave».@@V-
 625@1@@af@a combining form of {brudi}, «brother».@@
@@ -2480,7 +2480,7 @@
 1395@4@po %@n@a «preference», a state of -ing.@@
 1396@1@@3n@B is worth C «dollar»(s) of country S, default one local $.@@B-CS
 1396@2@lo %@n@(the) «dollar» ($), the mass of all dollars.@@
-1397@1@@2@B has an atomic mass of C «dalton»(s), default 1.@@B-C
+1397@1@@2n@B has an atomic mass of C «dalton»(s), default 1.@@B-C
 1398@1@@af@a combining form of {damni}, «down».@@
 1399@1@@1v@K «droop»/«sag».@@K-
 1400@1@@2v@K «despise»/«disdain»/have «contempt for»/«scorn for» D.@@K-D
@@ -2710,7 +2710,7 @@
 1523@1@@4v@K «travel toward» D from S via V.@@K-DSV
 1524@1@@af@a combining form of {disri}, «decide».@@
 1525@1@@3a@K is «weak willed» about V in circumstances N.@@K-VN
-1526@1@@1@K is «decisive», one good at deciding.@@K-
+1526@1@@1a@K is «decisive», one good at deciding.@@K-
 1527@1@@3a@K is «strong willed» about V in circumstances N.@@K-VN
 1528@1@@3n@B is an «office» (room) occupied by K in (organization) S.@@B-KS
 1528@2@nu %@n@an «office worker».@@
@@ -3339,13 +3339,13 @@
 1828@1@@1v@D suffers from «encephalitis», an inflammation of the brain.@@D-
 1828@2@@a@«encephalitic», pert. to encephalitis.@@
 1828@3@lo %@n@«encephalitis», collective term for the condition.@@
-1829@1@@1@N is «endocrine», secreting internally.@@N-
+1829@1@@1a@N is «endocrine», secreting internally.@@N-
 1830@1@@1a@N is «endothermic», absorbing heat.@@N-
 1830@2@lopo %@n@«endothermy», the state of heat absorption.@@
 1831@1@@c@«both» ... and not ..., one word between terms.@@
 1831@2@@c@«and»/«but»+not, between terms, negative conjunction.@@
 1831@3@@pp@«except».@@
-1832@1@@1@C is some «entropy», a measure of unavailable energy.@@C-
+1832@1@@1n@C is some «entropy», a measure of unavailable energy.@@C-
 1832@2@le zo %@n@«entropy», the measured quantity.@@
 1833@1@@1n@B is an «enzyme», a biological catalyst.@@B-
 1833@2@@a@«enzymatic», pert. to enzymes.@@
@@ -3371,7 +3371,7 @@
 1848@1@@1a@B is a «European» place/territory, a region inhabited by Europeans.@@B-
 1849@1@@1n@B is a «European» person.@@B-
 1850@1@@1a@B is of «European»/«Caucasian» extraction.@@B-
-1851@1@@1@N is a «European» culture.@@N-
+1851@1@@1n@N is a «European» culture.@@N-
 1852@1@@l@«epsilon», Greek lower case letter, one of a pool of symbols.@@
 1853@1@@c@«after», conjunction before clauses.@@
 1853@2@@pp@«after», operator before event terms.@@
@@ -3698,7 +3698,7 @@
 1997@3@lo %@n@the «country», mass term.@@
 1997@4@pu %@n@«fertility», prop. of farmland. (I'm not sure about this).@@
 1998@1@@2a@G is more «rural»/«rustic» than J, like farm land.@@G-J
-1999@1@@2@N has a measure of C in «degree»(s) Fahrenheit, default 1.@@N-C
+1999@1@@2n@N has a measure of C in «degree»(s) Fahrenheit, default 1.@@N-C
 1999@2@Da % lio 50@ph@It has a «temperature» of 50°F.@@
 2000@1@@a@B is a «farm animal»/«domestic animal» of D.@@B-D
 2001@1@@1n@B is a «stable».@@B-
@@ -4988,11 +4988,11 @@
 2693@6@no %@a@«unfree», not free to ..., neg. of free.@@
 2693@7@po %@n@a «freedom»/«liberty», a spec. state of being free.@@
 2693@8@pu %@n@a «liberty»/«freedom», a spec. property.@@
-2694@1@@1@F are «African» language(s).@@F-
+2694@1@@1n@F are «African» language(s).@@F-
 2695@1@@1a@B is an «African» place/territory, a region inhabited by Africans.@@B-
-2696@1@@1@B are «African» person(s).@@B-
-2697@1@@1@N are «African» culture(s).@@N-
-2698@1@@1@N is of «African» extraction.@@N-
+2696@1@@1n@B are «African» person(s).@@B-
+2697@1@@1n@N are «African» culture(s).@@N-
+2698@1@@1a@N is of «African» extraction.@@N-
 2699@1@@af@a combining form of {forli}, «strong».@@
 2700@1@@af@a combining form of {fruta}, «fruit».@@
 2701@1@@2n@B is a «stone»/«pit» from fruit F (for large stones as in peaches, mangoes, cherries).@@B-F
@@ -5456,7 +5456,7 @@
 2904@1@@2n@N is a/the «post»/«office»/«duty»/«position» of official B.@@N-B
 2904@2@@a@«official», pert. to official duties.@@
 2905@1@@af@a combining form of {gasno}, «anus».@@
-2906@1@@1@B is «gasoline».@@B-
+2906@1@@1n@B is «gasoline».@@B-
 2907@1@@2n@B is an/the «anus»/«arse»/«ass» (Am.) of F.@@B-F
 2907@2@@a@«anal», pert. to anuses.@@
 2908@1@@1n@B is a piece of «steel».@@B-
@@ -5500,7 +5500,7 @@
 2930@1@@2v@K «recover»/«regain» B.@@K-B
 2930@2@po %@n@a «recovery», an act of -ing something.@@
 2931@1@@2n@N is a/the (genetic) «constitution» of F.@@N-F
-2932@1@@1@N is a «genotype», a group having the same genes.@@N-
+2932@1@@1n@N is a «genotype», a group having the same genes.@@N-
 2933@1@@2v@K «restore» (to youth) D.@@K-D
 2934@1@@4v@K «revive» D from (condition) N by V, restore consciousness to ... (intentional).@@K-DNV
 2935@1@@2v@B «revive»/«regain consciousness» from (condition) N. (unspecified cause).@@B-N
@@ -6583,7 +6583,7 @@
 3486@3@lo %@n@«Hindi», the mass of such elements.@@
 3487@1@la %@na@«India», the name of the country.@@
 3488@1@@1n@K is a «Hindi speaker», a speaker of the ... language.@@K-
-3489@1@@1@V is «hypodermic»/«subcutaneous», under the skin.@@V-
+3489@1@@1a@V is «hypodermic»/«subcutaneous», under the skin.@@V-
 3490@1@@af@a combining form of {hirti}, «hear».@@
 3491@1@@2v@K «notice»/«remark» (remark) V.@@K-V
 3492@1@@1a@B is «hearing impaired»/«deaf».@@B-
@@ -7348,7 +7348,7 @@
 3927@4@po %@n@a «comparison»/«relation», an act of -ing.@@
 3927@5@pu nu %@n@a «comparability», a spec. property.@@
 3928@1@la %@n@the «Cambrian», a geologic period.@@
-3929@1@@1@B is «Cambrian», pert. to the Cambrian geological age.@@B-
+3929@1@@1a@B is «Cambrian», pert. to the Cambrian geological age.@@B-
 3930@1@@2v@D is/are «refused»/«turned away» from B, (actor unspecified).@@D-B
 3931@1@@3v@V «turn away»/«detour»/«dissuade» D from B, an nonintentional cause, e.g. "The high price dissuaded me from entering".@@V-DB
 3932@1@@3v@K «combat»/«fight» K over/about B.@@K-KB
@@ -8031,7 +8031,7 @@
 4269@1@@3n@N is a «loop» of/in B for P.@@N-BP
 4270@1@@3v@K «close»/«shut» D by/with K, intentional.@@K-DK
 4270@2@po %@n@a «closing»/«shutting», an act of -ing.@@
-4271@1@@2@F ia/are a «clone» of S, individuals derived asexually from a single individual.@@F-S
+4271@1@@2n@F is/are a «clone» of S, individuals derived asexually from a single individual.@@F-S
 4272@1@@3v@K «clone» D by V.@@K-DV
 4273@1@@1n@B is a «safety pin».@@B-
 4274@1@@2n@N is a/the «circuit» of B.@@N-B
@@ -8382,7 +8382,7 @@
 4461@2@nu %@a@«dilated»/«widened»/«broadened»/«enlarged»/«expanded» (by ...).@@
 4461@3@po %@n@an event of «dilation»/«enlargement»/«expansion» (of ...).@@
 4462@1@@3v@K «grin» at D about N.@@K-DN
-4463@1@@1@N is the «Cuban» (language).@@N-
+4463@1@@1n@N is the «Cuban» (language).@@N-
 4464@1@@1a@B is a «Cuban» place/territory, a region inhabited by «Cubans».@@B-
 4465@1@@1n@B is a «Cuban» (person).@@B-
 4466@1@@1n@B is an instance of «Cuban» (culture).@@B-
@@ -9640,7 +9640,7 @@
 5176@3@po %@n@an instance of «metabolism».@@
 5177@1@@1n@B is some «methane», CH4, «marsh gas»/«natural gas».@@B-
 5178@1@@1n@B is some «methylamine», CH3NH2.@@B-
-5179@1@@1@B is «methyl», the CH3 radical.@@B-
+5179@1@@1n@B is «methyl», the CH3 radical.@@B-
 5180@1@@1n@B is a bird of the genus «Metopidius».@@B-
 5181@1@@1n@B is a «horn»/«trumpet»/«bugle»/«brass instrument», any of the brass musical instruments.@@B-
 5182@1@@3v@K «plate» (metal) B on (substrate) D.@@K-BD
@@ -9869,7 +9869,7 @@
 5285@2@fu %@n@«leave», an interval during which one is permitted to be absent.@@
 5285@3@nu %@ph@on «leave», one absent with permission.@@
 5286@1@@2v@D is «deafened» by S.@@D-S
-5287@1@@1@B is «deaf», unable to hear.@@B-
+5287@1@@1a@B is «deaf», unable to hear.@@B-
 5288@1@@1n@B is a «beast», a non human animal.@@B-
 5289@1@@2a@G is more «orange» than J.@@G-J
 5289@2@@n@an «orange», any orange colored thing/object.@@
@@ -9881,7 +9881,7 @@
 5291@2@@a@«chatting», relating to a --.@@
 5291@3@po %@n@a specific «chat»/«chitchat»/«smalltalk».@@
 5292@1@@2v@K «relax» B, make ... relaxed.@@K-B
-5293@1@@1@B is «unemployed»/«idle», not currently gainfully employed.@@B-
+5293@1@@1a@B is «unemployed»/«idle», not currently gainfully employed.@@B-
 5294@1@@1n@B is an «orange» (fruit).@@B-
 5295@1@@2n@B is an «orange blossom» on tree F.@@B-F
 5296@1@@1n@B is an «orange» (citrus) tree.@@B-
@@ -10937,7 +10937,7 @@
 5852@1@@af@a combining form of {nerji}, «energy».@@
 5853@1@@3a@G is (more) «intense»/«energetic» in quality B than J is.@@G-BJ
 5853@2@po %@n@an «intensity», a state of being full of energy.@@
-5854@1@@2@C is the (measured) «intensity» of property B.@@C-B
+5854@1@@2n@C is the (measured) «intensity» of property B.@@C-B
 5855@1@@2n@B is a «fuel», energy providing material of composition S.@@B-S
 5856@1@@af@a combining form of {nemdi}, «enemy».@@
 5857@1@@a@«one» hundred (of) ..., a quantifying operator.@@
@@ -11025,7 +11025,7 @@
 5895@2@nu %@n@an «input» (from ...).@@
 5895@3@po %@n@an inst. of «input» (of ...).@@
 5896@1@@2n@B is a pair of «briefs»/«shorts»/«pants» (U.K.).@@B-K
-5897@1@@2@B «diffuse»/«dissolve» into F.@@B-F
+5897@1@@2v@B «diffuse»/«dissolve» into F.@@B-F
 5897@2@nu %@n@«solvent» of ....@@
 5897@3@po %@n@an instance of «diffusion»/«dissolution» (into ...).@@
 5898@1@@2pp@B is «in»/«inside» F.@@B-F
@@ -11177,7 +11177,7 @@
 5961@1@@1n@B is a «hexadecimal» number, a number in base 16.@@B-
 5961@2@@a@«hexadecimal».@@
 5962@1@@2n@B is a «draft»/rough «copy»/first «copy» of P.@@B-P
-5963@1@@1@B is «tough»/«cohesive», not easily pulled apart.@@B-
+5963@1@@1a@B is «tough»/«cohesive», not easily pulled apart.@@B-
 5964@1@@3v@K «address»/«speak to» D alone about V.@@K-DV
 5965@1@@1n@B is a «dodecahedron».@@B-
 5966@1@@2n@B is a «December» of year F.@@B-F
@@ -11392,7 +11392,7 @@
 6077@1@@2n@B is «free», of no cost to D.@@B-D
 6078@1@@2v@K «meditate» about V, mental activity which shuts out sense input.@@K-V
 6078@2@po %@n@a specific act of «meditation» <thought excluding sense input.>.@@
-6079@1@@1@B is «vacant», as a vacant lot.@@B-
+6079@1@@1a@B is «vacant», as a vacant lot.@@B-
 6080@1@@1n@B is a «void»/«vacuum».@@B-
 6081@1@@2n@B is a «private» «attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murnirtro} -- seaman recruit.@@B-F
 6082@1@@3v@K «empty» B in/on D.@@K-BD
@@ -12264,7 +12264,7 @@
 6534@1@@2n@B is a «sister-in law» of D.@@B-D
 6535@1@@2n@B is a «stepson» of D.@@B-D
 6536@1@@2n@B is a «stepchild» of D.@@B-D
-6537@1@@1@B is «motivated»/«deliberate»/«express».@@B-
+6537@1@@1a@B is «motivated»/«deliberate»/«express».@@B-
 6538@1@@2n@B is a «resolution» to V.@@B-V
 6539@1@@4a@G is be «less than»/«exceeded» by J in amount C in property B.@@G-JCB
 6539@2@@a@«exceeded», less than ... by ... in ..., conv ....@@
@@ -12413,7 +12413,7 @@
 6617@1@@1n@B is an «olive».@@B-
 6618@1@@1n@B is an «olive» tree.@@B-
 6619@1@@l@«O», latin upper case letter, one of a pool of symbols.@@
-6620@1@@2@B measures C in «ounce»(s), 1/16 of an avoirdupois pound.@@B-C
+6620@1@@2n@B measures C in «ounce»(s), 1/16 of an avoirdupois pound.@@B-C
 6621@1@@c@«or», exclusive sense, 'either ... or ... but not both', between terms.@@
 6621@2@@c@«unless», ... means not ..., between terms.@@
 6621@3@@c@or «else», exclusive sense between terms.@@
@@ -12537,8 +12537,8 @@
 6695@1@la %@na@the «Paleozoic», a geological period.@@
 6696@1@@2v@K «step aside» to avoid B.@@K-B
 6697@1@@1n@B is some «palladium», element 46 (Pd).@@B-
-6698@1@@1@B is «paleolithic», pert. to that period.@@B-
-6699@1@@1@B is «paleozoic», pert. to that period.@@B-
+6698@1@@1a@B is «paleolithic», pert. to that period.@@B-
+6699@1@@1a@B is «paleozoic», pert. to that period.@@B-
 6700@1@@2n@V is a «yaw» of angle C. (Left/right longitudinal angle of aircraft's attitude).@@V-C
 6700@2@nu %@n@C is an amount of «yaw».@@
 6701@1@@1n@B is a «palm tree», a tree of the family Palmaceae.@@B-
@@ -12875,7 +12875,7 @@
 6883@1@@2n@B is the «hometown»/«native town» of F.@@B-F
 6884@1@@3n@B is a/the «aunt» of D through parent S.@@B-DS
 6885@1@@1v@K is «pensive»/«thoughtful» and «silent».@@K-
-6886@1@@1@B is «dull»/«stupid»/«slow».@@B-
+6886@1@@1a@B is «dull»/«stupid»/«slow».@@B-
 6887@1@@2v@K «think»/«consider»/«reflect»/«reason»/«contemplate» about V.@@K-V
 6887@2@@a@«thoughtful», reflective about ....@@
 6887@3@@n@a «thinker»/«reasoner», one who -s.@@
@@ -13772,7 +13772,7 @@
 7353@1@@2v@K «juggles» B.@@K-B
 7353@2@@n@a «juggler».@@
 7353@3@po %@n@an instance of «juggling».@@
-7354@1@@2@B «surround»/«encircle» D.@@B-D
+7354@1@@2v@B «surround»/«encircle» D.@@B-D
 7355@1@@2n@V is an «excursion»/«round trip» to D.@@V-D
 7356@1@@af@a combining form of {rande}, «round».@@
 7357@1@@2v@K «look around» at D.@@K-D
@@ -13825,7 +13825,7 @@
 7387@1@@1n@B is an infant «spider»/«arachnid».@@B-
 7388@1@@1n@B is a male «spider»/«arachnid».@@B-
 7389@1@@1n@B is a «spider»/«arachnid», generic term.@@B-
-7390@1@@1@V is «sullen»/«gloomy»/«dour».@@V-
+7390@1@@1a@V is «sullen»/«gloomy»/«dour».@@V-
 7391@1@@af@a combining form of {prali}, «profit».@@
 7392@1@@1n@B is a «business», profit making organization.@@B-
 7393@1@@2a@G is more «capitalistic» than J, pert. to -ists.@@G-J
@@ -14447,7 +14447,7 @@
 7741@1@@1n@B is the «gypsy language».@@B-
 7741@2@nu %@a@relating to the «gypsy language».@@
 7742@1@@1n@B is a «gypsy person».@@B-
-7743@1@@1@B is «gypsy culture».@@B-
+7743@1@@1n@B is «gypsy culture».@@B-
 7744@1@@1n@B is an element/instance of «Latin», the «Roman» language.@@B-
 7744@2@@a@«Latin», pert. to the «Latin» language.@@
 7744@3@lo %@n@«Latin», the mass of such elements.@@
@@ -14726,7 +14726,7 @@
 7901@2@@n@a «philosopher», practical.@@
 7902@1@@1n@K is a «philosopher», theoretic.@@K-
 7903@1@@af@a combining form of {sanse}, «sense».@@
-7904@1@@1@B is «striking», astonishing/surprising the senses.@@B-
+7904@1@@1a@B is «striking», astonishing/surprising the senses.@@B-
 7905@1@@1a@B is «sensual».@@B-
 7905@2@lopu %@n@«sensuality», mass property.@@
 7906@1@@af@a combining form of {salfa}, «sail».@@
@@ -15125,11 +15125,11 @@
 8141@1@@2n@B is some «silica»/«silicon dioxide» from F.@@B-F
 8142@1@@2v@K «waver»/be «indecisive» about V.@@K-V
 8142@2@pu %@n@«indecision», mass property.@@
-8143@1@@1@B is «silurian», pert to the 3rd Paleozoic period.@@B-
+8143@1@@1a@B is «silurian», pert to the 3rd Paleozoic period.@@B-
 8143@2@lo %@n@the «Silurian», 3rd Paleozoic period.@@
 8144@1@@2n@C is a «frequency» at which B vibrates/oscillates.@@C-B
 8145@1@@1n@B is some «silicon», element 14 (Si).@@B-
-8146@1@@1@B suffer(s) from «silicosis».@@B-
+8146@1@@1v@B suffer(s) from «silicosis».@@B-
 8146@2@lopo %@n@«silicosis», mass term for the disease.@@
 8147@1@@2n@F is a «memory chip» of type B, e.g. dynamic RAM, ROM etc.@@F-B
 8148@1@@2v@K «shake»/«agitate» B, intentional.@@K-B
@@ -15189,7 +15189,7 @@
 8176@2@@a@«synoptic», pert. to ..., occurring in parallel.@@
 8176@3@% cartu@ph@a «synoptic chart» (Meteorology).@@
 8176@4@lo % metsensi@ph@«synoptic meteorology», mass term.@@
-8177@1@@1@B is «sinusoidal».@@B-
+8177@1@@1a@B is «sinusoidal».@@B-
 8177@2@% leksiltu@ph@a «sinusoidal oscillator».@@
 8178@1@@1n@B is a «motion picture camera»/«cinema camera».@@B-
 8179@1@@2v@K make «movies»/«moving pictures» of V.@@K-V
@@ -15404,7 +15404,7 @@
 8275@3@lopo %@n@«ambition», mass term.@@
 8275@4@nu %@n@an «ambition»/«aspiration», that which is -d to.@@
 8275@5@po %@n@an «ambition», spec. instance of -ing.@@
-8276@1@@1@B is «successful», as "a successful man" as distinct from a specific success.@@B-
+8276@1@@1a@B is «successful», as "a successful man" as distinct from a specific success.@@B-
 8277@1@@3v@K «congratulates» D on/for V.@@K-DV
 8277@2@nu %@a@«congratulated», one receiving -tions; {Nu skutaa!} -- Be congratulated! / Congratulations!@@
 8277@3@po %@n@a specific instance of «congratulation».@@
@@ -16461,7 +16461,7 @@
 8837@2@@n@an «armorer», one who makes -s.@@
 8838@1@@af@a combining form of {trana}, «turn».@@
 8839@1@@v@B «rotate»/are «rotated» by an unspecified force.@@B-
-8840@1@@2@N «turn» D, (nonintentional cause); 'The water turns the mill'.@@N-D
+8840@1@@2v@N «turn» D, (nonintentional cause); 'The water turns the mill'.@@N-D
 8841@1@@2v@D «skid»/«slip» while turning on B.@@D-B
 8841@2@po %@n@a «slip»/«skid», a spec. event of skidding.@@
 8842@1@@3n@V is the «attitude»/«orientation» of B toward person/object/situation N, physical or mental.@@V-BN
@@ -16564,7 +16564,7 @@
 8897@1@@2a@B is «aboard»/«on board» motor vehicle V.@@B-V
 8898@1@@1n@B is a «auto»/«car»/«automobile»/«truck»/«vehicle», any motorized land vehicle.@@B-
 8899@1@@3n@B is a «garage» for vehicle(s) P at location F.@@B-PF
-8900@1@@2@B is «parked» at location N.@@B-N
+8900@1@@2a@B is «parked» at location N.@@B-N
 8901@1@@2n@B is a «parking lot»/«carpark» for/of community/building F.@@B-F
 8902@1@@2n@B is a portion/serving of «tea» from source S.@@B-S
 8902@2@lo %@n@«tea», collective term.@@
@@ -17309,7 +17309,7 @@
 9338@1@@2n@B is a «woods»/«forest», group of trees of habitat F.@@B-F
 9339@1@@1n@B is a «bower»/«arbor», a shaded place constructed of plants.@@B-
 9340@1@@2n@B is a «bush»/«forest» in N.@@B-N
-9341@1@@1@B is «rubber», an elastic substance from tree sap.@@B-
+9341@1@@1n@B is «rubber», an elastic substance from tree sap.@@B-
 9341@2@@1a@(made of) «rubber».@@
 9342@1@@1n@B is a «rubber» tree, the rubber producing tree.@@B-
 9343@1@@3v@K «attract»/«entice»/«allure»/«appeal» to D by doing/being V.@@K-DV
@@ -17721,7 +17721,7 @@
 9555@3@@n@a «value», a specific -ed thing.@@
 9555@4@pu %@n@a «value», a property of a -ed thing.@@
 9556@1@@4v@K «prize»/«value» B more than K(1) values B(1).@@K-BKB
-9557@1@@2@V measures C in «watt»(s), default 1.@@V-C
+9557@1@@2n@V measures C in «watt»(s), default 1.@@V-C
 9558@1@@2n@B measures C in «watt hour»(s), default 1.@@B-C
 9559@1@@af@a combining form of {vatlu}, «value».@@
 9560@1@@3v@K «assess» the value of B by communicating P.@@K-BP
