@@ -2324,7 +2324,7 @@
 1309@2@@a@«fecal», pert. to excrement.@@
 1310@1@@2v@K «defecate» on/in D.@@K-D
 1310@2@po %@n@a «defecation», an act of -ing.@@
-1311@1@@af@a suffix attaching to «number words» (NI) forming an «indefinite-set descriptor». E.g. {tocu} in: {Tocu kicmu pa kiuklu levi nordje} -- Some two doctors operated (together) on this patient. Cf. {To kicmu pa kiukli levi nordje} -- Each of some two doctors operated independently on this patient.@@
+1311@1@@af@a suffix attaching to «number words» (NI) forming an «indefinite-set descriptor». E.g. {tocu} in: {Tocu kicmu pa kiuklu levi nordje} -- Some two doctors operated (together) on this patient. Cf. {To kicmu pa kiuklu levi nordje} -- Each of some two doctors operated independently on this patient.@@
 1311@2@@c@«whether» (or not), between modified/fying words.@@
 1312@1@@af@a combining form of {cutci}, «shoe».@@
 1313@1@@3v@K «sole» shoes of D for P.@@K-DP
@@ -16588,7 +16588,7 @@
 8912@2@nu %@a@«punctured»/«perforated».@@
 8912@3@po %@n@a «puncture»/«perforation».@@
 8913@1@@2n@B is a «hole»/«perforation», perforated place in F.@@B-F
-8914@1@@4v@B «come through»/«go through»/«run through» N to D from S. E.g. {La Tigris tcegoi la Irak lo mursi lo monca} -- The Tigris runs through Iraq from the mountains to the sea. Cf. {tcegoi}.@@B-NDS
+8914@1@@4v@B «come through»/«go through»/«run through» N to D from S. E.g. {La Tigris tcekaa la Irak lo mursi lo monca} -- The Tigris runs through Iraq from the mountains to the sea. Cf. {tcegoi}.@@B-NDS
 8915@1@@2n@B is a/the «wing» of F.@@B-F
 8916@1@@3v@K «permit» B to go in D.@@K-BD
 8917@1@@1n@B is a «hydrofoil».@@B-
