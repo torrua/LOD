@@ -17155,9 +17155,9 @@
 9247@1@@3v@K «press»/«squeeze» B against D.@@K-BD
 9247@2@po %@n@a «squeeze», an act/event of -ing.@@
 9247@3@pu %@n@a «pressure», a property of that which -es.@@
-9248@1@@2n@B is a «first cousin» once removed of B (analogously for more remote cousins).@@B-B
-9249@1@@2n@B is a «first cousin» once removed of B (analogously for more remote cousins).@@B-B
-9250@1@@2n@B is a «first cousin» once removed of B (analogously for more remote cousins).@@B-B
+9248@1@@2n@B is a «first cousin» once removed of B (through paternal line/grandfather; analogously for more remote cousins).@@B-B
+9249@1@@2n@B is a «first cousin» once removed of B (through maternal line/grandmother; analogously for more remote cousins).@@B-B
+9250@1@@2n@B is a «first cousin» once removed of B (through common grandparents; analogously for more remote cousins).@@B-B
 9251@1@@2v@K «pair off» with K, form pairs.@@K-K
 9252@1@@1n@B is a «baron».@@B-
 9253@1@@2n@B is the «area»/«surface» of F.@@B-F
