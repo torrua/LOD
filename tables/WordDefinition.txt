@@ -6837,7 +6837,7 @@
 3646@1@@c@«whether not» ... not, bet. sents., reduces to {inucunoi}, q.v.@@
 3647@1@@c@«even though»/«although»/«despite», of unproductive reasons ('although I earned it').@@
 3648@1@@c@«even though»/«although»/«despite», of unproductive premises ('although two is even').@@
-3649@1@lao %@na@the «Insecta», the insect family.@@
+3649@1@lao %@na@the «Insecta», the insect class.@@
 3650@1@@2n@B is some «insulin» from S.@@B-S
 3651@1@@2n@B is some «interferon» from S.@@B-S
 3652@1@@2n@B is some «interleukin» from source S.@@B-S
@@ -8539,7 +8539,7 @@
 4549@1@@1n@B is a «cupcake».@@B-
 4550@1@@2n@B is a «cup»/«mug»/«glass»/«vessel» of/for V, gen. for drinking vessel.@@B-V
 4551@1@@af@a combining form of {kurfa}, «square».@@
-4552@1@@2n@B is a «pumpkin»/«squash»/«cucumber» from S, any member of the Cucurbitae.@@B-S
+4552@1@@2n@B is a «pumpkin»/«squash»/«cucumber» from S, any member of the Cucurbitaceae.@@B-S
 4553@1@@1a@B is «squarish», approximately square.@@B-
 4553@2@pu %@n@a «squarishness», a prop. of being --.@@
 4554@1@@2n@F is a «square» with vertices B, alternatively, of side ....@@F-B
@@ -13118,7 +13118,7 @@
 7006@3@lo %@n@«pacifism», general term.@@
 7007@1@@2n@F is 2E50 fold «quantity» of B (ISV pebi).@@F-B
 7008@1@@2n@F is a 10E15 fold «quantity» of B (international prefix peta).@@F-B
-7009@1@lao %@na@a «Pithecanthropus», an extinct man ape the order of seals, walruses etc.@@
+7009@1@lao %@na@a «Pithecanthropus», an extinct man ape.@@
 7010@1@@3n@B is a «pithecoid», an ape like creature of type/genus F from S.@@B-FS
 7010@2@@a@«pithecoid», pert. to -s.@@
 7011@1@@a@«one-fifth»/«twenty-percent»/«point two» of ..., a quantifying op.@@
@@ -13370,7 +13370,7 @@
 7126@1@@4v@K «hop», proceed by bouncing to D from S via V.@@K-DSV
 7127@1@@af@a combining form of {papre}, «paper».@@
 7128@1@@2n@B is a «briefcase»/«case»/«dispatch box» for P.@@B-P
-7129@1@@2n@B is a «precipitin» for antibody D.@@B-D
+7129@1@@2n@B is a «precipitin» for antigen D.@@B-D
 7130@1@@3n@B is a «bank note», a piece of paper currency of amount C usable in country/monetary system N.@@B-CN
 7131@1@@1n@B is a «wallet»/«note case», for paper money.@@B-
 7133@1@@3n@B is an instance of «origami» representing P and made by K.@@B-PK
@@ -16934,7 +16934,7 @@
 9118@3@nu %@a@more «unattractive» than ... to ..., conv.@@
 9119@1@@1a@«smart»/«dashing».@@G-J
 9119@2@@2a@G is «smarter»/more «dashing» than J.@@
-9120@1@@1n@B is some «thymine», a purine component of nucleic acid.@@B-
+9120@1@@1n@B is some «thymine», a pyrimidine component of nucleic acid.@@B-
 9121@1@@2n@B is a «thymus» of F, a gland.@@B-F
 9122@1@@af@a combining form of {tinmo}, «ink».@@
 9123@1@@2a@K is more «inky», ink like than J.@@K-J
@@ -17610,7 +17610,7 @@
 9492@1@@c@«whether not», a transformation prod. bet. terms, reduces to {u}, q.v.@@
 9493@1@@i@I am «disturbed»/«angry»/«irritated»/«annoyed» that ..., an expression of annoyance.@@
 9493@2@@i@«come» now!/«look here»/«oh»/«well»/«what»/(that's) «enough», an expression of annoyance.@@
-9494@1@@1n@B is some «uracil», a purine component of nucleic acid.@@B-
+9494@1@@1n@B is some «uracil», a pyrimidine component of nucleic acid.@@B-
 9495@1@@1n@B is some «uranium», element 92 (U).@@B-
 9496@1@@1n@B is some «urea».@@B-
 9497@1@@1n@B is a «murre», a bird of genus Uria, related to auks.@@B-

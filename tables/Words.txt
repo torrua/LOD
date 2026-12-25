@@ -4540,7 +4540,7 @@
 4549@2-Cpx@Predicate@@@L4@1975@7.4@kup(ta)+grato@cup cake@@
 4550@C-Prim@Predicate@kup@41%@L4@1975@4.3@2/3E cup | 2/3S copa | 2/3F tasse | 2/3G tasse | 2/4J koppu | 2/5R kubok@@kupcai | kupgrato | putkupduo | putkupta | stagykupta@
 4551@Afx@Affix@@@JCB@1988@7+@kur(fa)@@@
-4552@S-Prim@Predicate@@@APL@2000@7+@L. Cucurbitae@@@
+4552@S-Prim@Predicate@@@APL@2000@7+@L. Cucurbitaceae@@@
 4553@2-Cpx@Predicate@@@JPC@1983@3.0@kur(fa)+cli(ka)@square like@@
 4554@C-Prim@Predicate@kur@57%@L4@1975@4.4@2/3C fang | 3/5E square | 4/7G quadrat | 4/8S cuadrado | 2/4F carre | 3/7R kvadrat nyi | 2/6H cho kor@@fordiokurfa | kurcli | kurjao | kurjaofoa | kurjaolia | kurjaopiu | kurklu | kurmao | kursia@
 4555@2-Cpx@Predicate@@@L4@1975@7.4@kur(fa)+ja(gl)o@square angle@@

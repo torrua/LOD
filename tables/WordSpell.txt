@@ -125,7 +125,7 @@
 124@arbe@arbe@5555@1@9999@
 125@arbi@arbi@5555@1@9999@
 126@arbo@arbo@5555@1@9999@
-127@Archaepteryx lithographica@archaepteryx lithographica@05555555555555555555555555@1@9999@
+127@Archaeopteryx lithographica@archaeopteryx lithographica@055555555555555555555555555@1@9999@
 128@argo@argo@5555@1@9999@
 129@argono@argono@555555@1@9999@
 130@argoycli@argoycli@55555555@1@9999@
@@ -7043,7 +7043,7 @@
 7006@pisykrisio@pisykrisio@5555555555@1@9999@
 7007@pitbi@pitbi@55555@1@9999@
 7008@pitgo@pitgo@55555@1@9999@
-7009@Pithecanthopus@pithecanthopus@05555555555555@1@9999@
+7009@Pithecanthropus@pithecanthropus@055555555555555@1@9999@
 7010@pitheci@pitheci@5555555@1@9999@
 7011@pito@pito@5555@1@9999@
 7012@pitofe@pitofe@555555@1@9999@
