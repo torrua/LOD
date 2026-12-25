@@ -1559,7 +1559,7 @@
 933@1@@af@a combining form of {fo}, «four».@@
 934@1@@2n@is a «quartet»/«tetrad»/«foursome»/«4 member subset» of set ..., a cardinal pred.; e.g. {Da fora lea bridiji} -- X is a foursome at bridge/of bridge players.@@
 935@1@@2n@V is a «Thursday» of week/month F.@@V-F
-935@2@la %@na@«Thursday» (the fifth day of the week).@@
+935@2@la %@na@«Thursday» (the 4th day of the week).@@
 936@1@@2n@B is a/the «floor» of room/building/storey F, its bottom surface. '{Fordi}' may also be used as one of the countable levels in a multi story building.@@B-F
 937@1@@2n@B is a «hypersphere» with characteristics N.@@B-N
 938@1@@2n@B is a «hypercube»/«tesseract» with characteristics N.@@B-N
@@ -3904,7 +3904,7 @@
 2113@3@nu %@a@«engaged»/«concerned»/«interested»/«involved», of one involved.@@
 2113@4@pu nu %@n@«involvement».@@
 2114@1@@2n@B is a «Friday» of week/month F.@@B-F
-2114@2@la %@na@«Friday» (the 6th day of the week).@@
+2114@2@la %@na@«Friday» (the 5th day of the week).@@
 2115@1@@2n@B is a «battalion»/«air force», the 5th smallest military unit in some larger «military organization»/«force» F, without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {kerforgru} -- air force. Cf. {surgru}.@@B-F
 2116@1@@a@«fifth», of 5th members, before predicates.@@
 2116@2@@n@V is a/the «fifth» term/member of series ..., an ordinal predicate.@@
@@ -11095,7 +11095,7 @@
 5923@2@@a@«refined», made pure.@@
 5924@1@@3n@B is the first «finger» of F in culture N, may be the thumb for some, and index for others.@@B-FN
 5925@1@@2n@B is a «Monday» of week/month F.@@B-F
-5925@2@la %@na@«Monday» (the 2nd day of the week).@@
+5925@2@la %@na@«Monday» (the 1st day of the week).@@
 5926@1@@2v@K «identifies»/«recognizes» B as a certain individual.@@K-B
 5926@2@nu %@a@«identified»/«recognized» by K as a certain individual.@@
 5926@3@po %@n@an «identification»/«recognition», an event of recognizing ... V (K-B).@@
@@ -15027,7 +15027,7 @@
 8075@1@@af@a combining form of {se}, «seven».@@
 8076@1@@2n@B is a «septet»/«seven member» subset of set ..., a cardinal predicate; e.g. {Da sera lea atletu.} -- X is a septet of athletes.@@
 8077@1@@2n@B is a «Sunday» of week/month F.@@B-F
-8077@2@la %@na@«Sunday» (the 1st day of the week).@@
+8077@2@la %@na@«Sunday» (the 7th day of the week).@@
 8078@1@@2n@B is some «serum» of/from S.@@B-S
 8079@1@@2n@a/the «seventh» term/member of series ..., an ordinal pred.@@
 8079@2@@a@«seventh», of 7th members, before predicates.@@
@@ -15750,7 +15750,7 @@
 8467@1@@af@a combining form of {so}, «six».@@
 8468@1@@2n@B is a «sextet»/«hexad»/«six member» subset of set F, a cardinal predicate; e.g. {Da sora lea muzmao} -- X is a sextet of musicians.@@
 8469@1@@2n@B is a «Saturday» of week/month F.@@B-F
-8469@2@la %@na@«Saturday» (the 7th day of the week).@@
+8469@2@la %@na@«Saturday» (the 6th day of the week).@@
 8470@1@@3n@F is a «store»/«reserve»/«deposit»/«depot» of B made/kept by D.@@F-BD
 8471@1@@2n@B is a «brigade», the 6th smallest military unit of some larger «military force» F, without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {lansorgru} -- army brigade. Cf. {surgru}.@@B-F
 8472@1@@2n@B is an «ear» of F.@@B-F
@@ -16735,7 +16735,7 @@
 9001@1@@1n@B is some «terbium», element 65 (Tb).@@B-
 9002@1@@3n@B is the «great granddaughter» of grandfather S and grandmother S.@@B-SS
 9003@1@@2n@V is a «Wednesday» of week/month F.@@V-F
-9003@2@la %@na@«Wednesday» (the 4th day of the week).@@
+9003@2@la %@na@«Wednesday» (the 3rd day of the week).@@
 9004@1@@2a@B is «three dimensional», with dimensions F, not necessarily spatial.@@B-F
 9005@1@@1n@B is a «tripod».@@B-
 9006@1@@2n@S is a «great grandfather» of P, similarly for older ancestors.@@S-P
@@ -17103,7 +17103,7 @@
 9215@4@po %@n@a «dance», an event of -ing.@@
 9216@1@@3n@P is the «granddaughter» of grandfather S and grandmother S.@@P-SS
 9217@1@@2n@V is a «Tuesday» of week/month F.@@V-F
-9217@2@la %@na@«Tuesday» (the 3rd day of the week).@@
+9217@2@la %@na@«Tuesday» (the 2nd day of the week).@@
 9218@1@@4v@K «promise» to do P in view of K(1)'s promise to do P(1).@@K-PKP
 9218@2@@a@«contractual».@@
 9218@3@po %@n@a «contract»/«agreement»/«compact»/«covenant».@@
