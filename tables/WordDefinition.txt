@@ -288,8 +288,8 @@
 206@2@@n@a «spheroid», a sphere like, ball shaped thing.@@
 207@1@@3n@B is a «sphere», a geometrical figure with center C and radius C.@@B-CC
 207@2@@1a@«spherical», pertaining to geometrical spheres.@@
-207@3@lopu %@1n@«sphericity» (mass term).@@
-207@4@pu %@1n@«sphericity», sp. property.@@
+207@3@lopu %@n@«sphericity» (mass term).@@
+207@4@pu %@n@«sphericity», sp. property.@@
 208@1@@1n@B is a «globe», a spherical map.@@B-
 209@1@@1n@B is a «fist», a closed hand.@@B-
 210@1@@2n@V is a «roll on» «dispenser» of B.@@V-B
@@ -1196,7 +1196,7 @@
 728@1@@3v@K «guess»/«surmise»/have «hunch» B about V.@@K-BV
 728@2@@n@a «guesser», one who -es.@@
 728@3@nu %@n@a «guess»/«surmise»/«hunch», the -- itself.@@
-728@4@po %@1n@a «guess»/«surmise», an act of -ing.@@
+728@4@po %@n@a «guess»/«surmise», an act of -ing.@@
 729@1@@4n@B is a «quantity»/«amount»/«magnitude» of stuff/material/supply F measuring C on dimension N. E.g. {Vedma dio mi ne canli je lovi klabu jue lio to metro lopu langa} -- Give me a quantity of this cloth measuring 2 meters in length.@@B-FCN
 729@2@@a@«quantitative», pert. to quantities.@@
 729@3@nu %@n@is a/the «stuff»/«material»/«supply» from which ..., a measured quantity, is taken.@@
@@ -1455,11 +1455,11 @@
 884@1@@3v@K «fire»/«shoot» weapon B at D.@@K-BD
 884@2@fu %@a@«shot» (by weapon ... fired by ...), describing a thing or person shot at.@@
 884@3@nu %@a@«shot» (by ... at ...), describing a weapon.@@
-884@4@po %@a@a «shot»/«shooting»/«discharge» (of a weapon).@@
+884@4@po %@n@a «shot»/«shooting»/«discharge» (of a weapon).@@
 885@1@@3v@K «fire»/«shoot» bullet/projectile B at D (non intentional, of a weapon).@@K-BD
 885@2@fu %@a@a «target».@@
 885@3@nu %@a@a «bullet»/«projectile» shot by ... at ....@@
-885@4@po %@a@a «shot»/«shooting»/«discharge» (of a projectile).@@
+885@4@po %@n@a «shot»/«shooting»/«discharge» (of a projectile).@@
 886@1@@4v@K «steer» D in direction/course V with mechanism B.@@K-DVB
 886@2@@n@«helmsman»/«steersman».@@
 887@1@@af@a combining form of {dipri}, «dear».@@
@@ -3096,7 +3096,7 @@
 1708@1@@v@«is» (does) the latter, 2nd free predicate variable.@@
 1709@1@@2v@K «explore» system/location V.@@K-V
 1709@2@@n@«explorer» (of ...), one who -s.@@
-1709@3@po %@2n@an «exploration» (of ...).@@
+1709@3@po %@n@an «exploration» (of ...).@@
 1710@1@@1n@B is a female African «elephant».@@B-
 1711@1@@2a@G is more «elephantine»/«elephant like» than J.@@G-J
 1712@1@@1n@B is an infant African «elephant».@@B-
@@ -4083,7 +4083,7 @@
 2193@2@lopu %@n@«timidity»/«fearfulness», mass property.@@
 2193@3@po %@n@an instance of «timidity».@@
 2194@1@@2v@D is/are «horrified» by/with V.@@D-V
-2194@2@lopo %@a@«horror».@@
+2194@2@lopo %@n@«horror».@@
 2194@3@nu %@a@«horrible».@@
 2195@1@@3v@S «horrify» (person) D by/with V.@@S-DV
 2195@2@nu %@a@«horrified».@@
@@ -4319,7 +4319,7 @@
 2323@1@@af@a combining form of {forli}, «strong».@@
 2324@1@@3v@K «plead» for V from S.@@K-VS
 2324@2@nu %@3n@a «plea» by ... from ....@@
-2324@3@po %@3n@a «plea» by ... from ..., the event.@@
+2324@3@po %@n@a «plea» by ... from ..., the event.@@
 2325@1@@2n@P is a «gale»/strong «wind» from S.@@P-S
 2326@1@@3v@N «strengthen»/«fortify» D by doing V, non intentional, e.g. a structural component.@@N-DV
 2327@1@@3v@K «insist on»/«assert»/«declare»/«say forcefully» B to D.@@K-BD
@@ -4512,7 +4512,7 @@
 2401@9@pu %@n@«forcefulness», a spec. property.@@
 2402@1@@2a@G is «cooler» than J is.@@G-J
 2402@2@@a@«cool», pleasantly cool.@@
-2402@3@pu %@a@a «coolness», a spec. prop.@@
+2402@3@pu %@n@a «coolness», a spec. prop.@@
 2403@1@@1v@B «cool»/ becomes cool.@@B-
 2404@1@@2v@N «cool»/«refresh» D, non intentional, as a refreshing breeze.@@N-D
 2405@1@@2v@K «cool»/«refresh» D, intentional.@@K-D
@@ -4952,7 +4952,7 @@
 2681@3@po %@n@a «friendship», a state of being a friend.@@
 2681@4@po da % de@ph@a «friendship», spec., between ... and ....@@
 2682@1@@3v@K «promote» D to level/rank V, advance a persons position in the {ganlista}.@@K-DV
-2682@2@po %@1n@a «promotion», spec. inst. of personal advancement.@@
+2682@2@po %@n@a «promotion», spec. inst. of personal advancement.@@
 2683@1@@2pp@V is in «front of» B.@@V-B
 2683@2@@a@«forward»/«front»/«anterior», pert. to that which is forward.@@
 2683@3@@av@«before», in front of/ahead of ....@@
@@ -4961,7 +4961,7 @@
 2685@2@@a@«anterior»/«frontal», frontal.@@
 2685@3@@n@an/the «anterior»/«front», front part of ....@@
 2686@1@@3v@K «promote» D by N, aggressively market.@@K-DN
-2686@2@po %@1n@a «promotion», spec. inst. of aggressive marketing.@@
+2686@2@po %@n@a «promotion», spec. inst. of aggressive marketing.@@
 2687@1@@1n@B is an «apron», a protective garment.@@B-
 2688@1@@2a@G is «fresher than» J, of foods/organic things ....@@G-J
 2688@2@@a@«fresh», incomplete form.@@
@@ -5198,7 +5198,7 @@
 2778@4@po %@n@a «purchase», an act of -ing.@@
 2779@1@@4v@K «order» B from S for price C.@@K-BSC
 2780@1@@3v@K «declare» goods B with value C for customs purposes.@@K-BC
-2780@2@po %@1n@a «declaration» of ... for customs.@@
+2780@2@po %@n@a «declaration» of ... for customs.@@
 2781@1@@1n@B is a «background», as something against which a foreground is seen.@@B-
 2782@1@@2v@B is/are «camouflaged» against background F.@@B-F
 2783@1@@3v@K «camouflage»/«conceal» B by V, non intentional.@@K-BV
@@ -5265,7 +5265,7 @@
 2813@1@@1v@K «swear»/«curse»/«blaspheme», irreverently use sacred words.@@K-
 2813@2@@a@«blasphemous», pertaining to -ing.@@
 2813@3@@n@«blasphemer», one who -s.@@
-2813@4@po %@1n@an «oath»/«blasphemy», irreverent or blasphemous use of a sacred word.@@
+2813@4@po %@n@an «oath»/«blasphemy», irreverent or blasphemous use of a sacred word.@@
 2814@1@@l@«G», Latin upper case letter, one of a pool of symbols.@@
 2815@1@@af@a combining form of {garni}, «govern».@@
 2816@1@@3a@B is «politically strong» in system V in conditions N.@@B-VN
@@ -5290,7 +5290,7 @@
 2830@1@@3v@K «admire»/look «up to» D for action/quality V.@@K-DV
 2830@2@fu %@a@«admirable», of an -ed act/quality.@@
 2830@3@nu %@a@«admirable», of an -ed person/thing.@@
-2830@4@po %@a@an «admiration», a spec. act of -ing.@@
+2830@4@po %@n@an «admiration», a spec. act of -ing.@@
 2831@1@@na@«Highness», a title of honor for nobility/royalty.@@
 2832@1@@2a@G is more «noble»/of «higher birth» than J.@@G-J
 2832@2@@a@«aristocratic», pert. to -s.@@
@@ -5331,8 +5331,8 @@
 2843@4@po %@n@an «aspiration», spec. instance of -ing.@@
 2844@1@@3a@G is more «eminent» than J for V.@@G-JV
 2844@2@@av@«eminently».@@
-2844@3@lopu %@1n@«eminence», mass property.@@
-2844@4@po %@1n@an instance of «eminence».@@
+2844@3@lopu %@n@«eminence», mass property.@@
+2844@4@po %@n@an instance of «eminence».@@
 2845@1@@2v@K «soar» (in location) N.@@K-N
 2846@1@@1v@N is «upstairs», on a higher floor.@@N-
 2847@1@@2n@B is a «lady»/«gentlewoman» in society F.@@B-F
@@ -6371,7 +6371,7 @@
 3359@2@@n@«enthusiast» (about ...).@@
 3359@3@lopu %@n@«fervor»/«enthusiasm», mass property.@@
 3359@4@nu %@n@a «hobby»/«cause».@@
-3359@5@po %@2n@a «fervor»/«enthusiasm» about ....@@
+3359@5@po %@n@a «fervor»/«enthusiasm» about ....@@
 3360@1@@3v@K «warm»/«heat» ... /make D «hot» with heat source S, an intentional act.@@K-DS
 3360@2@fu %@n@a «heater» (of ... by ...).@@
 3360@3@nu %@a@«heated» (by ... with ...), by intention.@@
@@ -7076,7 +7076,7 @@
 3797@7@po nu %@n@an «impression», an event of being -ed.@@
 3797@8@pu %@n@an «influence», a spec. property of -ing.@@
 3798@1@@2v@K is «indifferent» to B - not interested enough to consider the alternatives.@@K-B
-3798@2@lopu %@1n@«indifference», not considered from lack of interest.@@
+3798@2@lopu %@n@«indifference», not considered from lack of interest.@@
 3799@1@@3v@K «consult»/«confer with»/«commune with» D/asks the opinion of consultant ... on subject B.@@K-DB
 3799@2@@a@«consulting»/«conferring»/«communing», pertaining to a -ation.@@
 3799@3@@n@«consulter», one who -s.@@
@@ -7773,8 +7773,8 @@
 4143@2@po %@n@a «carelessness»/«recklessness», a spec. instance of being --.@@
 4143@3@pu %@n@a «carelessness»/«recklessness», a spec. prop.@@
 4144@1@@2a@G is more «accurate than» J.@@G-J
-4144@2@po %@1n@«accuracy», an instance of being --.@@
-4144@3@pu %@1n@«accuracy», a property of being --.@@
+4144@2@po %@n@«accuracy», an instance of being --.@@
+4144@3@pu %@n@«accuracy», a property of being --.@@
 4145@1@@2n@B is an «academy» of F.@@B-F
 4146@1@@3v@K «cry»/«shout» a warning to D of danger V.@@K-DV
 4146@2@@v@give an «alarm to»/«warn» ... of ....@@
@@ -7871,7 +7871,7 @@
 4191@1@@3v@K «convoke»/«convene»/«call together» D for P.@@K-DP
 4191@2@@n@«convener»/«convenor», one who -s.@@
 4191@3@fu %@n@a «convocation», a convoked meeting.@@
-4191@4@po %@1n@a «convocation»/«convention»/«meeting», ... -ed for ..., an act of calling together.@@
+4191@4@po %@n@a «convocation»/«convention»/«meeting», ... -ed for ..., an act of calling together.@@
 4192@1@@2a@G is «sharper»/«keener» than J.@@G-J
 4192@2@@a@«sharp»/«keen», pert. to sharp objects.@@
 4192@3@@vi@«cut», by virtue of being sharp, able to cut.@@
@@ -7890,7 +7890,7 @@
 4198@1@@2n@F is a «bouquet»/«bunch»/«cluster» of B.@@F-B
 4199@1@@3v@K «follow» B in order to «chronicle» V.@@K-BV
 4200@1@@3v@K «converse» with D about B.@@K-DB
-4200@2@po %@1n@a specific instance of «conversation».@@
+4200@2@po %@n@a specific instance of «conversation».@@
 4201@1@@2v@K «eat»/«break bread»/«share meal» with D.@@K-D
 4202@1@@4v@K «accompany»/«go with» B to D from S.@@K-BDS
 4202@2@@a@«accompanying», going with ..., as in travel.@@
@@ -8072,7 +8072,7 @@
 4297@4@po no %@n@some «discontent», a specific instance.@@
 4298@1@@2a@N is «warm» enough/comfortably/agreeably warm to/for D.@@N-D
 4298@2@@a@«warm», pleasantly warm.@@
-4298@3@pu %@a@a «warmth», a spec. prop.@@
+4298@3@pu %@n@a «warmth», a spec. prop.@@
 4299@1@@1a@N is/are «uncountable»/«countless»/«innumerable» in number.@@N-
 4300@1@@3v@K «count» the number of B to be C.@@K-BC
 4300@2@@n@a «counter», one who -s.@@
@@ -8242,9 +8242,9 @@
 4384@1@@1n@B is some «creosote», a coal tar oil.@@B-
 4385@1@@2v@S «radiate» P.@@S-P
 4385@2@@n@a «radiator», that which -s.@@
-4385@3@lopu %@1n@«radiance», mass property of things which --.@@
+4385@3@lopu %@n@«radiance», mass property of things which --.@@
 4385@4@nu %@n@«radiation», that given off by a radiator.@@
-4385@5@po %@1n@an instance of «radiation», emission of rays.@@
+4385@5@po %@n@an instance of «radiation», emission of rays.@@
 4386@1@@2n@B is a «shield» against (radiation) V.@@B-V
 4387@1@@3v@S «emit»/«radiate»/«transmit» signal/energy P in direction N.@@S-PN
 4387@2@nu %@2n@an «emission» from source ....@@
@@ -9230,7 +9230,7 @@
 4952@1@@af@a combining form of {lista}, «list».@@
 4953@1@@3v@K «list» elements B of list S.@@K-BS
 4954@1@@2v@K «invert»/«reverse», reverse a sequence of objects B, e.g. letters in a word.@@K-B
-4954@2@po %@1n@«inversion»/«reversal», an act of reversal of a sequence.@@
+4954@2@po %@n@«inversion»/«reversal», an act of reversal of a sequence.@@
 4955@1@@3v@B «follow» V in list F.@@B-VF
 4955@2@@a@«following»/«subsequent».@@
 4956@1@@4n@V is a «procession» of B to D from S.@@V-BDS
@@ -9736,8 +9736,8 @@
 5235@1@@c@«even though»/«although», of unproductive reasons, with {ki} in '{norauki ... ki}; despite ..., ...'.@@
 5236@1@@2a@G is more «awkward»/«clumsy» than J.@@G-J
 5236@2@@1av@«awkward» (-ly).@@
-5236@3@lopu %@1n@«clumsiness»/«awkwardness» (mass term).@@
-5236@4@pu %@1n@«clumsiness»/«awkwardness» (spec. instance).@@
+5236@3@lopu %@n@«clumsiness»/«awkwardness» (mass term).@@
+5236@4@pu %@n@«clumsiness»/«awkwardness» (spec. instance).@@
 5237@1@@2a@V is «impossible» under conditions N.@@V-N
 5237@2@lopu %@n@«impossibility», mass term.@@
 5237@3@po %@n@an «impossibility», a spec. impossible event.@@
@@ -9819,7 +9819,7 @@
 5262@2@po %@n@an instance of «abdication», giving up position/right ....@@
 5263@1@@3v@K «misjudge»/«judge» D wrongly in matter V.@@K-DV
 5263@2@fu %@n@an «injustice»/«misjudgment» (of ... by ...), the subject matter of the -ing.@@
-5263@3@lopu %@1n@«injustice»/«misjudgment», mass property.@@
+5263@3@lopu %@n@«injustice»/«misjudgment», mass property.@@
 5263@4@nu %@a@«misjudged» (... in ...).@@
 5263@5@po %@n@an «injustice», specific instance.@@
 5264@1@@2v@K «forget», not remember B.@@K-B
@@ -10133,7 +10133,7 @@
 5427@2@lopu %@n@«liberalism»/«liberality», mass property.@@
 5428@1@@2v@K «enthuse» about V.@@K-V
 5428@2@@a@«enthusiastic».@@
-5428@3@lopu %@1n@«enthusiasm», mass term.@@
+5428@3@lopu %@n@«enthusiasm», mass term.@@
 5429@1@@1n@B is an addictive «drug».@@B-
 5430@1@@2v@K «use drug» B.@@K-B
 5430@2@@n@is «addicted»/an «addict».@@
@@ -10169,8 +10169,8 @@
 5445@1@@1a@V is «abstract», a mental concept.@@V-
 5445@2@@n@an «abstraction», a property perceived mentally, e.g. truth, justice.@@
 5447@1@@2a@B is «nervous»/«uneasy»/«anxious» about F.@@B-F
-5447@2@lopo %@1n@«nerves»/«nervousness», the mass of such states.@@
-5447@3@po %@1n@«nerves»/«nervousness»/«uneasiness», a spec. state of being -ous.@@
+5447@2@lopo %@n@«nerves»/«nervousness», the mass of such states.@@
+5447@3@po %@n@«nerves»/«nervousness»/«uneasiness», a spec. state of being -ous.@@
 5448@1@@p@«we»/«us»/«ourselves», in the "I/me and others independently" sense, the 1st & 3rd person multiple variable. Equivalent to '{mi, e da}'. Cf. {mu}/{mo} for the "you and I/me" sense of we/us, and {muu}/{muo} for the "you and I and others" sense of we/us.@@
 5449@1@@2a@G is «meatier» than J is.@@G-J
 5449@2@@a@«meaty», meatier than ....@@
@@ -10375,7 +10375,7 @@
 5560@1@@2n@B is some «moselle» from S, a white wine.@@B-S
 5561@1@@2n@F is a «breakfast» composed of food(s) B, any meal taken in the morning.@@F-B
 5562@1@@1v@K «breakfast», eat the meal taken on arising.@@K-
-5562@2@po %@1n@«breakfast».@@
+5562@2@po %@n@«breakfast».@@
 5563@1@@af@a combining form of {marka}, «mark».@@
 5564@1@@af@a combining form of {mrenu}, «man».@@
 5565@1@@3a@G is more «handsome» than J in circumstances N.@@G-JN
@@ -10711,7 +10711,7 @@
 5743@1@@3v@K «baptize»/«name» D person/object with name B.@@K-DB
 5743@2@@n@«baptist», one who -s.@@
 5743@3@fu %@n@a/the «given» /«Christian name» of ....@@
-5743@4@po %@1n@a «baptism», a spec. instance of -ing.@@
+5743@4@po %@n@a «baptism», a spec. instance of -ing.@@
 5744@1@@3n@F is a written «work» bearing title B by author K.@@F-BK
 5745@1@@3n@B is a «label»/«tag» on F with (sign) P.@@B-FP
 5746@1@@3v@K «label»/«tag» D with (sign) P.@@K-DP
@@ -10766,7 +10766,7 @@
 5772@1@@2a@B is «alone»/«separate»/«apart»/«aloof» from F.@@B-F
 5772@2@po %@n@an «apartness»/«aloneness»/«separation», a state of being separate.@@
 5773@1@@2vi@K «separate»/«part» from D.@@K-D
-5773@2@po %@1n@«separation»/«parting».@@
+5773@2@po %@n@«separation»/«parting».@@
 5774@1@@3v@N «separate»/«keep»/take «apart» B from F, nonintentional.@@N-BF
 5774@2@@n@a «separator», that which -s ... from ....@@
 5774@3@lopu no nu %@n@«inseparability», mass term.@@
@@ -10815,7 +10815,7 @@
 5793@1@@4a@G is «harder»/more «difficult» for J to do than G(1) for J(1)to do.@@G-JGJ
 5794@1@@2v@K «strive» to do/be P.@@K-P
 5794@2@@n@a «striver», one who -s.@@
-5794@3@po %@a@a «striving», a spec. act of -ing.@@
+5794@3@po %@n@a «striving», a spec. act of -ing.@@
 5795@1@@2v@K make an «elegant» solution of problem V.@@K-V
 5796@1@@2a@B is «inconvenient» for task P.@@B-P
 5796@2@@n@an «inconvenience» for task ....@@
@@ -11058,7 +11058,7 @@
 5905@1@@2v@K have an «insight» into V.@@K-V
 5905@2@lopu %@n@«insight», mass property of having ....@@
 5906@1@@2v@K «invert»/«evert»/«turn inside out» B.@@K-B
-5906@2@po %@1n@«inversion», an act of turning something inside out.@@
+5906@2@po %@n@«inversion», an act of turning something inside out.@@
 5907@1@@l@«nu», Greek lower case letter, one of a pool of symbols.@@
 5908@1@@1n@B is some «neodymium», element 60 (Nd).@@B-
 5909@1@@1a@B is «neolithic», pert. to the new stone age.@@B-
@@ -11090,7 +11090,7 @@
 5921@4@po %@n@a «unification»/«integration», a spec. act of -ing.@@
 5922@1@@2n@C is a «pure» quantity of B, only one component.@@C-B
 5922@2@@a@«pure», composed of one chemical substance.@@
-5922@3@pu %@1n@«purity».@@
+5922@3@pu %@n@«purity».@@
 5923@1@@3v@K «purify»/«refine» P from S.@@K-PS
 5923@2@@a@«refined», made pure.@@
 5924@1@@3n@B is the first «finger» of F in culture N, may be the thumb for some, and index for others.@@B-FN
@@ -11191,7 +11191,7 @@
 5971@2@@n@a «debutante», one who makes a debut.@@
 5971@3@po %@n@a «debut»/«coming out», debut.@@
 5972@1@@2n@K makes a «debut»/first «appearance» at V.@@K-V
-5972@2@po %@1n@«appearance».@@
+5972@2@po %@n@«appearance».@@
 5973@1@@1a@B is «unanimous», of one voice/opinion.@@B-
 5974@1@@af@a combining form of {nesta}, «honest».@@
 5975@1@@a@«seventeen» (of) ..., a quantifying operator.@@
@@ -11507,7 +11507,7 @@
 6137@3@pu %@n@«impermanence»/«transience», a prop. of passing things.@@
 6138@1@@2a@G is more «dishonourable»/«dishonorable»/«disgraceful» than J.@@G-J
 6138@2@lopu %@n@«dishonour»/«dishonor»/«disgrace», mass property.@@
-6138@3@po %@2n@an instance of «dishonour»/«dishonor»/«disgrace».@@
+6138@3@po %@n@an instance of «dishonour»/«dishonor»/«disgrace».@@
 6139@1@@1a@B is «dumb»/«mute», unable to talk.@@B-
 6140@1@@1a@B become «dumb»/«mute», unable to speak.@@B-
 6141@1@@2v@K «fast»/abstain from eating for reasons S.@@K-S
@@ -11930,7 +11930,7 @@
 6345@2@@n@«illustrator», one who -s written materials.@@
 6345@3@po %@n@an «illustration» (of ...), a picture example included with writings.@@
 6346@1@@1v@V «invert»/«reflect», reverse an image as in a mirror.@@V-
-6346@2@po %@1n@«inversion»/«reflection», an act of mirror imaging.@@
+6346@2@po %@n@«inversion»/«reflection», an act of mirror imaging.@@
 6347@1@@2n@B is the «frame» of picture F.@@B-F
 6348@1@@1n@B is a «tapestry», a cloth woven with designs.@@B-
 6349@1@@2n@B is a «pictography»/«graphic art» of people N.@@B-N
@@ -12163,7 +12163,7 @@
 6474@3@nu %@a@«obligatory»/«compulsory», conv. of must.@@
 6474@4@nu %@n@an «obligation»/«duty», obligatory act, conv. of oblige.@@
 6475@1@@3v@D «form»/become «formed» (structure) B from (material) S.@@D-BS
-6475@2@po %@3n@a «formation» (in pattern/structure ... of material ...).@@
+6475@2@po %@n@a «formation» (in pattern/structure ... of material ...).@@
 6476@1@@2a@G is «staler» than J.@@G-J
 6476@2@@1a@«stale».@@
 6477@1@@2n@F is a «group»/«organization» for P.@@F-P
@@ -12236,7 +12236,7 @@
 6515@2@@n@an «irritant» (of ... by ...).@@
 6515@3@lopo %@n@«irritation», mass term.@@
 6515@4@nu %@a@«irritated», pert. to the thing -ed.@@
-6515@5@po %@1n@a specific (physical) «irritation»/«discomfort».@@
+6515@5@po %@n@a specific (physical) «irritation»/«discomfort».@@
 6516@1@@1n@B is a bit of (quick)«lime» (calcium oxide).@@B-
 6517@1@@2n@B a «hue» made up of red:blue:yellow in ratios C (pl.set).@@B-C
 6517@2@lo %@n@«hue», the mass of all such mixtures.@@
@@ -12613,9 +12613,9 @@
 6748@1@@3n@J is the «proportion»/«fractional» part of G that does/contains N.@@J-GN
 6749@1@@2n@B is a «table of contents» of (book/periodical) F.@@B-F
 6750@1@@2v@F «resolves»/«separates» into parts/elements B, by itself; cf. {parmao}.@@F-B
-6750@2@lopo %@1n@the mass of such «resolutions»/«spontaneous separations».@@
+6750@2@lopo %@n@the mass of such «resolutions»/«spontaneous separations».@@
 6750@3@nu %@v@«become part of».@@
-6750@4@po %@2n@is a «resolution»/«spontaneous separation» of whole ... into parts ... ; cf. {po parmao}.@@
+6750@4@po %@n@is a «resolution»/«spontaneous separation» of whole ... into parts ... ; cf. {po parmao}.@@
 6751@1@@1n@B is a female «leopard».@@B-
 6752@1@@1a@B is «leopard like», pertaining to leopards.@@B-
 6753@1@@1n@B is a «leopard» kitten, an infant leopard.@@B-
@@ -12933,7 +12933,7 @@
 6909@2@@n@«nominator», one who -s.@@
 6909@3@nu %@a@«nominated», conv. of --.@@
 6909@4@nu %@n@«nominee»/«nomination»/«candidate», one -ed.@@
-6909@5@po %@1n@a «nomination» of ... to position ..., a spec. instance of -ing.@@
+6909@5@po %@n@a «nomination» of ... to position ..., a spec. instance of -ing.@@
 6910@1@@2n@B is a «peach» from S.@@B-S
 6911@1@@2n@V is the «soul»/«spirit» of F.@@V-F
 6912@1@@2v@B «treat of»/«relate to»/«pertain to»/«concern»/be «about»/be «relevant» to N.@@B-N
@@ -13404,7 +13404,7 @@
 7154@1@lao %@na@the order of «Primates», highest order of mammals.@@
 7155@1@@2n@B is a «primate» of genus/species/type F, a mammal of order Primates.@@B-F
 7156@1@@1v@B «recess»/«recede», «go back», as the ocean «receded».@@B-
-7156@2@po %@1n@a «recession», a backward motion. E.g. the economy.@@
+7156@2@po %@n@a «recession», a backward motion. E.g. the economy.@@
 7157@1@@2n@B is a/the «posterior»/«rear»/«back»+(part) of F.@@B-F
 7157@2@@a@«dorsal»/«back»/«posterior», dorsal, pert. to backs.@@
 7158@1@@2pp@N is in «back of»/«behind» B.@@N-B
@@ -13485,10 +13485,10 @@
 7199@5@po %@n@a «protestation»/«protest»/«objection», an act of -ing.@@
 7200@1@@3v@K «protest»/«object» (in words) P to D.@@K-PD
 7200@2@nu %@n@an «objection»/«protest», the words spoken.@@
-7200@3@po %@1n@an instance of «objection»/«protest», the action.@@
+7200@3@po %@n@an instance of «objection»/«protest», the action.@@
 7201@1@@1n@B is a «Protestant», one of a non Catholic religion.@@B-
 7202@1@@3v@K «protest»/«object» (in words) about V to D.@@K-VD
-7202@2@po %@1n@an instance of «objection»/«protest» about ..., the action.@@
+7202@2@po %@n@an instance of «objection»/«protest» about ..., the action.@@
 7203@1@@op@«-ness»/«-ship»/«-hood»/-ity, the «property»/«quality»/dimension operator.@@
 7204@1@@va@was/were+(now) «habitually» -ing, continuous past tense (PA).@@
 7205@1@@2a@B is «stressed»/«emphasized»/«emphatic» relative to N.@@B-N
@@ -13551,7 +13551,7 @@
 7228@1@@2n@V is the «opening»/«first performance» of person/group/production F.@@V-F
 7229@1@@2v@K «demonstrate» about V.@@K-V
 7229@2@@n@«demonstrator» about ....@@
-7229@3@po %@2n@a «demonstration» about ....@@
+7229@3@po %@n@a «demonstration» about ....@@
 7230@1@@3v@K «denounce» D for doing/being V.@@K-DV
 7231@1@@af@a combining form of {pucto}, «push».@@
 7232@1@@1n@B is an «accordion».@@B-
@@ -13644,7 +13644,7 @@
 7278@1@@1n@B is a «hand-cart»/«wheelbarrow»/«shopping cart», any vehicle pushed by hand.@@B-
 7279@1@@3v@K «impress»/«imprint»/«print» P on D.@@K-PD
 7279@2@nu %@n@an «imprint» (by ... on ...), the thing -ed.@@
-7279@3@po %@2n@an «impression»/«imprint» (of ... on ...).@@
+7279@3@po %@n@an «impression»/«imprint» (of ... on ...).@@
 7280@1@@3v@K «seal» B with V, as with a corporate or other official seal.@@K-BV
 7280@2@fu %@n@an official «seal», of the type impressed into paper.@@
 7281@1@@af@a combining form of {purpu}, «purple».@@
@@ -13904,7 +13904,7 @@
 7429@1@@af@a combining form of {ra}, «all of».@@
 7430@1@@1n@a/the «universe»/«infinity».@@
 7431@1@@2a@K is «charitable» towards D, kindly/generous to all sorts and conditions.@@K-D
-7431@2@lopu %@1a@«charity», mass property.@@
+7431@2@lopu %@n@«charity», mass property.@@
 7431@3@po %@n@a specific instance of «charity».@@
 7432@1@@2n@F is a «charitable» society with object P.@@F-P
 7433@1@@1v@B have a «daily rhythm»/24 hour «period».@@B-
@@ -14078,7 +14078,7 @@
 7526@1@@3v@K «shoot» D with B.@@K-DB
 7526@2@@a@«shooting» (... with ...).@@
 7526@3@nu %@a@«shot» (by-with ...), about the object struck.@@
-7526@4@po %@a@a «shot»/«shooting» (of ... by ...), specific act.@@
+7526@4@po %@n@a «shot»/«shooting» (of ... by ...), specific act.@@
 7527@1@@1n@B is an «ejection seat».@@B-
 7528@1@@2v@K «catch» B, a thrown thing.@@K-B
 7528@2@@n@a «catcher», of a thrown thing.@@
@@ -14088,7 +14088,7 @@
 7531@1@@1n@K is a «catapult»/«sling shot» (for throwing stones, or launching aircraft from carrier).@@K-
 7532@1@@2v@K «fire»/«discharge» weapon B.@@K-B
 7532@2@nu %@a@«fired»/«discharged» (by --), describing a weapon.@@
-7532@3@po %@a@a «discharge»/«firing» (of weapon--).@@
+7532@3@po %@n@a «discharge»/«firing» (of weapon--).@@
 7533@1@@1n@B is some «rhenium», element 75 (Re).@@B-
 7534@1@@3v@K «throw»/«cast»/«hurl»/«pitch» B to/at D.@@K-BD
 7534@2@po %@n@a «cast»/«hurl»/«pitch»/«throw», an act of -ing.@@
@@ -14982,7 +14982,7 @@
 8048@1@@1n@B is any «insect».@@B-
 8049@1@@af@a combining form of {selji}, «self».@@
 8050@1@@1a@B is «vain»/«narcissistic».@@B-
-8050@2@lopu %@1n@«vanity».@@
+8050@2@lopu %@n@«vanity».@@
 8051@1@@1n@B is a «reflector»/«mirror» <that which -s>.@@B-
 8052@1@@2v@K «give»/«devote»/«abandon» oneself to V.@@K-V
 8052@2@lopu %@n@«devotion», mass prop.@@
@@ -15010,7 +15010,7 @@
 8066@1@@1v@K «scratch» themselves.@@K-
 8067@1@@2v@K is/are «discreet»/«cautious»/«careful» about V.@@K-V
 8067@2@lopu %@n@«discretion»/«caution», mass property.@@
-8067@3@po %@1n@an instance of «discretion»/«caution»/«care» (about ...).@@
+8067@3@po %@n@an instance of «discretion»/«caution»/«care» (about ...).@@
 8068@1@@2a@B is «cautious about»/«careful of»/«wary»/«prudent», uses caution in doing V.@@B-V
 8068@2@@i@«beware»!/«take care»!/«look out»!, ... /o a 1st arg., an imperative.@@
 8068@3@@v@take «precautions with»/«look out for» ....@@
@@ -15081,10 +15081,10 @@
 8119@1@@2n@B is a «seed» of F, germ cell of plant ....@@B-F
 8120@1@@af@a combining form of {sitfa}, «location».@@
 8121@1@@3v@K «convert»/«permute» B, reverse the position of two objects in a sequence F.@@K-BF
-8121@2@po %@1n@a «conversion»/«permutation», a specific interchange of two objects in an ordered sequence.@@
+8121@2@po %@n@a «conversion»/«permutation», a specific interchange of two objects in an ordered sequence.@@
 8122@1@@2n@B is the «ground»/«soil»/«earth»/«dirt» in place F.@@B-F
 8123@1@@3v@K «place»/«localise» B at D.@@K-BD
-8123@2@po %@3n@a «placing»/«localisation», an event of placing ... at ....@@
+8123@2@po %@n@a «placing»/«localisation», an event of placing ... at ....@@
 8124@1@@3v@K «find»/«locate» B at point C.@@K-BC
 8124@2@@n@a (position) «finder», one who/that which locates.@@
 8124@3@fu %@n@a «location», a found position.@@
@@ -15093,7 +15093,7 @@
 8126@1@@2v@K «live»/«reside» at location B.@@K-B
 8126@2@@n@an «inhabitant»/«resident», a resident of ....@@
 8127@1@@5v@K «translate»/«shift» B to D from S via V, a transformation operation.@@K-BDSV
-8127@2@po %@1n@a «translation», a position shift.@@
+8127@2@po %@n@a «translation», a position shift.@@
 8128@1@@2n@B is the «address»/«coordinates» of location S.@@B-S
 8129@1@@3v@K «address» message/letter/parcel B to address D.@@K-BD
 8129@2@fu %@n@an «address» (of letter).@@
@@ -15149,13 +15149,13 @@
 8156@1@@1n@B is any «lion», non specific term.@@B-
 8157@1@@2v@K is «embarrassed» by V.@@K-V
 8157@2@lopo %@n@«embarrassment», mass states of self caused --.@@
-8157@3@po %@1n@an instance of «embarrassment», self caused.@@
+8157@3@po %@n@an instance of «embarrassment», self caused.@@
 8158@1@@2v@K «mock»/«ridicule»/«scorn» D contemptuously (intentional act).@@K-D
 8158@2@lopo %@n@«mockery»/«scorn»/«ridicule», mass states.@@
-8158@3@po %@1n@an instance of «mockery»/«scorn»/«ridicule».@@
+8158@3@po %@n@an instance of «mockery»/«scorn»/«ridicule».@@
 8159@1@@2v@N «embarrass» D by E (nonintentional cause).@@N-D
 8159@2@lopo %@n@«embarrassment», mass state.@@
-8159@3@po %@1n@an instance of «embarrassment», being -ed by outside cause.@@
+8159@3@po %@n@an instance of «embarrassment», being -ed by outside cause.@@
 8160@1@@2a@G is more «leonine»/«lion like» than J.@@G-J
 8161@1@@2v@K «roar»/«bellow» at D.@@K-D
 8161@2@po %@n@an instance of a «roar»/«bellow».@@
@@ -15217,7 +15217,7 @@
 8189@2@po %@n@an inst. of a «system crash».@@
 8190@1@@3v@K «reform» D by V.@@K-DV
 8190@2@fu %@n@a «reform», the change itself.@@
-8190@3@po %@1n@«reform»/an act of -ing.@@
+8190@3@po %@n@«reform»/an act of -ing.@@
 8191@1@@3v@K «learn system» N from S.@@K-NS
 8192@1@@3n@B is a «diagram»/«illustration» of S made by K.@@B-SK
 8193@1@@pp@«would»/«would certainly», a probability specific objective subjunctive operator; used before an argument, usually a {lepo} clause, to give the accompanying predicate a subjunctive sense (PA). E.g. {Mi hapci siovie lepo mi bragai} -- I am certainly happy in the possible world where I am king (I would certainly be happy if I were king). Cf. {siomia} for the subjective sense of this subjunctive.@@
@@ -15952,7 +15952,7 @@
 8572@1@@3v@K «avenge» V against D.@@K-VD
 8572@2@@a@«vengeful», pertaining to -ing.@@
 8572@3@@n@«avenger», one who -s.@@
-8572@4@po %@a@a «vengeance»/«revenge», a spec. act of -ing.@@
+8572@4@po %@n@a «vengeance»/«revenge», a spec. act of -ing.@@
 8573@1@@2v@K is/are «spiteful» toward D.@@K-D
 8573@2@lopu %@n@«spite», mass property.@@
 8573@3@po %@n@an instance of «spite».@@
@@ -16062,7 +16062,7 @@
 8631@1@@3v@K «defend» D against V.@@K-DV
 8631@2@@n@«defending» (... against ...), pertaining to -ing.@@
 8631@3@@n@«defender» (of ... against ...), one who -s.@@
-8631@4@po %@1n@a «defence» (... against ...), an instance of -ing.@@
+8631@4@po %@n@a «defence» (... against ...), an instance of -ing.@@
 8632@1@@3v@K «guard»/«protect» D against V.@@K-DV
 8632@2@@a@«guarding»/«protecting» (... against ...), pertaining to the action.@@
 8632@3@@n@«guardian»/«protector» (of ... against ...).@@
@@ -16636,7 +16636,7 @@
 8938@2@nu %@n@an «order» of food.@@
 8939@1@@2v@K «feed»/«cater to» (creatures) D.@@K-D
 8939@2@@n@«caterer».@@
-8939@3@lopo %@1n@«feeding»/«catering».@@
+8939@3@lopo %@n@«feeding»/«catering».@@
 8940@1@@2n@P is a «dish», food style served/used/made by S.@@P-S
 8940@2@lo %@n@«cuisine», all the dishes served by ....@@
 8941@1@@3v@K «nourish»/«provide» D with (food) B.@@K-DB
@@ -16875,7 +16875,7 @@
 9090@2@lopu %@n@«toleration» (of bad conditions ...), mass property.@@
 9091@1@@3v@K «solicit» D for copulation for price/reward C.@@K-DC
 9092@1@@2v@D is «viciously pleased» by N, e.g. smoking.@@D-N
-9092@2@po %@1n@an instance of «vice», vicious pleasure.@@
+9092@2@po %@n@an instance of «vice», vicious pleasure.@@
 9093@1@@1n@B is a «knave»/«wretch»/«rascal»/«rogue»/«villain», intended sense to be selected.@@B-
 9094@1@@3v@D have a «nightmare»/bad «dream» B about V.@@D-BV
 9094@2@nu %@n@a «nightmare», had by ... about ....@@
@@ -16886,7 +16886,7 @@
 9096@1@@2a@V is «sinister» to D.@@V-D
 9097@1@@1a@B is «sly».@@B-
 9098@1@@2a@G is more «devilish»/«diabolical»/«fiendish»/«satanic» than J.@@G-J
-9098@2@pu %@1a@a «fiendishness», sp. prop.@@
+9098@2@pu %@n@a «fiendishness», sp. prop.@@
 9099@1@@3v@K speak(s) «curse» B to D.@@K-BD
 9099@2@nu %@n@a «curse».@@
 9099@3@po %@n@an instance of «cursing».@@
@@ -17011,7 +17011,7 @@
 9169@3@@v@«agree»/«assent» to, by gesture to ....@@
 9169@4@po %@n@an «agreement», an act of -ing by gesture.@@
 9170@1@@2v@K «assent to»/«agree to»/«affirm» N.@@K-N
-9170@2@po %@a@an «affirmation»/«assent».@@
+9170@2@po %@n@an «affirmation»/«assent».@@
 9171@1@@p@«that», the last mentioned «remark»/«utterance»/«textual item» (DA).@@
 9172@1@@af@a combining form of {tomki}, «automatic».@@
 9173@1@@1n@B is a «robot»/«automaton», an automatic machine.@@B-
@@ -17129,7 +17129,7 @@
 9235@1@@3v@K «invert» D/«turn» ... «upsidedown», rotates 180° with respect to some axis N (the horizontal axis being the default).@@K-DN
 9235@2@nuo %@v@K «roll over» (self).@@
 9235@3@nuo % le vreti@v@K «about turn»/«turn about» (self).@@
-9235@4@po %@1n@«inversion», an act of inverting something.@@
+9235@4@po %@n@«inversion», an act of inverting something.@@
 9236@1@@2n@S is a «grandmother» of P.@@S-P
 9237@1@@2v@K «double»/«duplicate»/«make two of» B.@@K-B
 9237@2@po %@n@a «duplication», an act of doubling.@@
@@ -17432,7 +17432,7 @@
 9400@1@@af@a combining form of {tsime}, «criminally».@@
 9401@1@@3v@K «defraud» D of valuable(s) B.@@K-DB
 9401@2@@a@«fraudulent», pertaining to -ing.@@
-9401@3@po %@1n@«fraud»/an act of defrauding someone.@@
+9401@3@po %@n@«fraud»/an act of defrauding someone.@@
 9402@1@@3v@K «convict» D of crime V.@@K-DV
 9402@2@lopo %@n@«conviction», mass term.@@
 9402@3@nu %@a@one who is «convicted».@@
@@ -17464,7 +17464,7 @@
 9410@1@@3v@K «avenge» act V by act P.@@K-VP
 9410@2@@a@«vengeful», pertaining to -ing.@@
 9410@3@@n@«avenger», one who -es.@@
-9410@4@po %@a@a «vengeance», a spec. act of -ing.@@
+9410@4@po %@n@a «vengeance», a spec. act of -ing.@@
 9411@1@@3v@K «rob»/«steal» B from D.@@K-BD
 9411@2@@n@a «robber»/«thief», one who steals.@@
 9411@3@fu %@a@«robbed», of one who is stolen from.@@
@@ -17545,7 +17545,7 @@
 9455@1@@2n@B is a/the «boss»/«director»/«manager»/«superintendent» of F, person in charge of a work group.@@B-F
 9456@1@@3v@K «apprentice» to D in skill P.@@K-DP
 9456@2@@n@an «apprentice», with ... learning skill ....@@
-9456@3@po %@a@an «apprenticeship», a spec. instance of work training.@@
+9456@3@po %@n@an «apprenticeship», a spec. instance of work training.@@
 9457@1@@1n@B is «leisure», freedom from duties/responsibilities.@@B-
 9458@1@@1n@B is a female «thrush», bird of Spp. Turdus.@@B-
 9459@1@@2a@G is more «thrush like» than J.@@G-J
@@ -17812,7 +17812,7 @@
 9599@2@po %@n@a «bargain», an agreement to sell.@@
 9599@3@po nu %@n@a «bargain», an agreement to buy.@@
 9600@1@@2v@K «display»/«exhibit» B for sale.@@K-B
-9600@2@po %@2n@a «display»/«exhibition» of ....@@
+9600@2@po %@n@a «display»/«exhibition» of ....@@
 9601@1@@af@a combining form of {vendu}, «poison».@@
 9602@1@@3a@B is «poisonous»/«toxic» to life form S under conditions N.@@B-SN
 9602@2@@n@a «poison»/«toxin»/«venom», a spec. poisonous substance.@@
@@ -18114,7 +18114,7 @@
 9752@1@@3n@B is a «column»/«post» supporting load C in structure F.@@B-CF
 9753@1@@2a@G is «taller» than J, in the vertical dimension. Cf. {vrecoa}.@@G-J
 9753@2@@1a@«tall».@@
-9753@3@pu %@2n@the «stature» of ..., its height property.@@
+9753@3@pu %@n@the «stature» of ..., its height property.@@
 9754@1@@1n@B is a «cliff»/«bluff»/«crag», a vertical land face.@@B-
 9755@1@@2v@K «take off» «vertically» in gravity field F.@@K-F
 9755@2@@n@«vertical» «take off» aircraft, «VTOL».@@
