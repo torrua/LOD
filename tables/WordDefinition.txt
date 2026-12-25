@@ -12342,7 +12342,6 @@
 6578@1@@2n@B is a «part»/«role»/«character» in play/drama F.@@B-F
 6579@1@@2n@B is the «customer»/«client»/«patron» of service K.@@B-K
 6580@1@@2a@G is more «gradual»/less «sudden» than J.@@G-J
-6580@2@@av@«gradually», little by little.@@
 6580@3@@av@«gradually»/«little by little»/by «degrees», gradually, conv. of sudden.@@
 6580@4@pu %@n@a «gradualness», a spec. property.@@
 6581@1@@1n@B is an «invoice», a content list of a package.@@B-
@@ -15615,8 +15614,7 @@
 8389@1@@3a@G is «inferior» to J in social system/ hierarchy N.@@G-JN
 8389@2@lopu %@n@«inferiority», mass property.@@
 8390@1@@2n@V is «proper» social behaviour in situation N.@@V-N
-8390@2@no %@n@«improper»/«gauche».@@
-8390@3@no %@n@«improper» social behaviour in situation ....@@
+8390@3@no %@n@«improper»/«gauche» social behaviour in situation ....@@
 8390@4@no po %@n@an «impropriety»/«gaucherie»/«gaffe», a state or event of acting/being socially improper.@@
 8390@5@no pu %@n@«impropriety», a property.@@
 8390@6@po %@n@a state or event of acting/being socially «proper»/«correct».@@
