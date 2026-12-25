@@ -286,8 +286,8 @@
 205@1@@af@a combining form of {balma}, «sphere».@@
 206@1@@2a@G is more «spheroidal»/sphere like than J.@@G-J
 206@2@@n@a «spheroid», a sphere like, ball shaped thing.@@
-207@1@@1a@«spherical», pertaining to geometrical spheres.@@
-207@2@@3n@B is a «sphere», a geometrical figure with center C and radius C.@@B-CC
+207@1@@3n@B is a «sphere», a geometrical figure with center C and radius C.@@B-CC
+207@2@@1a@«spherical», pertaining to geometrical spheres.@@
 207@3@lopu %@1n@«sphericity» (mass term).@@
 207@4@pu %@1n@«sphericity», sp. property.@@
 208@1@@1n@B is a «globe», a spherical map.@@B-
@@ -4643,8 +4643,8 @@
 2471@1@@2n@P measures C in «magneton»(s), a unit of magnetic moment.@@P-C
 2472@1@@l@«M», Latin upper case letter, one of a pool of symbols.@@
 2473@1@@af@a combining form of {matci}, «machine».@@
-2474@1@@1av@«mechanically», pert. to a machine like behaviour.@@
-2474@2@@3a@G is (more) «mechanical» in action V (than J), a machine like behaviour.@@G-VJ
+2474@1@@3a@G is (more) «mechanical» in action V (than J), a machine like behaviour.@@G-VJ
+2474@2@@1av@«mechanically», pert. to a machine like behaviour.@@
 2475@1@@5v@K «fly» B to D from S via V.@@K-BDSV
 2475@2@@n@a «pilot»/«flier», pilot, one who flies machines.@@
 2475@3@po %@n@a «flight», an act of piloting, q.v.@@
@@ -9734,8 +9734,8 @@
 5233@1@@af@a combining form of «no».@@
 5234@1@@pp@«despite» (reason) ..., used before designations of unjustified outcomes.@@
 5235@1@@c@«even though»/«although», of unproductive reasons, with {ki} in '{norauki ... ki}; despite ..., ...'.@@
-5236@1@@1av@«awkward» (-ly).@@G-J
-5236@2@@2a@G is more «awkward»/«clumsy» than J.@@
+5236@1@@2a@G is more «awkward»/«clumsy» than J.@@G-J
+5236@2@@1av@«awkward» (-ly).@@
 5236@3@lopu %@1n@«clumsiness»/«awkwardness» (mass term).@@
 5236@4@pu %@1n@«clumsiness»/«awkwardness» (spec. instance).@@
 5237@1@@2a@V is «impossible» under conditions N.@@V-N
@@ -11986,8 +11986,8 @@
 6371@6@po no %@n@an «inattention», a state of being -ive.@@
 6371@7@pu %@n@an «attentiveness»/«attention», a spec. property.@@
 6371@8@pu no %@n@an «inattention», a spec. property.@@
-6372@1@@2a@«intriguing» to ....@@K-DV
-6372@2@@3v@K «intrigue» D by V, seize the attention of.@@
+6372@1@@3v@K «intrigue» D by V, seize the attention of.@@K-DV
+6372@2@@2a@«intriguing» to ....@@
 6372@3@nu %@a@«intrigued» by ... (person)and action ....@@
 6373@1@@3v@K «fascinate», hold the attention of D with/by V.@@K-DV
 6373@2@nu %@v@be «fascinated by», conv. of fascinate.@@
@@ -12278,8 +12278,8 @@
 6541@3@@ph@«bordering on», to be nearly/approximately ....@@
 6542@1@@3n@K «moderate» (the amount of) B caused/used by D.@@K-BD
 6542@2@po %@n@an instance of «moderation».@@
-6543@1@@1a@«sober»/«moderate»/«temperate», not extreme.@@G-JB
-6543@2@@3a@G is more «moderate»/less «extreme» than J in quality B.@@
+6543@1@@3a@G is more «moderate»/less «extreme» than J in quality B.@@G-JB
+6543@2@@1a@«sober»/«moderate»/«temperate», not extreme.@@
 6543@3@@av@«moderately»/«pretty»/«quite»/«rather», rather.@@
 6543@4@lopu %@n@«moderation»/«moderateness», mass prop.@@
 6543@5@po %@n@a «moderation», a state/condition.@@
@@ -14108,8 +14108,8 @@
 7543@1@@af@a combining form of {re}, «most of».@@
 7544@1@@2v@be (in) the «majority» (of ...).@@
 7545@1@@af@a combining form of {resfu}, «garment».@@
-7546@1@@2v@«attire»/«clothe» ... in ..., put ... on ....@@K-DB
-7546@2@@3v@K «put on»/«dress» D in/with B.@@
+7546@1@@3v@K «put on»/«dress» D in/with B.@@K-DB
+7546@2@@2v@«attire»/«clothe» ... in ..., put ... on ....@@
 7547@1@@2n@V is a/the way/style/manner of «dressing» of K.@@V-K
 7547@2@@n@a manner of «dress», a way of dressing of ....@@
 7548@1@@1n@B is a «garment»/piece of «clothing».@@B-
@@ -16546,8 +16546,8 @@
 8888@1@@2n@B is a «windshield»/«windscreen» of vessel/vehicle F.@@B-F
 8889@1@@4v@K «motor»/«go by car» to D from S via V.@@K-DSV
 8890@1@@1n@B is «traffic», in the vehicle sense.@@B-
-8891@1@@2a@«shocked»/«appalled» by ..., of that which shocks.@@K-DV
-8891@2@@3v@K «shock» D by V.@@
+8891@1@@3v@K «shock» D by V.@@K-DV
+8891@2@@2a@«shocking»/«appalling» to ..., of that which shocks.@@
 8891@3@nu %@a@«shockable», capable of being -ed.@@
 8891@4@nu %@n@a «shock», to the recipient.@@
 8891@5@po %@n@a «shock», a spec. event of shocking ....@@
@@ -16926,8 +16926,8 @@
 9118@1@@4a@G is more «attractive» than J to D in features N.@@G-JDN
 9118@2@lopu %@n@«attractiveness», mass prop.@@
 9118@3@nu %@a@more «unattractive» than ... to ..., conv.@@
-9119@1@@1a@«smart»/«dashing».@@G-J
-9119@2@@2a@G is «smarter»/more «dashing» than J.@@
+9119@1@@2a@G is «smarter»/more «dashing» than J.@@G-J
+9119@2@@1a@«smart»/«dashing».@@
 9120@1@@1n@B is some «thymine», a pyrimidine component of nucleic acid.@@B-
 9121@1@@2n@B is a «thymus» of F, a gland.@@B-F
 9122@1@@af@a combining form of {tinmo}, «ink».@@
@@ -18114,8 +18114,8 @@
 9751@2@@a@«short», less tall than ....@@
 9751@3@lopu %@n@«shortness», mass prop.@@
 9752@1@@3n@B is a «column»/«post» supporting load C in structure F.@@B-CF
-9753@1@@1a@«tall».@@G-J
-9753@2@@2a@G is «taller» than J, in the vertical dimension. Cf. {vrecoa}.@@
+9753@1@@2a@G is «taller» than J, in the vertical dimension. Cf. {vrecoa}.@@G-J
+9753@2@@1a@«tall».@@
 9753@3@pu %@2n@the «stature» of ..., its height property.@@
 9754@1@@1n@B is a «cliff»/«bluff»/«crag», a vertical land face.@@B-
 9755@1@@2v@K «take off» «vertically» in gravity field F.@@K-F
@@ -18381,8 +18381,8 @@
 9886@2@@a@«exporting» (... to ... from ...).@@
 9886@3@@n@«exporter» (of ... to ... from ...).@@
 9886@4@nu %@1n@an «export» (by ... to ... from ...).@@
-9887@1@@1n@a «screen». E.g. sunscreen, sieves, windscreen, viewscreen etc.@@K-BFB
-9887@2@@4v@K «screen»/«sift»/«strain»/«turn» away/out B from set F retaining B(1).@@
+9887@1@@4v@K «screen»/«sift»/«strain»/«turn» away/out B from set F retaining B(1).@@K-BFB
+9887@2@@1n@a «screen». E.g. sunscreen, sieves, windscreen, viewscreen etc.@@
 9888@1@@1n@B is a «sieve».@@B-
 9889@1@@2pp@N is «out»/«outside» of B.@@N-B
 9889@2@@a@«exterior»/«out»/«outer»/«outside»/«external», outside of ....@@
