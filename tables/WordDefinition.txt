@@ -10,7 +10,7 @@
 9@1@@2n@B is a «chair table» in vehicle F (as found in aircraft).@@B-F
 10@1@@2n@B is a «doe»/«hind»/«female deer» of region/range S.@@B-S
 11@1@@1a@G is more cervine/«deer like» than J.@@G-J
-12@1@@2n@B is an «fawn»/infant «deer» of region/range S.@@B-S
+12@1@@2n@B is a «fawn»/infant «deer» of region/range S.@@B-S
 13@1@@2n@B is a «hart»/«stag»/male «deer» of region/range S.@@B-S
 14@1@@1n@B is a «deer», a member of the Cervidae, of region S.@@B-S
 15@1@@1n@B is a «Caesarean», an operation to deliver a child.@@B-
@@ -98,7 +98,7 @@
 66@1@@1a@«albuminuric», having albuminuria.@@K-
 66@2@@1v@K suffer(s) from «albuminuria», the presence of albumin in the urine.@@
 66@3@lopo %@n@«albuminuria», collective term for the condition.@@
-67@1@@1n@B is an «alcionarian», an invertebrate of the subclass Alcyonium.@@B-
+67@1@@1n@B is an «alcyonarian», an invertebrate of the subclass Alcyonium.@@B-
 68@1@@1n@B is an «aldehyde», a volatile fluid from the oxidation of alcohols.@@B-
 69@1@@2n@B is an «alga» of habitat S.@@B-S
 70@1@@2a@B is «allergic» to V.@@B-V
@@ -154,7 +154,7 @@
 109@1@@2n@B is a «goose» (female), an anseridine bird of species F.@@B-F
 110@1@@1a@B is «goose like».@@B-
 111@1@@1n@B is a «gosling», an immature goose of species F.@@B-F
-112@1@@2n@B is a «gander», an male anseridine bird of species F.@@B-F
+112@1@@2n@B is a «gander», a male anseridine bird of species F.@@B-F
 113@1@@1n@B is a generic member of the «goose» family, an anseridine bird of species F.@@B-F
 114@1@lao %@na@«Anthropoidea», the suborder of Primates which includes the monkeys, apes and humans.@@
 115@1@@1n@B is an «antigen», a substance provoking formation of an antibody.@@B-
@@ -259,7 +259,7 @@
 190@2@@n@a «builder»/«constructor»/«erector», one who -s.@@
 190@3@lopo %@n@«building»/«construction» (mass act).@@
 190@4@nu %@a@«buildable»/«constructable»/«erectable», capable of being -ed.@@
-190@5@nu %@n@a/the a «building»/«construction»/«erection», the thing built.@@
+190@5@nu %@n@a/the «building»/«construction»/«erection», the thing built.@@
 190@6@po %@n@a sp. act of «building»/«construction».@@
 191@1@@2a@B is «unstable»/«unsteady», has a poor sense of balance under conditions N.@@B-N
 192@1@@2a@B is «well balanced», has a strong sense of balance under conditions N.@@B-N
@@ -726,7 +726,7 @@
 462@1@@4v@K «interpret»/«clarify» V as P for D.@@K-VPD
 462@2@@n@an «interpreter».@@
 462@3@fu %@n@an «interpretation»/«clarification» (of ... by ... for ...).@@
-462@4@po %@n@an instance of «interpretaion»/«clarification» (of ... as ... for ...).@@
+462@4@po %@n@an instance of «interpretation»/«clarification» (of ... as ... for ...).@@
 463@1@@2n@V is a «gesture»/behavioral «sign» meaning P.@@V-P
 463@2@lo %@n@«gesture» (mass term).@@
 464@1@@2v@K «gesture»(s) to D.@@K-D
@@ -836,8 +836,8 @@
 524@1@@2vi@D «bleed»(s) (person/animal) from conditions S.@@D-S
 524@2@@a@«bleeding», pertaining to -ing.@@
 524@3@@n@«bleeder»/«haemophiliac», one subject to -ing.@@
-524@4@lopo %@n@«haemhorrhage», mass term.@@
-524@5@po %@n@a «haemhorrhage», an instance of -ing.@@
+524@4@lopo %@n@«haemorrhage», mass term.@@
+524@5@po %@n@a «haemorrhage», an instance of -ing.@@
 525@1@@art@«a»/«an», in 'a man ... '{ba mrenu}, some x is a man'.@@
 525@2@@ph@at «least» one /some ... <, a non designating variable>.@@
 525@3@@p@«something»/«someone» x, 3rd non designating variable of the {ba} series.@@
@@ -924,7 +924,7 @@
 580@1@@2n@B is a «palace»/royal «residence» of D.@@B-D
 580@2@@a@«palatial», of palaces.@@
 581@1@@2n@B is a «prince» of kingdom F.@@B-F
-582@1@@1a@B is «brachycephalic»/«bracheocephalic», short headed.@@B-
+582@1@@1a@B is «brachycephalic»/«brachycephalic», short headed.@@B-
 583@1@@2n@B is a «brachiopod» of species F, of the genus Brachiopoda.@@B-F
 584@1@@2n@a «native» to/of ....@@B-F
 584@2@@2v@B is/are «native» to/of F.@@
@@ -972,7 +972,7 @@
 599@4@lopu %@n@«bravery»/«courage», mass term.@@
 599@5@po %@n@the «bravery»/«courage», a spec. act/event.@@
 599@6@pu %@n@the «bravery»/«courage», a spec. property.@@
-600@1@@1n@B is a «brick», a ceramic parallelipiped.@@B-
+600@1@@1n@B is a «brick», a ceramic parallelepiped.@@B-
 600@2@@a@(made of) «brick».@@
 600@3@lo %@n@«brick», mass term.@@
 601@1@@3a@G is «brighter»/more «brilliant» than J by C.@@G-JC
@@ -1463,7 +1463,7 @@
 886@1@@4v@K «steer» D in direction/course V with mechanism B.@@K-DVB
 886@2@@n@«helmsman»/«steersman».@@
 887@1@@af@a combining form of {dipri}, «dear».@@
-888@1@@1a@B is «darliing»/«dearest», used to address a beloved one.@@B-
+888@1@@1a@B is «darling»/«dearest», used to address a beloved one.@@B-
 889@1@@2v@K is «fond of» D/feel «affection for» ... /feels that ... is dear/precious.@@K-D
 889@2@@a@«affectionate»/«fond of», of those who feel -ion.@@
 889@3@po %@n@an «affection»/«fondness», a spec. state of feeling.@@
@@ -1691,7 +1691,7 @@
 1006@1@@af@a combining form of {citre}, «thread».@@
 1007@1@@2n@B is a «fringe» on F.@@B-F
 1008@1@@2n@B is a «filament»/«fiber» of F.@@B-F
-1009@1@@1n@B is some «cytocine».@@B-
+1009@1@@1n@B is some «cytosine».@@B-
 1010@1@@2n@B is a «detail»/«particular»/minor «feature» of/about F.@@B-F
 1011@1@@3v@K «spin» material S into thread P.@@K-SP
 1012@1@@1n@B is a (piece of) «thread» of substance S.@@B-S
@@ -1720,7 +1720,7 @@
 1026@1@@2v@K «date»/determine the «date of» V.@@K-V
 1027@1@@2n@B is the «end point»/«termination» of interval/period F.@@B-F
 1027@2@@vt@«terminate», be the end of ....@@
-1027@3@nu %@a@«terminated», of ended entervals.@@
+1027@3@nu %@a@«terminated», of ended intervals.@@
 1028@1@@2n@B is a «school» of community F.@@B-F
 1028@2@@a@«school», pert. to schools.@@
 1029@1@@3n@G is a «long time»/«longer time» than J by interval C.@@G-JC
@@ -1842,7 +1842,7 @@
 1073@2@po %@n@a «whisper», a specific instance.@@
 1074@1@@3v@K «whisper» to D about V.@@K-DV
 1074@2@po %@n@a «whisper», a specific instance.@@
-1075@1@@3v@B «behaves like»/«quits oneself as»/«models oneself on» model/standard S in sitution(s) N. E.g. {Clibiu lo mrenu!} -- Behave/Quit ye like men!@@B-SN
+1075@1@@3v@B «behaves like»/«quits oneself as»/«models oneself on» model/standard S in situation(s) N. E.g. {Clibiu lo mrenu!} -- Behave/Quit ye like men!@@B-SN
 1075@2@lopo %@n@«role playing», the mass of.@@
 1075@3@nu %@n@is a «role model» for ... in situation(s) ....@@
 1075@4@po %@n@«role playing», a spec. event.@@
@@ -1859,7 +1859,7 @@
 1081@1@@2n@P is a «leaf» of S.@@P-S
 1081@2@lo %@n@«foliage»/«leaves», mass term.@@
 1082@1@@3a@B is «alike»/«similar to»/«like» B in features N.@@B-BN
-1082@2@@n@a «likeness», that which is similiar to ....@@
+1082@2@@n@a «likeness», that which is similar to ....@@
 1082@3@fu %@n@a «similarity», that in which ... is -lar.@@
 1082@4@pu %@n@a «similarity», a property of like things.@@
 1083@1@@3n@N is a straight «line» passing through points B and B.@@N-BB
@@ -2368,7 +2368,7 @@
 1342@2@@a@«cupric» / ous, pert. to copper.@@
 1343@1@@af@a combining form of {curca}, «safe».@@
 1344@1@@2a@B is «safe»/«secure» from danger V.@@B-V
-1344@2@lopo %@n@«safetysecurity»/«assurance», mass state.@@
+1344@2@lopo %@n@«safety»/«security»/«assurance», mass state.@@
 1344@3@pu %@n@a «safety»/«assurance», a spec. property of being safe.@@
 1345@1@@2v@be/become B is «guarded»/«protected»/«secure»/«preserved» from (danger) N, intransitive.@@B-N
 1345@2@@a@«guarded»/«protected», of that which is -ed.@@
@@ -2666,7 +2666,7 @@
 1495@3@@pp@(that ... is) «probable»/«likely» under conditions ..., used before state/event terms. E.g. {Da mamla dau ta} -- (That) X is a mammal is likely under those conditions.@@
 1496@1@@pp@«should»/«would probably», a probability specific subjective subjunctive operator; used before an argument, usually a {lepo} clause, to give the accompanying predicate a subjunctive sense (PA). E.g. {Mi hapci daumia lepo mi bragai} -- I am probably happy in the mental place where I am king (I would probably be happy if I were king).@@
 1497@1@@pp@«should»/«would probably», a probability specific objective subjunctive operator; used before an argument, usually a {lepo} clause, to give the accompanying predicate a subjunctive sense (PA). E.g. {Mi hapci dauvie lepo mi bragai} -- I am probably happy in the possible world where I am king (I would probably be happy if I were king). Cf. {daumia} for the subjective sense of this subjunctive.@@
-1497@2@% ba@ph@«should»/«would probably», as used in objective subjunctive sentences in which the causal condition is missing. E.g. {Mi hapci dauvie ba} -- I would probably be happy (in some possible world/under some unspecified condition x). Cf. {daumia ba} for the suobjective sense of this subjunctive.@@
+1497@2@% ba@ph@«should»/«would probably», as used in objective subjunctive sentences in which the causal condition is missing. E.g. {Mi hapci dauvie ba} -- I would probably be happy (in some possible world/under some unspecified condition x). Cf. {daumia ba} for the subjective sense of this subjunctive.@@
 1498@1@@af@a combining form of {danza}, «want».@@
 1499@1@@4v@K «tempt» D to do V by inducement N (intentionally).@@K-DVN
 1499@2@@n@«tempter», one who -s.@@
@@ -2674,7 +2674,7 @@
 1499@4@nu %@a@«tempted» (by ... to ... &means ...).@@
 1499@5@po %@n@an instance of «temptation».@@
 1500@1@@2a@D is «obstinate»/«wilful»/«stubborn» in matter N.@@D-N
-1500@2@lopu %@n@«obstinacy»/«stubborness»/«wilfulness», mass property.@@
+1500@2@lopu %@n@«obstinacy»/«stubbornness»/«wilfulness», mass property.@@
 1501@1@@2a@K is «compliant» in matter V.@@K-V
 1501@2@@n@a «yes man», one who tends to agree to anothers wishes.@@
 1501@3@lopu %@n@«compliance», mass property.@@
@@ -2783,7 +2783,7 @@
 1556@1@@2n@V is a «contribution» to the knowledge of N.@@V-N
 1557@1@@1n@N is a science of «epistemology», the study of the nature and grounds of knowledge.@@N-
 1557@2@@a@«epistemological», pert. to epistemology.@@
-1558@1@@1n@K is a «epistomologist».@@K-
+1558@1@@1n@K is a «epistemologist».@@K-
 1559@1@@1n@N is a «discipline»/«subject», knowledge system.@@N-
 1560@1@@1n@N is a «sociological» fact/law/principle about human knowing.@@N-
 1560@2@lo %@n@the «sociology» of knowledge.@@
@@ -2950,7 +2950,7 @@
 1621@2@lo %@n@the «air force» of polity ....@@
 1622@1@@3v@K «vanquish»/«conquer»/«defeat» D in war V.@@K-DV
 1622@2@@a@«victorious»/«conquering», of vanquishers/conquerors.@@
-1622@3@@n@a «conquerer»/«vanquisher»/«victor», one who -s.@@
+1622@3@@n@a «conqueror»/«vanquisher»/«victor», one who -s.@@
 1622@4@nu %@a@«conquered»/«vanquished», pertaining to those -ed.@@
 1622@5@nu %@n@a «conquest», a -ed people/thing.@@
 1622@6@po %@n@a «vanquishment»/«conquest»/«defeat»/«victory», an act of -ing.@@
@@ -3221,7 +3221,7 @@
 1767@1@@2v@K «deny» doing/having done V.@@K-V
 1767@2@po %@n@«denial», an act of -ing that one did ....@@
 1768@1@@2v@K «refuse» to do/have done V.@@K-V
-1768@2@po %@n@a a «refusal», an act of -ing to do ....@@
+1768@2@po %@n@a «refusal», an act of -ing to do ....@@
 1769@1@@3v@K «resist» (force) N by V.@@K-NV
 1769@2@@a@«resisting»/«stubborn», of that which/one who -s doing ....@@
 1769@3@@n@«resister»(of ... by ...), one who -s.@@
@@ -3464,7 +3464,7 @@
 1895@2@@n@a «failure», one who fails to achieve ....@@
 1895@3@lopo %@n@«failure», mass term of acts.@@
 1895@4@po %@n@a «failure», a spec. act of -ing.@@
-1895@5@pu %@n@«fraility», a property of something that fails.@@
+1895@5@pu %@n@«frailty», a property of something that fails.@@
 1896@1@@2n@N is a «contradiction» of N, a sentence which contradicts another.@@N-N
 1897@1@@3v@K «refute» (untruth) S by P.@@K-SP
 1897@2@fu %@n@«refutation», that which refutes.@@
@@ -3925,7 +3925,7 @@
 2123@6@po %@n@a «fertility», a state of being fertile.@@
 2123@7@pu %@n@a «fertility», a prop. of a specific soil.@@
 2123@8@pu nu %@n@an «infertility», a spec. property.@@
-2124@1@@2n@B is a «staff sergeant» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murfertro} -- petty officer first class.@@B-F
+2124@1@@2n@B is a «staff sergeant» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murfertro} -- petty officer first class.@@B-F
 2125@1@@af@a combining form of {festi}, «waste».@@
 2126@1@@1n@B is a piece of «scrapiron»/waste «iron»/«junk».@@B-
 2126@2@lo %@n@«scrapiron», mass term.@@
@@ -4126,7 +4126,7 @@
 2217@4@nu %@a@«uncertain», thought to be uncertain by ....@@
 2217@5@nu %@n@an «uncertainty», a thing thought to be uncertain.@@
 2217@6@po %@n@an «uncertainty»/lack of conviction about ..., a spec. state of -ty.@@
-2217@7@pu %@n@an «uncertainty»/«unsuress», a spec. property of one who is unconvinced.@@
+2217@7@pu %@n@an «uncertainty»/«unsureness», a spec. property of one who is unconvinced.@@
 2217@8@pu nu %@n@an «uncertainty»/«incertitude»/«inassurance», a spec. property of not being convincing.@@
 2218@1@@1n@B «gleam», by reflected light.@@B-
 2218@2@po %@n@a «gleam» (from ...), from a reflection.@@
@@ -4165,11 +4165,11 @@
 2238@2@@n@a source of «information» (clerk, notice board, TV screen).@@
 2238@3@fu %@n@some «flight» «information», a spec. item.@@
 2238@4@po %@n@an act of giving «information».@@
-2239@1@@2v@K performs «aerobatic» manoevre(s) P.@@K-P
-2239@2@@n@K is an «aerobatic» flyer, performing manoevre(s) P.@@
-2239@3@lo nu %@n@«aerobatics», mass term for -ic manoevres.@@
+2239@1@@2v@K performs «aerobatic» manoeuvre(s) P.@@K-P
+2239@2@@n@K is an «aerobatic» flyer, performing manoeuvre(s) P.@@
+2239@3@lo nu %@n@«aerobatics», mass term for -ic manoeuvres.@@
 2239@4@lopo %@n@«aerobatics», the mass of such events.@@
-2239@5@nu %@n@a sp. «aerobatic» manoevre.@@
+2239@5@nu %@n@a sp. «aerobatic» manoeuvre.@@
 2239@6@po %@a@«aerobatic», pert. to aerobatic flight.@@
 2239@7@po %@n@an event of «aerobatic» flight.@@
 2240@1@@2n@B is an «airport» of place F.@@B-F
@@ -4348,7 +4348,7 @@
 2333@1@@4v@K «convinces» D/makes ... convinced of the truth of sentence B by action V.@@K-DBV
 2333@2@ju %@a@«convincing», of some act that -s.@@
 2333@3@po %@n@«convincing» someone, a state/process of ...'s convincing ... of ... by ... V (K-DBV).@@
-2334@1@@2a@G is (more) «hardy»/«rugged»/«sturdy»/«vigourous» (than ...) J.@@G-J
+2334@1@@2a@G is (more) «hardy»/«rugged»/«sturdy»/«vigorous» (than ...) J.@@G-J
 2334@2@lopu %@n@«hardiness»/«sturdiness»/«vigour», mass property.@@
 2335@1@@3v@K «vividly remember» B about V.@@K-BV
 2335@2@nu %@3v@«impress»/«burn into» ... in the memory of ... about ....@@
@@ -4454,7 +4454,7 @@
 2378@1@@1n@B is a «tetrahedron».@@B-
 2379@1@@2n@«fourth» (4th) term/member of series y, an ordinal predicate.@@
 2380@1@@2n@B is a «quadrangle» with vertices C.@@B-C
-2380@2@@a@«quadrangular», pert. to quandrangles.@@
+2380@2@@a@«quadrangular», pert. to quadrangles.@@
 2381@1@@1n@B is a «fork», any tined/pronged instrument.@@B-
 2381@2@pu %@n@a «fork», a splitting or 'Y' shape, "There was a fork in the road."@@
 2382@1@@2n@B is a «four place» property/relation among F, collection.@@B-F
@@ -4483,7 +4483,7 @@
 2394@1@@2n@N is a (space time) «region» occupied by system/process B.@@N-B
 2394@2@@n@a «space time» region occupied by system/process ....@@
 2394@3@lo %@n@«space time», mass term.@@
-2395@1@@2n@B is a «sergeant» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murfortro} -- petty officer second class.@@B-F
+2395@1@@2n@B is a «sergeant» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murfortro} -- petty officer second class.@@B-F
 2396@1@@af@a combining form of {fosli}, «force».@@
 2397@1@@2v@K «subjugate»/«impose rule» on D.@@K-D
 2397@2@nu %@n@a «subject», of subjugation, conv. form.@@
@@ -4625,7 +4625,7 @@
 2458@7@pu %@n@a «comfort», a prop. of -able person.@@
 2458@8@pu nu %@n@a «comfort», a prop. of a -able object/setting.@@
 2459@1@@3n@B is a «company»/«firm» chartered by country/government/agency K for purpose P.@@B-KP
-2459@2@nu %@n@the «host country»/ «governent»/«chartering agency» of company ....@@
+2459@2@nu %@n@the «host country»/ «government»/«chartering agency» of company ....@@
 2460@1@@2n@B is a «businessman»/«shopowner» of business F.@@B-F
 2461@1@@1n@B is a «computer».@@B-
 2462@1@@af@a combining form of {konte}, «count».@@
@@ -4840,7 +4840,7 @@
 2612@1@@1a@B is «Mexican», an aspect of Mexican culture.@@B-
 2613@1@@1n@B is a «Mexican American».@@B-
 2614@1@@2n@B is an «eyebrow» of F.@@B-F
-2615@1@@1n@B is an «oculist»/«opthalmologist».@@B-
+2615@1@@1n@B is an «oculist»/«ophthalmologist».@@B-
 2616@1@@af@a combining form of {merli}, «measure».@@
 2617@1@@1v@K «pace»/«walk» with rhythmic/measured steps.@@K-
 2617@2@@n@a «pacer», one who takes measured steps.@@
@@ -4961,7 +4961,7 @@
 2685@2@@a@«anterior»/«frontal», frontal.@@
 2685@3@@n@an/the «anterior»/«front», front part of ....@@
 2686@1@@3v@K «promote» D by N, aggressively market.@@K-DN
-2686@2@po %@1n@a «promotion», spec. inst. of agressive marketing.@@
+2686@2@po %@1n@a «promotion», spec. inst. of aggressive marketing.@@
 2687@1@@1n@B is an «apron», a protective garment.@@B-
 2688@1@@2a@G is «fresher than» J, of foods/organic things ....@@G-J
 2688@2@@a@«fresh», incomplete form.@@
@@ -5089,7 +5089,7 @@
 2742@1@@3n@K feel(s) «obliged»/«obligated» by rule/custom S to do P.@@K-SP
 2742@2@fu %@n@a «obligation» by rule or custom.@@
 2743@1@@op@reorders the 1st three places of a predicate as 312.@@
-2744@1@@mod@3rd «reflexive», equivalent to inserting a third argument identical to the first argument. C.f. {nuo}.@@
+2744@1@@mod@3rd «reflexive», equivalent to inserting a third argument identical to the first argument. Cf. {nuo}.@@
 2745@1@@af@a combining form of {fu}, third place «passive».@@
 2746@1@@3n@N is a «condition»/«circumstance»/«factor» in the situation V of F.@@N-VF
 2746@2@po %@a@is «conditional», an event of something being a condition.@@
@@ -5525,7 +5525,7 @@
 2944@1@@2n@F is the «genus» of B.@@F-B
 2945@1@@1n@B is a «biplane»/«triplane» (any aircraft with more than one set of wings).@@B-
 2946@1@@2v@K «appeal» judgment N.@@K-N
-2946@2@@n@«appelant», one who -s a judgment.@@
+2946@2@@n@«appellant», one who -s a judgment.@@
 2946@3@po %@n@an «appeal», a spec. instance.@@
 2947@1@@2n@V is a «case»/«token»/«instance»/«recurrence»/«recurrent instance of» N.@@V-N
 2947@2@@a@«another»/«different»/«other», pert. to recurrent instances.@@
@@ -5593,7 +5593,7 @@
 2975@1@@1n@B is a «Gymnorhina», a genus of bird.@@B-
 2976@1@@1n@F is a «Gymnorhinus», a genus of bird.@@F-
 2977@1@@af@a combining form of {ginru}, «root».@@
-2978@1@@2a@B is «redical» about V, as in 'has -- opinions'.@@B-V
+2978@1@@2a@B is «radical» about V, as in 'has -- opinions'.@@B-V
 2978@2@@n@a «radical» (about ...).@@
 2979@1@@2v@P «come»/«proceed»/«derive»/«arise»/«originate» from/in S.@@P-S
 2979@2@nu %@a@«original», pert. to sources/derivations.@@
@@ -5778,7 +5778,7 @@
 3079@1@@3v@K «esteem»/«honor» D for doing/being V.@@K-DV
 3079@2@lopo %@n@«esteem»/«honour»/«honor», mass term of acts.@@
 3079@3@lopu nu %@n@«honor»/«honour», mass term of properties.@@
-3079@4@nu %@a@«honoured»/«esteemedhonourable»/«estimable»/«honored»/«honorable».@@
+3079@4@nu %@a@«honoured»/«esteemed»/«honourable»/«estimable»/«honored»/«honorable».@@
 3079@5@po %@n@an «esteem»/«honour»/«honor», a spec. act of honoring.@@
 3079@6@pu nu %@n@an «honor»/«honour», a spec. property of being -ed.@@
 3080@1@@1n@B is a piece/«blade» of «grass», a grassy plant.@@B-
@@ -6006,7 +6006,7 @@
 3180@1@@1a@N is «upright»/(self) «righteous».@@N-
 3181@1@@2a@V is «in»/«on time for» purpose P, as of acts/events.@@V-P
 3181@2@@a@«timely», of acts done on time.@@
-3181@4@lopu %@n@«timliness», mass term of props.@@
+3181@4@lopu %@n@«timeliness», mass term of props.@@
 3181@5@pu %@n@a «timeliness», a spec. property.@@
 3182@1@@1v@B «live well».@@B-
 3182@2@lopo %@n@«welfare», mass instances.@@
@@ -6129,7 +6129,7 @@
 3231@2@@a@«mysterious»/«curious», an inexplicable event.@@
 3231@3@nu %@a@«mystified», of one who finds the event inexplicable.@@
 3232@1@@af@a combining form of {gusto}, «taste».@@
-3233@1@@3v@K «flavorseason» D with B.@@K-DB
+3233@1@@3v@K «flavor»/«season» D with B.@@K-DB
 3233@2@fu %@n@a «seasoning»/«flavoring», as used to give flavor.@@
 3233@3@nu %@a@«seasoned»/«flavored», given flavor(s) ....@@
 3234@1@@1a@B is «taste impaired»/«tasteblind».@@B-
@@ -6462,7 +6462,7 @@
 3413@1@@3v@K «do» P on behalf/for the sake of D /«intend» ... to help ....@@K-PD
 3413@2@@av@for the «sake of» ....@@
 3414@1@@3v@K «resort» to V for D.@@K-VD
-3415@1@@2n@B arethe «staff» of F, general term for staff of all sorts.@@B-F
+3415@1@@2n@B are the «staff» of F, general term for staff of all sorts.@@B-F
 3416@1@@3v@K treat D for N with «heliotherapy».@@K-DN
 3416@2@@n@a «heliotherapist».@@
 3416@3@po %@n@an instance of «heliotherapy».@@
@@ -6859,7 +6859,7 @@
 3661@1@@c@«still»/«yet»/«nevertheless»/«all the same»/«even» (so), of unentailed concl'ns (even so, it's true).@@
 3662@1@@c@«hence»/«consequently»/«therefore»/«thus»/«so», of justified consequences, as in 'so I won'.@@
 3663@1@@c@«hence»/«consequently»/«therefore»/«thus»/«so», of entailed consequences, as in 'so 2 is prime.'.@@
-3664@1@@i@I «expect»/in all likelyhood ..., exp. of moderate belief.@@
+3664@1@@i@I «expect»/in all likelihood ..., exp. of moderate belief.@@
 3664@2@@i@«apparently»/«probably»/it is «likely that» ..., exp. of moderate belief.@@
 3664@3@@i@it is «probable that»/I «think so»/that ..., exp. of moderate belief.@@
 3665@1@@1n@B is some «iodine», element 53 (I).@@B-
@@ -7134,7 +7134,7 @@
 3826@5@lopo %@n@«youth», mass term of states.@@
 3826@6@po %@n@«youth», a spec. state of being young.@@
 3826@7@pu %@n@the «youth»/«youthfulness», a spec. property of being young.@@
-3827@1@@mod@4th reflexive. Equivalent to inserting a fourth argument identical to the first argument. C.f. {nuo}.@@
+3827@1@@mod@4th reflexive. Equivalent to inserting a fourth argument identical to the first argument. Cf. {nuo}.@@
 3828@1@@af@a combining form of {djupo}, «support».@@
 3829@1@@3v@K «rally» behind D for P, get together for support.@@K-DP
 3830@1@@3v@K «think»/«opine»/tentatively «believe» that N is true of S.@@K-NS
@@ -7418,7 +7418,7 @@
 3960@3@lo %@n@«Canadian» culture, mass term.@@
 3961@1@@1n@B is a «bitch»/«female dog».@@B-
 3962@1@@2a@G is more «canine»/«dog like» than J.@@G-J
-3963@1@@3a@B is in «reach»/«accessable» to D from S.@@B-DS
+3963@1@@3a@B is in «reach»/«accessible» to D from S.@@B-DS
 3963@2@pu %@n@an «accessibility», a specific property.@@
 3964@1@@1n@B is a «puppy»/«pup», an infant dog.@@B-
 3965@1@@1n@B is a male «dog».@@B-
@@ -7522,7 +7522,7 @@
 4012@2@@a@«cardiac», pert. to hearts.@@
 4013@1@@2n@B is a «carcinogen» causing N, cancer causing substance.@@B-N
 4014@1@@2a@G is more «heartbreaking» than J.@@G-J
-4014@2@pu %@a@«hearbroken»/«broken-hearted».@@
+4014@2@pu %@a@«heartbroken»/«broken-hearted».@@
 4015@1@@1@B is a «cardiograph».@@B-
 4016@1@@1n@B is a «card».@@B-
 4017@1@@2v@K «photograph»/make a photograph of B.@@K-B
@@ -7609,7 +7609,7 @@
 4060@1@@2n@B is a piece of «cotton» from S.@@B-S
 4060@2@@a@«cotton», made of cotton.@@
 4060@3@lo %@n@«cotton», mass term.@@
-4061@1@@4v@B is the «predicate»/«word» with meaning Fand number of places X in (Loglandical) language Y.@@
+4061@1@@4v@B is the «predicate»/«word» with meaning F and number of places X in (Loglandical) language Y.@@
 4061@2@@n@a «predicate», a predicate word/expression.@@
 4061@3@nu %@n@a «meaning», of a predicate.@@
 4062@1@@aux@«can»/is «able to» ..., used before predicates (PA). E.g. {Mi kau godzi da} -- I can go to X.@@
@@ -7630,7 +7630,7 @@
 4070@3@@a@«saddening», of something that saddens ....@@
 4070@4@@v@«makes» ... «sad».@@
 4070@5@lopo %@n@«sadness», all the saddening there is.@@
-4070@6@po %@n@«sadness», a particulur case of saddening someone.@@
+4070@6@po %@n@«sadness», a particular case of saddening someone.@@
 4071@1@@4a@G is «sadder»/more «sorrowful» about N than J is about N(1).@@G-NJN
 4072@1@@2a@K is «sad about»/«sorrowful»/«sorry» over V.@@K-V
 4072@2@@v@«sorrow»/«grieve» about ....@@
@@ -7760,7 +7760,7 @@
 4135@2@@a@«turbulent»/«bumpy».@@
 4135@3@lepo %@n@«turbulence»/«air pocket», a sp. event.@@
 4135@4@lopu %@n@«turbulence», a prop.@@
-4136@1@@2n@B is an «airscrew»/«propellor» of aircraft F.@@B-F
+4136@1@@2n@B is an «airscrew»/«propeller» of aircraft F.@@B-F
 4137@1@@1n@B is a quantity/mass of «air».@@B-
 4137@2@@a@«air», made of air.@@
 4137@3@lo %@n@«air», mass term.@@
@@ -7810,8 +7810,8 @@
 4164@1@@2n@B measure(s) C in «kilogram»(s), default 1.@@B-C
 4165@1@@2n@B measure(s) C in «kilohertz» (kilocycles), default 1.@@B-C
 4166@1@@2n@B measure(s) C in «kilometer»(s), default 1.@@B-C
-4167@1@@2n@B measure(s) C in «millenium» (millenia), default 1.@@B-C
-4168@1@@2n@B is a «millenium» of epoch F.@@B-F
+4167@1@@2n@B measure(s) C in «millennium» (millennia), default 1.@@B-C
+4168@1@@2n@B is a «millennium» of epoch F.@@B-F
 4169@1@@2n@F is a «thousandfold» of B, (10E3) international prefix.@@F-B
 4170@1@@2n@B measure(s) C in «kilowatt» quantities, default 1.@@B-C
 4171@1@@2n@B measure(s) C in «kilowatt hour» quantities, default 1.@@B-C
@@ -8061,7 +8061,7 @@
 4293@1@@af@a combining form of {komfu}, «comfortable».@@
 4294@1@@3v@K happens to «make comfortable» B in/about/with N.@@K-BN
 4295@1@@2a@G is more «wretched»/«disconsolate» than J is.@@G-J
-4295@2@po %@n@an instance of «wretchness»/«disconsolation».@@
+4295@2@po %@n@an instance of «wretchedness»/«disconsolation».@@
 4295@3@pu %@n@a «wretchedness»/«disconsolateness», a spec. prop.@@
 4296@1@@2a@G is (more) «humble»/«meek»/«lowly» (than J is).@@G-J
 4296@2@lopu %@n@«humility»/«meekness», mass property.@@
@@ -8795,7 +8795,7 @@
 4701@5@nu %@n@a work of «art», by a spec. artist, conv.@@
 4701@6@po %@n@a «creation», artistic, an act of -ing.@@
 4701@7@pu %@n@a «creativeness»/«artistry»/«creativity», a property of being an artist.@@
-4702@1@@3n@N is an «pseudonym»/«stage name» of K for work P.@@N-KP
+4702@1@@3n@N is a «pseudonym»/«stage name» of K for work P.@@N-KP
 4703@1@@2n@B is a/the «title»/«name» of P, a work of art.@@B-P
 4704@1@@3v@K «macram»é P from S.@@K-PS
 4704@2@po %@n@an instance of «macram»é.@@
@@ -9672,7 +9672,7 @@
 5195@2@po %@n@a (specific) «posting»/«transfer».@@
 5196@1@@3v@K «displace»/«transfer»/«send away» B to D.@@K-BD
 5196@2@nu %@a@«transferable», can be -ed.@@
-5196@3@nu %@n@a «transferree», one who is -ed.@@
+5196@3@nu %@n@a «transferee», one who is -ed.@@
 5196@4@po %@n@a «transfer»/«displacement», an act of transferring.@@
 5196@5@po nu %@n@a «transferral», an event of being -ed.@@
 5197@1@@2v@S is/are «disguised» as P.@@S-P
@@ -9883,7 +9883,7 @@
 5292@1@@2v@K «relax» B, make ... relaxed.@@K-B
 5293@1@@1@B is «unemployed»/«idle», not currently gainfully employed.@@B-
 5294@1@@1n@B is an «orange» (fruit).@@B-
-5295@1@@2n@B is a «orange blossom» on tree F.@@B-F
+5295@1@@2n@B is an «orange blossom» on tree F.@@B-F
 5296@1@@1n@B is an «orange» (citrus) tree.@@B-
 5297@1@@1a@B is «involuntary».@@B-
 5298@1@@2a@B is «insensible to»/«unconscious of» V.@@B-V
@@ -9902,7 +9902,7 @@
 5305@1@@3v@K «cripple»/«handicap»/«stunt»/«disable»/«lame» D by V, a deliberate act.@@K-DV
 5305@2@@a@«crippling»/«handicapping»/«disabling»/«stunting»/«laming», pertaining to someone that -s.@@
 5305@3@@n@«crippler», that which -s.@@
-5306@1@@3a@B is out of «reach»/«inaccessable» to D from S.@@B-DS
+5306@1@@3a@B is out of «reach»/«inaccessible» to D from S.@@B-DS
 5307@1@@3v@K «incapacitate»/«disable» D for doing V.@@K-DV
 5307@2@@a@«disabling»/«incapacitating», incapacitating.@@
 5307@3@nu %@a@«incapacitated»/«disabled», conv. of disable.@@
@@ -10327,7 +10327,7 @@
 5533@3@po %@n@a «kill», an act of -ing.@@
 5534@1@@2n@B is an «heir» to, legally the inheritor of F.@@B-F
 5535@1@@1v@B is/are «done for».@@B-
-5536@1@@2n@B is an/the «apparation»/«ghost»/«spectre» of D.@@B-D
+5536@1@@2n@B is an/the «apparition»/«ghost»/«spectre» of D.@@B-D
 5536@2@@a@«ghostly», pert. to ghosts.@@
 5536@3@% harlii@ph@«haunt».@@
 5536@4@% nu harlii@ph@«haunted».@@
@@ -10400,7 +10400,7 @@
 5574@1@@3av@G is so much/all the «more» B than J.@@G-BJ
 5575@1@@2a@B has «too much» of C.@@B-C
 5576@1@@4v@K «possess more» B than J by amount C.@@K-BJC
-5577@1@@2a@K is «greedy»/«avarous» for B, excessively eager to acquire ....@@K-B
+5577@1@@2a@K is «greedy»/«avaricious» for B, excessively eager to acquire ....@@K-B
 5577@2@lopu %@n@«greed», mass property.@@
 5578@1@@2v@K «overwhelm»/«overpower» D.@@K-D
 5579@1@@3v@B is «too»/so «excessive» (in some property) that (result) P in circumstances N.@@B-PN
@@ -11073,7 +11073,7 @@
 5915@4@pu %@n@an «individuality»/«specificity», a spec. property.@@
 5916@1@@1a@B is an «individual», pertaining to a single object, e.g. an individual portion.@@B-
 5917@1@@2n@N is a factually necessary «condition»/«demand» for event/process V.@@N-V
-5917@2@@a@«necessary»/«required»/«demanded»/«essential»/«indispensible»/«vital» for ..., of factual conditions.@@
+5917@2@@a@«necessary»/«required»/«demanded»/«essential»/«indispensable»/«vital» for ..., of factual conditions.@@
 5917@3@@n@a «necessity»/«precondition»/«prerequisite», a factual precondition.@@
 5917@4@lopu %@n@«necessity», factual, mass term.@@
 5917@5@no %@a@«unnecessary»/«needless», referring to the condition.@@
@@ -11182,7 +11182,7 @@
 5965@1@@1n@B is a «dodecahedron».@@B-
 5966@1@@2n@B is a «December» of year F.@@B-F
 5966@2@la %@na@«December» (the 12th month of the year).@@
-5967@1@@2n@B is a «private first class» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murnertro} -- seaman spprentice.@@B-F
+5967@1@@2n@B is a «private first class» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murnertro} -- seaman apprentice.@@B-F
 5968@1@@1v@K «hop», on one leg.@@K-
 5969@1@@2n@B is a «nerve» fiber of organism F.@@B-F
 5969@2@@a@«neural», pert. to nerves.@@
@@ -11269,7 +11269,7 @@
 6004@4@po %@n@«riding», an act of riding any animal.@@
 6005@1@@av@«throughout» this brief interval.@@
 6005@2@@c@«while»/«throughout» the short time, clauses.@@
-6005@3@@pp@«througout»/«during», throughout a short interval, terms.@@
+6005@3@@pp@«throughout»/«during», throughout a short interval, terms.@@
 6006@1@@av@«throughout» this long interval.@@
 6006@2@@c@«while»/«throughout» the long time, clauses.@@
 6006@3@@ph@«all» this time, a tense op. before preds.@@
@@ -11839,7 +11839,7 @@
 6294@3@nu %@n@an «admission»/«confession», an admitted thing.@@
 6294@4@po %@n@a «confession»/«acknowledgement»/«admission», an act of -ing error.@@
 6295@1@@2v@K «grumble» about (mistake/action) V.@@K-V
-6296@1@@2v@K «adjust» themselfes to N, psychol.@@K-N
+6296@1@@2v@K «adjust» themselves to N, psychol.@@K-N
 6296@2@po %@n@an «adjustment», an act of self adjustment.@@
 6297@1@@2v@V «manifest»/«show» itself to D, non intentional.@@V-D
 6297@2@po %@n@a «manifestation», a specific instance of -ing.@@
@@ -12123,7 +12123,7 @@
 6454@1@@2n@B is a «quote»/«quotation mark» delimiting quoted text S.@@B-S
 6455@1@@3n@B is a/the «claim»/«proposition» of S about V.@@B-SV
 6456@1@@3a@G is «improbable»/«unlikely»/less «likely than» J under conditions N.@@G-JN
-6456@2@@n@«improbability»/«unlikelyhood», an improbable thing.@@
+6456@2@@n@«improbability»/«unlikelihood», an improbable thing.@@
 6456@3@pu %@n@an «unlikelihood», a spec. property.@@
 6457@1@@1n@B is a «farce».@@B-
 6458@1@@4n@B is a «closet»/«cabinet»/«cupboard»/«dresser» (U.K.) in F for P.@@B-KFP
@@ -12244,7 +12244,7 @@
 6518@1@@2n@B is a «pulp»/«pate» of S.@@B-S
 6519@1@@1n@B is a «Coleoptera»/«bug»/«beetle», technical usage.@@B-
 6520@1@@2a@G is «cheaper»/less «costly» than J.@@G-J
-6520@2@@a@«economical»/«inexpensive»/«cheap», less costly than ..., conv. of costlyn.@@
+6520@2@@a@«economical»/«inexpensive»/«cheap», less costly than ..., conv. of costly.@@
 6520@3@pu %@n@an «inexpensiveness», a property.@@
 6521@1@@1n@B is a «point»/«dot», dimensionless position, geometry.@@B-
 6521@2@@a@«dimensionless», as of points, q.v.@@
@@ -12425,7 +12425,7 @@
 6623@2@lo %@n@«optics», mass term.@@
 6624@1@@1a@«optoelectronic», pert. to optoelectronics.@@B-
 6624@2@@1n@B is some «optoelectronics».@@
-6624@3@lo %@n@«optoelectonics», mass term.@@
+6624@3@lo %@n@«optoelectronics», mass term.@@
 6625@1@la %@1a@the «Ordovician», a geological period.@@
 6626@1@@1a@B is «ordovician», pert. to the Ordovician period.@@B-
 6627@1@@1a@B is a Linnaean «order», between family and class.@@B-
@@ -12454,7 +12454,7 @@
 6642@1@@1a@B is «Austrian» culture.@@B-
 6643@1@@na@«Austria», the country.@@
 6644@1@@1n@B is an «Australian aboriginal» language.@@B-
-6645@1@@1n@B is an «Australian aboriginalperson».@@B-
+6645@1@@1n@B is an «Australian aboriginal person».@@B-
 6646@1@@1n@B is of «Australian aboriginal» extraction.@@B-
 6647@1@@1n@B is an «Australian aboriginal» culture.@@B-
 6648@1@@2n@B is an «otary»/«sea lion»/«eared seal» from S.@@B-S
@@ -12475,7 +12475,7 @@
 6656@2@@n@an «equipper», one who equips.@@
 6656@3@fu %@n@the/some «equipment», that with which ... is -ed.@@
 6656@4@nu %@a@«equipped», of one who is -ed with ....@@
-6657@1@@av@no «longer»/not ... any «mors», a connected tense operator.@@
+6657@1@@av@no «longer»/not ... any «more», a connected tense operator.@@
 6657@2@@va@is no «longer»/was but is not «now»/«used to be», a connected tense operator.@@
 6658@1@@3v@K «equip»/«outfit» undertaking V for purpose P.@@K-VP
 6658@2@po %@n@an «equipping»/«outfitting» (of ... for ...).@@
@@ -12489,7 +12489,7 @@
 6664@2@fu %@n@«padding», material for padding.@@
 6664@3@nu %@a@«padded», conv. of pad.@@
 6665@1@@1n@B is a «cushion»/«pillow»/«pad», general term.@@B-
-6666@1@@av@«etc»/«et cetera»/«and soforth»/on, a discourse operator (UI).@@
+6666@1@@av@«etc»/«et cetera»/«and so forth»/on, a discourse operator (UI).@@
 6667@1@@af@a combining form of {pafko}, «dig».@@
 6668@1@@va@«was»/«were» going to ..., sign of past progressive tense, english inexact.@@
 6669@1@@2n@C is a «spadeful» of B.@@C-B
@@ -13154,7 +13154,7 @@
 7035@1@@3v@K «contest» with D for prize/honour B.@@K-DB
 7035@2@@n@a «contestant»/«competitor», one who -s.@@
 7035@3@po %@n@a specific «game»/«contest»/«competition».@@
-7036@1@@2v@K participate competively in «sport» B.@@K-B
+7036@1@@2v@K participate competitively in «sport» B.@@K-B
 7036@2@@a@«sport», pert. to participation in sport.@@
 7036@3@@n@a «sportsman».@@
 7036@4@lopo %@n@«sport»(s), mass term of events.@@
@@ -13391,7 +13391,7 @@
 7146@4@lo %@n@(the) «rear», mass term of direction.@@
 7147@1@@3v@K «drive back»/«repel»/«repulse» D from N.@@K-DN
 7147@2@@a@«repellent», pert. to things which repel.@@
-7147@3@@n@a «repellent», that which repells.@@
+7147@3@@n@a «repellent», that which repels.@@
 7147@4@po %@n@a «repulsion», an act of -ing.@@
 7148@1@@3v@K «retreat»/«go back»/«fall back»/«retire» to D from S.@@K-DS
 7148@2@po %@n@a «retreat», an act of -ing.@@
@@ -13889,7 +13889,7 @@
 7419@1@@af@a combining form of {brato}, «ratio».@@
 7420@1@@3v@B «vary directly»/«change proportionally» with B with constant of proportionality C.@@B-BC
 7420@2@fu %@n@a «constant of proportionality».@@
-7420@3@kumce %@v@B «vary inversely» with B with constant øf proportionality C.@@
+7420@3@kumce %@v@B «vary inversely» with B with constant of proportionality C.@@
 7421@1@@1n@V is a balanced «temper»/«disposition».@@V-
 7422@1@@4v@«divide» ... by ... with result ....@@K-FBC
 7422@2@@4v@K «divide» F into B equal parts of size C.@@
@@ -14486,7 +14486,7 @@
 7764@1@@3a@G is more «intelligent»/«knowledgeable» than J in learning N.@@G-JN
 7764@2@lopu %@n@«intelligence»/«knowledge», mass term of props ....@@
 7764@3@pu %@n@an «intelligence», a spec. property.@@
-7765@1@@1n@B is a «multi family dwelling»/«apartmenthouse»/building.@@B-
+7765@1@@1n@B is a «multi family dwelling»/«apartment house»/building.@@B-
 7766@1@@2v@B is «polygamous»/«married» to women D.@@B-D
 7767@1@@1n@B is a «heathen», one who has a naturistic or polytheistic religion.@@B-
 7768@1@@1v@V happen «repeatedly».@@V-
@@ -14517,7 +14517,7 @@
 7785@1@@1n@B is a «bedlam»/«uproar», a confusion of many languages.@@B-
 7786@1@@2a@K is «multilingual» in languages B, pl. set.@@K-B
 7786@2@@n@a «linguist», one speaking many languages.@@
-7787@1@@2v@B is be «polyandrous»/«married» to men F.@@B-F
+7787@1@@2v@B is «polyandrous»/«married» to men F.@@B-F
 7788@1@@2v@F pl. are «married» to each other, forming family N; a «group marriage».@@F-N
 7789@1@@2v@B is «polygamous» with spouses F, general term.@@B-F
 7790@1@@1a@B is «multidisciplinary», contributed to by many disciplines.@@B-
@@ -14800,8 +14800,8 @@
 7946@5@po %@n@an «identification»/«pretension»/«claim», of identity, an act of -ing.@@
 7947@1@@2n@B is a «compatriot»/«fellow countryman»/fellow «countryman» of B.@@B-B
 7948@1@@1n@B is some «samarium», element 62 (Sm).@@B-
-7949@1@@2a@V is «simultaneous» with V, occuring -ly.@@V-V
-7949@2@@av@«simultaneoously»/«at once»/at the «same time», at the same time /same time/.@@
+7949@1@@2a@V is «simultaneous» with V, occurring -ly.@@V-V
+7949@2@@av@«simultaneously»/«at once»/at the «same time», at the same time /same time/.@@
 7949@3@@ph@at one «stroke»/«blow», simultaneously.@@
 7949@4@lopu %@n@«simultaneity», mass prop.@@
 7950@1@@2a@V is «contemporary»/«contemporaneous» with V.@@V-V
@@ -14890,7 +14890,7 @@
 7989@1@@3v@D «know» the identity of S to be P.@@D-SP
 7989@2@nu %@a@«known»/«identifiable», of persons/things.@@
 7990@1@@3n@B is a «half sibling» of B through father S.@@B-BS
-7991@1@@2n@B is an «member» of the «class» containing F.@@B-F
+7991@1@@2n@B is a «member» of the «class» containing F.@@B-F
 7992@1@@3n@B is a «half sibling» of B through mother S.@@B-BS
 7993@1@@af@a combining form of {sapla}, «simple».@@
 7994@1@@2v@N «simplify» S, cause ... to be simple/less complex, nonintentional.@@N-S
@@ -15034,7 +15034,7 @@
 8080@1@@2n@B is a «brigadier»/«brigadier general»/«commodore»/etc. commanding/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murserkoi} -- commodore. Use {surkoi}. q.v., for officers in general.@@B-F
 8081@1@@2n@B is a «July» of year F.@@B-F
 8081@2@la %@na@«July» (the name of the 7th month of the year).@@
-8082@1@@2n@B is a «first»/«master sergeant» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {mursertro} -- senior chief petty officer.@@B-F
+8082@1@@2n@B is a «first»/«master sergeant» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {mursertro} -- senior chief petty officer.@@B-F
 8083@1@@af@a combining form of {sensi}, «science».@@
 8084@1@@3v@K «experiment» with V to find P.@@K-VP
 8085@1@@2n@B is a «scientist» in field N, a contributor to science ....@@B-N
@@ -15059,7 +15059,7 @@
 8098@1@@1n@J is «included» in/a «subset of» (set) F. E.g. mice are included among the rodents.@@F-
 8099@1@@a@«one or none»/at «most one» of ..., abbrev. of {sine}, a quantifying operator.@@
 8099@2@@af@at «most»/«only»/«just» ... of, upper bound marker, prefixed to quantifiers.@@
-8100@1@@i@«thanks»/«thank you»/I am «gratefulfor»/that, expression of gratitude.@@
+8100@1@@i@«thanks»/«thank you»/I am «grateful for»/that, expression of gratitude.@@
 8101@1@@2v@K «stop at» B.@@K-B
 8102@1@@af@a combining form of {sibli}, «sibling».@@
 8103@1@@3n@B is a «niece» of D through sibling S.@@B-DS
@@ -15116,7 +15116,7 @@
 8136@1@@av@«apparently»/«evidently», a discourse operator (UI).@@
 8137@1@@1n@B is a «psychopath».@@B-
 8137@2@@a@«psychopathic», pert to ....@@
-8137@3@lopo %@n@«pyschopathy», mass term.@@
+8137@3@lopo %@n@«psychopathy», mass term.@@
 8138@1@@1n@B is an instance of «psychosis».@@B-
 8138@2@@a@«psychotic», pert to ....@@
 8138@3@lo %@n@«psychosis», mass term.@@
@@ -15328,7 +15328,7 @@
 8233@2@fu %@n@an «altitude scale»/altitude «scale», one for measuring alt.@@
 8234@1@@3n@B has a «temperature» of C, a dim. num. E.g. {La Djan skahatro lio 38 C} -- John has a temperature of 38 degrees Celsius.@@B-CF
 8234@2@nu %@n@a «temperature»/«heat», in the units of some scale.@@
-8235@1@@2v@B «last»(s) C, a dim. num. representing an interval on some time scale. E.g. {La Po Genbra, pa skakeo lio sate heknie} -- The Rennaissance lasted about three centuries.@@B-C
+8235@1@@2v@B «last»(s) C, a dim. num. representing an interval on some time scale. E.g. {La Po Genbra, pa skakeo lio sate heknie} -- The Renaissance lasted about three centuries.@@B-C
 8235@2@nu %@n@a «term»/«time»/«interval», in the units of some scale.@@
 8236@1@@3n@N is a «scale»/«system of units» for measuring C among F.@@N-CF
 8237@1@@1n@B is «scandium», made of scandium, element 21 (Sc).@@B-
@@ -15479,7 +15479,7 @@
 8321@1@@4n@B is a «plot»/«conspiracy» to do V with D for ends P.@@B-VDP
 8322@1@@3v@K «plot»/«conspire» V against D.@@K-VD
 8322@2@nu %@n@a «plot»/«conspiracy», the plan.@@
-8322@3@po %@n@an instance of «plotting»/«conspirary».@@
+8322@3@po %@n@an instance of «plotting»/«conspiracy».@@
 8323@1@@3v@K «confide»/«disclose» B to D.@@K-BD
 8323@2@fu %@n@«confidant» (in ... by ...), one -ed in.@@
 8323@3@po %@n@a specific instance of «confidence»/«disclosure» (of ... to ...).@@
@@ -15596,7 +15596,7 @@
 8380@7@nu fu nu %@a@«closer» than ... is to ..., 3 ple conv.@@
 8380@8@po %@n@a «closeness»/«nearness», a spec. state.@@
 8380@9@pu %@n@a «closeness»/«nearness»/«proximity», a spec. property.@@
-8381@1@@2n@B is a «cluster»/spatial «group»/physical «aggregatation» the elements of which are physically close to one another and belong to some superset F. E.g. {Ne snisei je lo troku} -- A cluster of rocks.@@B-F
+8381@1@@2n@B is a «cluster»/spatial «group»/physical «aggregation» the elements of which are physically close to one another and belong to some superset F. E.g. {Ne snisei je lo troku} -- A cluster of rocks.@@B-F
 8381@2@nu %@n@a/the «superset» of some cluster ....@@
 8382@1@@2n@B is the «vicinity»/«neighborhood» of F, general term for proximity.@@B-F
 8382@2@@av@«nearby», something reasonably close.@@
@@ -15766,7 +15766,7 @@
 8478@1@@2n@B is a «June» of year F.@@B-F
 8478@2@la %@na@«June» (the name of the 6th month of the year).@@
 8479@1@@2n@B is a/the «prince» of domain N.@@B-N
-8480@1@@2n@B is a «platoon»/«technical sergeant» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {mursortro} -- chief petty officer.@@B-F
+8480@1@@2n@B is a «platoon»/«technical sergeant» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {mursortro} -- chief petty officer.@@B-F
 8481@1@@af@a combining form of {solte}, «salt».@@
 8482@1@@2a@G is more «salty»/«saline», full of salt than J.@@G-J
 8482@2@pu %@n@a «saltiness», a spec. property.@@
@@ -15922,7 +15922,7 @@
 8553@1@@1n@B is a «typewriter».@@B-
 8554@1@@2v@K «compose»/«create»/«write» P, any document or text.@@K-P
 8554@2@@n@an «author»/«writer», creator of text/document ....@@
-8555@1@@3n@N is an «pseudonym»/«pen name» of K for work P.@@N-KP
+8555@1@@3n@N is a «pseudonym»/«pen name» of K for work P.@@N-KP
 8556@1@@2n@B is a «symbol», written sign with meaning S.@@B-S
 8557@1@@2n@B is a «notation»/«system» for writing P.@@B-P
 8558@1@@2a@B is «solemn»/«serious»/«grave»/«earnest»/«sober» about V.@@B-V
@@ -16133,7 +16133,7 @@
 8658@1@@2a@G «endure»/«persist»/«last longer» than J.@@G-J
 8658@2@@a@«enduring»/«persistent»/«lasting»/«permanent»/«durable», pert. to that which -s.@@
 8658@3@lopu %@n@«persistence»/«permanence»/«permanency»/«endurance», mass prop.@@
-8658@4@nu %@a@«temporary»/«ephemoral»/«momentary».@@
+8658@4@nu %@a@«temporary»/«ephemeral»/«momentary».@@
 8658@5@po %@n@an «endurance»/«permanence», a state/process of -ing.@@
 8659@1@@2v@K «establish»/make «permanent» V.@@K-V
 8659@2@@n@an «establisher»/«founder».@@
@@ -16202,7 +16202,7 @@
 8697@3@% vidre@ph@an «inspiration» concerning ....@@
 8697@4@pu %@n@a «suddenness»/«abruptness», a spec. property.@@
 8698@1@@3v@B is/are «headlong»/«impetuous» in doing V in situation/under conditions N.@@B-VN
-8698@2@lopu %@n@«impetuousity», mass property.@@
+8698@2@lopu %@n@«impetuosity», mass property.@@
 8698@3@po %@n@an «impetuosity» (for ... in situation ...), a specific instance.@@
 8699@1@@1v@K «burst» into tears.@@K-
 8700@1@@3v@K «tug»/«jerk» D away from B.@@K-DB
@@ -16212,7 +16212,7 @@
 8702@2@@2n@a «pulse» of ....@@
 8703@1@@2n@D have a sudden «insight» about N, a "Eureka" incident.@@D-N
 8704@1@@2n@V is a «torrent» of F.@@V-F
-8705@1@@op@converts a «onamatopoetic» sound to a predicate '{Le katma pa sue miao.}' -- 'The cat meouwed.' (PREDA).@@
+8705@1@@op@converts a «onomatopoetic» sound to a predicate '{Le katma pa sue miao.}' -- 'The cat meouwed.' (PREDA).@@
 8706@1@@av@«also»/«too»/«moreover»/«besides»/«as well»/in «addition»/«furthermore», a discourse operator (UI).@@
 8706@2@@av@«neither»/«either»/«nor», in the senses 'He didn't either/Neither did he/Nor did he'.@@
 8706@3@% ue@av@«even», as in 'I couldn't remember even the simplest tunes.'.@@
@@ -16297,7 +16297,7 @@
 8750@2@Hoi % je mi, rie@ph@«M»'Lord/My «Lord»/O Lord of me, Respected One, a form used by inferiors to address the male peerage; cf. {Femsurpoi}.@@
 8751@1@@2n@B is a «count»/«earl»/«lord»/«duke»/«baron»/«nobleman»/«peer», of land/estate F, any peer, identify by number.@@B-F
 8751@2@lo %@n@the «nobility»/«peerage».@@
-8752@1@@2n@B is an «NCO»/«non com»/«non commissioned officer» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed. For non commissioned ranks, viz. {nertro, tortro, ..., sortro}. For commissioned officer ranks, see {nerkoi, torkoi, ..., sorkoi}.@@B-F
+8752@1@@2n@B is an «NCO»/«non com»/«non commissioned officer» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed. For non commissioned ranks, viz. {nertro, tortro, ..., sortro}. For commissioned officer ranks, see {nerkoi, torkoi, ..., sorkoi}.@@B-F
 8753@1@@3v@K «serve»/«service» D by doing V.@@K-DV
 8753@2@@n@a «servant», server, general term.@@
 8753@3@lopo %@n@«servitude», mass term of states.@@
@@ -16772,7 +16772,7 @@
 9030@1@@3n@P is a «statue» of B by K.@@P-BK
 9031@1@@3n@P is the «great grandson» of grandfather S and grandmother S.@@P-SS
 9032@1@@3n@P is the «great grandchild» of grandfather S and grandmother S.@@P-SS
-9033@1@@2n@B is a «corporal» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murtertro} -- petty officer third class.@@B-F
+9033@1@@2n@B is a «corporal» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murtertro} -- petty officer third class.@@B-F
 9034@1@@4v@K «canter» to D from S via V, a gait.@@K-DSV
 9035@1@@2n@B is a «testicle»/«ovary»/«gonad» of F.@@B-F
 9035@2@@a@«gonadal», pert. to gonads.@@
@@ -16809,12 +16809,12 @@
 9052@1@@2n@B is some «ptyalin» of/from S, a salivary amylase.@@B-S
 9053@1@@3n@B is a «shift key»/«modifier key» selecting value set C on keyboard/system F, default upper case; a key which modifies the action of other keys.@@B-CF
 9054@1@@1a@N is the «Tibetan» language.@@N-
-9055@1@@1a@N is an «Tibetan» place/territory, a region inhabited by Tibetans.@@N-
+9055@1@@1a@N is a «Tibetan» place/territory, a region inhabited by Tibetans.@@N-
 9056@1@@1n@B is a «Tibetan» person.@@B-
 9057@1@@1n@N is an element/feature/expression of «Tibetan» culture.@@N-
 9058@1@@af@a combining form of {tirca}, «wire».@@
 9059@1@@2a@G is more «wiry», wire like than J.@@G-J
-9059@2@pu %@n@a «wiryness», a spec. property.@@
+9059@2@pu %@n@a «wiriness», a spec. property.@@
 9060@1@@1n@B is a «screen» for selection by size.@@B-
 9061@1@@3v@K «wire» B to D.@@K-BD
 9061@2@po nu %@n@a «wiring», a state of being wired.@@
@@ -16883,7 +16883,7 @@
 9094@2@nu %@n@a «nightmare», had by ... about ....@@
 9094@3@po %@n@a bad «dream»/«nightmare», an event of -ing.@@
 9095@1@@3v@K «reject»/«throw out»/away B for reason S, as a faulty product.@@K-BS
-9095@2@nu %@a@«rejected», pert. to an faulty product.@@
+9095@2@nu %@a@«rejected», pert. to a faulty product.@@
 9095@3@po %@n@an instance of «rejection», discarding a faulty object.@@
 9096@1@@2a@V is «sinister» to D.@@V-D
 9097@1@@1a@B is «sly».@@B-
@@ -16998,7 +16998,7 @@
 9165@1@@af@a combining form of {togri}, «agree».@@
 9166@1@@3v@K «deal»/«negotiate» N with D.@@K-ND
 9166@2@@a@«dealing»/«negotiating», pertaining to -ing.@@
-9166@3@@n@«dealer»/«negotiater» (of ... with ...), one who -s.@@
+9166@3@@n@«dealer»/«negotiator» (of ... with ...), one who -s.@@
 9166@4@nu %@n@«deal»/«negotiation», that which is -ed.@@
 9166@5@po %@n@a «dealing»/«negotiation», a specific case of -ing.@@
 9167@1@@4v@K «forfeit» B to D under rules/agreement N.@@K-BDN
@@ -17166,7 +17166,7 @@
 9255@2@fu %@n@a/the «area» measured.@@
 9256@1@@3n@P is the «grandson» of grandfather S and grandmother S.@@P-SS
 9257@1@@3n@P is the «grandchild» of grandfather S and grandmother S.@@P-SS
-9258@1@@2n@B is a «lance corporal» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murtortro} -- seaman.@@B-F
+9258@1@@2n@B is a «lance corporal» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murtortro} -- seaman.@@B-F
 9259@1@@1v@V «happen» twice/two times.@@V-
 9259@2@@av@«twice», two times.@@
 9260@1@@2n@B is the «skull» of F.@@B-F
@@ -17238,7 +17238,7 @@
 9295@2@fu %@n@a «proof», a proving argument.@@
 9295@3@lo fu %@n@«proof», mass term of arguments.@@
 9295@4@lopo %@n@«proof», mass term of acts.@@
-9295@5@nu %@a@«proveable», of discoverable truths.@@
+9295@5@nu %@a@«provable», of discoverable truths.@@
 9295@6@pa nu %@a@«proved», found to be true.@@
 9295@7@po %@n@a «proof», an act of proving ..., q.v.@@
 9296@1@@3a@B is «trustworthy»/«loyal»/«trusted»/«faithful»/«true» to N in matter V.@@B-NV
@@ -17272,7 +17272,7 @@
 9308@2@po %@n@an «admission»/«concession» that ....@@
 9309@1@@3v@K «prove»/«demonstrate the truth of» N to D.@@K-ND
 9309@2@@n@«demonstrator» (of ... to ...), one who -s.@@
-9309@3@nu %@a@«demonstratable»/«proveable», capable of being proved.@@
+9309@3@nu %@a@«demonstrable»/«provable», capable of being proved.@@
 9309@4@pa nu %@a@«proved»/«demonstrated».@@
 9309@5@po %@n@a «proof»/«demonstration», an act of -ing.@@
 9310@1@@af@a combining form of {trena}, «train».@@
@@ -17837,14 +17837,14 @@
 9612@1@@2n@B is a «nine member» subset of set F, a cardinal predicate; e.g. {Da besbo vera.} -- X is a baseball nine; {Da vera lea besbo.} -- X is a nine member group of baseball players.@@
 9613@1@@2n@a/the «ninth» term/member of series ..., an ordinal predicate.@@
 9613@2@@a@«ninth», of 9th members, before predicates.@@
-9614@1@@2n@B is a «lieutenant general»/«vice admiral»/etc. commanding/«attached to» military unit F, within a military vorvice addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murserkoi} -- vice admiral. Use {surkoi}. q.v., for officers in general.@@B-F
+9614@1@@2n@B is a «lieutenant general»/«vice admiral»/etc. commanding/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murserkoi} -- vice admiral. Use {surkoi}. q.v., for officers in general.@@B-F
 9615@1@@2n@V is a «September» of year F.@@V-F
 9615@2@la %@na@«September» (the name of the 9th month of the year).@@
 9616@1@@2n@B is some «vermouth» from S.@@B-S
 9617@1@@3n@P is a «poem»/«verse»/a piece of «poetry» about V by poet K.@@P-VK
 9617@2@@a@«poetical», of poems/verse.@@
 9617@3@lo %@n@«poetry»/«verse», mass term.@@
-9618@1@@2n@B is a «sergeant major of the army» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murvertro} -- master chief petty officer of the navy.@@B-F
+9618@1@@2n@B is a «sergeant major of the army» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murvertro} -- master chief petty officer of the navy.@@B-F
 9619@1@@af@a combining form of {versa}, «verse».@@
 9620@1@@2v@B «hold»/«contain» N, a container of ....@@B-N
 9620@2@@n@a «container»/«vessel», vessel of ....@@
@@ -17987,7 +17987,7 @@
 9683@1@@1n@B is a «violet», a flower of spp. Viola.@@B-
 9684@1@@1n@B is a «violin».@@B-
 9685@1@@1n@B is a «bass viol»/«double bass».@@B-
-9686@1@@1n@B is a «violincello»/«cello».@@B-
+9686@1@@1n@B is a «violoncello»/«cello».@@B-
 9687@1@@2n@B is a «virus» of N.@@B-N
 9688@1@@3n@B is an «ad»/«advertisement» for V in/on N.@@B-VN
 9689@1@@2n@B is some «whiskey»/«whisky» from S.@@B-S
@@ -18107,7 +18107,7 @@
 9746@1@@2n@B is a «major general»/«rear admiral»/etc. commanding/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murvorkoi} -- rear admiral. Use {surkoi}. q.v., for officers in general.@@B-F
 9747@1@@2n@V is an «August» of year F.@@V-F
 9747@2@la %@na@«August» (the name of the 8th month of the year).@@
-9748@1@@2n@B is a «sergeant major» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murvortro} -- master chief petty officer.@@B-F
+9748@1@@2n@B is a «sergeant major» «controlling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murvortro} -- master chief petty officer.@@B-F
 9749@1@@2n@B is the «liver» of F.@@B-F
 9750@1@@af@a combining form of {vreti}, «vertical».@@
 9751@1@@2a@G is «shorter»/vertically shorter than J.@@G-J
@@ -18115,7 +18115,7 @@
 9751@3@lopu %@n@«shortness», mass prop.@@
 9752@1@@3n@B is a «column»/«post» supporting load C in structure F.@@B-CF
 9753@1@@1a@«tall».@@G-J
-9753@2@@2a@G is «taller» than J, in the vertical dimension. C.f. {vrecoa}.@@
+9753@2@@2a@G is «taller» than J, in the vertical dimension. Cf. {vrecoa}.@@
 9753@3@pu %@2n@the «stature» of ..., its height property.@@
 9754@1@@1n@B is a «cliff»/«bluff»/«crag», a vertical land face.@@B-
 9755@1@@2v@K «take off» «vertically» in gravity field F.@@K-F
@@ -18631,7 +18631,7 @@
 10133@5@po %@n@a «change»/«transition», a spec. event/process.@@
 10133@6@pu %@n@a «changeability», a spec. property.@@
 10134@1@@3a@B is «alike»/«similar to»/«like» B in features N.@@B-BN
-10134@2@@n@a «likeness», that which is similiar to ....@@
+10134@2@@n@a «likeness», that which is similar to ....@@
 10134@3@fu %@n@a «similarity», that in which ... is -lar.@@
 10134@4@pu %@n@a «similarity», a property of like things.@@
 10135@1@@3a@G is «sweeter» than J to D.@@G-JD
@@ -18643,7 +18643,7 @@
 10136@3@lo %@n@«water», mass term.@@
 10137@1@@2v@B «blacken»/«become black» by V.@@B-V
 10138@1@@4v@K «jump out»/«leap out»/«pop out» of/outside S to D via V.@@K-SDV
-10138@2@po %@n@an «jump out», an act of -ing.@@
+10138@2@po %@n@a «jump out», an act of -ing.@@
 10138@3@po %@n@an instance of «jumping out».@@
 10139@1@@a@«two thousand» of ..., a quantifying operator, in math. exp., formerly {tomo}.@@
 10139@2@@n@«two» thousand, the number, math. exp.@@
