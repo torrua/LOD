@@ -870,7 +870,7 @@
 541@1@@1n@B is a «Bordeaux»/«claret», a wine of Bordeaux.@@B-
 542@1@@2n@B is a «bow-string» of weapon F.@@B-F
 543@1@@1n@B is a «bow», for shooting arrows.@@B-
-544@1@@2n@B is some «boron», element 5 (B).@@B-B
+544@1@@1n@B is some «boron», element 5 (B).@@B-
 545@1@@1n@B is an «arrow», ammunition for a bow.@@B-
 546@1@@af@a combining form of {botsu}, «boat».@@
 547@1@@1n@B is a «dinghy»/«lifeboat», a small boat carried on another.@@B-
@@ -1048,7 +1048,7 @@
 634@5@% crina@ph@It is «raining», 'some x is -ing'.@@
 634@6@to % mrenu@ph@«there» is/are, in 'there are two men'.@@
 635@1@@v@«is» (a) P, 1st bound predicate variable.@@
-636@1@@af@a combining form of {buctu}, «bush».@@
+636@1@@af@a combining form of {bucto}, «bush».@@
 637@1@@2n@B is a «heath»/«brushland» in F.@@B-F
 638@1@@3n@P is a «hedge» of B around a D.@@P-BD
 639@1@@2n@B is a «bush»/«shrub»/«brush» of F, a small many stemmed woody plant.@@B-F
@@ -1168,7 +1168,7 @@
 711@1@@2v@K «enclose»/«wall up» D, put a wall around ....@@K-D
 711@2@nu %@n@an «enclosure», the area enclosed.@@
 712@1@@2n@B is a «court»/«yard»/«enclosure», an enclosed area of house/building F.@@B-F
-713@1@@4n@B is a «sideboard»/«dresser» (U.K.) in F for P.@@B-KFP
+713@1@@3n@B is a «sideboard»/«dresser» (U.K.) in F for P.@@B-FP
 714@1@@1n@B is a female «camel».@@B-
 715@1@@1a@B is «camel like»/«dromedary like», pertaining to an artiodactyl mammal of genus Camelus.@@B-
 716@1@@1n@B is an infant «camel».@@B-
@@ -1239,7 +1239,7 @@
 745@1@@3n@B is a «die» or «stamp» for making imprint P on material D.@@B-PD
 746@1@@1n@B is a «printing press», of the old fashioned kind, with movable type.@@B-
 747@1@@af@a combining form of {carbo}, «carbon».@@
-748@1@@2n@B is some «carbon», element 6 (C).@@B-C
+748@1@@1n@B is some «carbon», element 6 (C).@@B-
 748@2@@a@«carbon», pert. to element 6.@@
 748@3@% dioksidi@ph@«carbon dioxide».@@
 749@1@@1n@B is a «carbohydrate», a cpd. of carbon, hydrogen, and oxygen.@@B-
@@ -1310,7 +1310,7 @@
 796@1@@2n@B is a «shelf»/«counter» of F.@@B-F
 797@1@@4n@B is a «buffet»/«sideboard»/«dresser» (U.K.) in F for P.@@B-KFP
 798@1@@2v@K «shelve»(s) D, put ... on a shelf.@@K-D
-799@1@@3n@N measure(s) C in «degree C», default 1.@@N-CC
+799@1@@2n@N measure(s) C in «degree C», default 1.@@N-C
 799@2@Da % lio 50@ph@It has a «temperature» of 50°C.@@
 800@1@@af@a combining form of {centi}, «hundredth».@@
 801@1@@2@B costs C in «cent»(s) of unit ..., use {cen} with appropriate unit, {dalra}, {paondu} etc.@@B-C
@@ -1337,7 +1337,7 @@
 814@1@@af@a combining form of {dekto}, «tenfold».@@
 815@1@@2n@B is a «decade» of period/epoch F.@@B-F
 815@2@@a@«decennial», pert. to decades.@@
-816@1@@2@B is some «dextrose»/«D glucose», a common sugar.@@B-D
+816@1@@1n@B is some «dextrose»/«D glucose», a common sugar.@@B-
 817@1@@2n@F is «tenfold» of B, international prefix.@@F-B
 818@1@@af@a combining form of {denli}, «day».@@
 819@1@@1n@V is a/the «sunset».@@V-
@@ -3754,7 +3754,7 @@
 2028@1@@3v@K cause «trouble» for D by V, intentional.@@K-DV
 2028@2@@a@«troublesome», of troublemakers.@@
 2028@3@@n@a «troublemaker», one who causes trouble.@@
-2028@4@po %@n@«trouble», an event of, as in '{Mi no stodaa lepo fatmoa}' -- 'I don't want trouble'.@@
+2028@4@po %@n@«trouble», an event of, as in '{Mi no stodaa lepo fatmao}' -- 'I don't want trouble'.@@
 2029@1@@2v@K «tolerate» (annoyance) N.@@K-N
 2029@2@lopu %@n@«toleration» (of annoyance ...), mass property.@@
 2030@1@@2a@G is/are more «carefree» than J.@@G-J
@@ -7675,7 +7675,7 @@
 4088@1@@2n@B is a «school room» in/at F.@@B-F
 4089@1@@2n@V is a «grade»/«form» in school F.@@V-F
 4090@1@@2n@B is the «school system» of locality F.@@B-F
-4091@1@@3@B measure(s) C in «degree K», default 1.@@B-CK
+4091@1@@2n@B measure(s) C in «degree K», default 1.@@B-C
 4091@2@Da % lio 50@ph@It has a «temperature» of 50°K.@@
 4092@1@@af@a combining form of {kemdi}, «chemical».@@
 4093@1@@1n@B is a chemical «element», a chemically basic constituent of matter.@@B-
@@ -11285,7 +11285,7 @@
 6012@2@pu %@n@a «snowiness», a spec. property.@@
 6013@1@@2v@D is «snowed» on by weather system N.@@D-N
 6013@2@Ti %@ph@It's «snowing».@@
-6014@1@@2n@B is a «snowstorm» in F, e.g. {Mu pa nu nictetri} -- We had a snowstorm.@@B-F
+6014@1@@2n@B is a «snowstorm» in F, e.g. {Mu pa nu nicytetri} -- We had a snowstorm.@@B-F
 6014@2@@a@«stormy» (of the type specified).@@
 6015@1@@1n@B is a «needle», instrument for sewing.@@B-
 6016@1@@av@in «detail»/«looking closely», a discourse oper., used before sentences (UI).@@
@@ -12126,7 +12126,7 @@
 6456@2@@n@«improbability»/«unlikelihood», an improbable thing.@@
 6456@3@pu %@n@an «unlikelihood», a spec. property.@@
 6457@1@@1n@B is a «farce».@@B-
-6458@1@@4n@B is a «closet»/«cabinet»/«cupboard»/«dresser» (U.K.) in F for P.@@B-KFP
+6458@1@@3n@B is a «closet»/«cabinet»/«cupboard»/«dresser» (U.K.) in F for P.@@B-FP
 6459@1@@3n@V is the «demand» for B in market/system N.@@V-BN
 6460@1@@2n@B is a «tenet»/«doctrine» of system F.@@B-F
 6460@2@lo %@n@a «discipline», a body of principles taught as a whole.@@
@@ -13750,7 +13750,7 @@
 7339@1@@4n@K is a «passenger» on/in B from S to D.@@K-BSD
 7340@1@@2v@K «experience» (place, culture, etc.) B by «travel».@@K-B
 7341@1@@af@a combining form of {rande}, «round».@@
-7342@1@@1v@V is a «disk crash», an inadvertent disk failure ({radrod -cko} and {-mao} are also possible).@@V-
+7342@1@@1v@V is a «disk crash», an inadvertent disk failure ({radbod -cko} and {-mao} are also possible).@@V-
 7342@2@po %@n@an inst. of a «disk crash».@@
 7343@1@@3n@B is the «circle» with center N and radius C, geom.@@B-NC
 7344@1@@2v@K «circle»/«revolve»/«go around»/go «around» S as a center.@@K-S
@@ -17677,7 +17677,7 @@
 9532@2@@a@«stormy» (of the type specified).@@
 9533@1@@2v@K «rage» about/at/in N.@@K-N
 9534@1@@3n@V is a «riot» of F against N.@@V-FN
-9535@1@@2n@B is some «vanadium», element 23 (V).@@B-V
+9535@1@@1n@B is some «vanadium», element 23 (V).@@B-
 9536@1@@3a@B is «furious», violently angry with/at D for V.@@B-DV
 9536@2@lopo %@n@«fury», mass state.@@
 9536@3@pu %@n@a «furiousness», a spec. property.@@
@@ -17837,7 +17837,7 @@
 9612@1@@2n@B is a «nine member» subset of set F, a cardinal predicate; e.g. {Da besbo vera.} -- X is a baseball nine; {Da vera lea besbo.} -- X is a nine member group of baseball players.@@
 9613@1@@2n@a/the «ninth» term/member of series ..., an ordinal predicate.@@
 9613@2@@a@«ninth», of 9th members, before predicates.@@
-9614@1@@2n@B is a «lieutenant general»/«vice admiral»/etc. commanding/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murserkoi} -- vice admiral. Use {surkoi}. q.v., for officers in general.@@B-F
+9614@1@@2n@B is a «lieutenant general»/«vice admiral»/etc. commanding/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murverkoi} -- vice admiral. Use {surkoi}. q.v., for officers in general.@@B-F
 9615@1@@2n@V is a «September» of year F.@@V-F
 9615@2@la %@na@«September» (the name of the 9th month of the year).@@
 9616@1@@2n@B is some «vermouth» from S.@@B-S
@@ -18278,7 +18278,7 @@
 9829@1@@af@attached to <predy>, means «part of» <preda> «language»; e.g. {lepsyzia} -- rabbit language.@@
 9830@1@@af@attached to <predy>, means «part of» <preda> «territory»; e.g. {lepsyzie} -- rabbit territory.@@
 9831@1@@1n@B is some «zinc», element 30 (Zn).@@B-
-9832@1@@af@attached to <predy>, means «part of» <preda> «culture»; e.g. {lepsyzia} -- rabbit culture.@@
+9832@1@@af@attached to <predy>, means «part of» <preda> «culture»; e.g. {lepsyzio} -- rabbit culture.@@
 9833@1@@2n@B is a «lip» of F.@@B-F
 9834@1@@2n@B is a «moustache» of F.@@B-F
 9835@1@@1n@B is a «jug».@@B-
