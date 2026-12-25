@@ -1393,7 +1393,7 @@
 845@1@@2n@B is a piece/expanse of «soil»/«dirt»/«earth»/«ground» from S.@@B-S
 845@2@@a@«earthen», made of earth/dirt.@@
 846@1@@af@a combining form of {detra}, «daughter».@@
-847@1@@2n@B is the «daughter-in law» of D.@@B-D
+847@1@@2n@B is the «son-in-law» of D.@@B-D
 848@1@@3n@P is a/the «daughter» of parents S and S.@@P-SS
 849@1@@3n@P is a/the «grandson» of D through daughter S.@@P-DS
 850@1@@3n@B is a/the «granddaughter» of D through daughter S.@@B-DS
@@ -1696,7 +1696,7 @@
 1011@1@@3v@K «spin» material S into thread P.@@K-SP
 1012@1@@1n@B is a (piece of) «thread» of substance S.@@B-S
 1012@2@lo %@n@«thread», mass term.@@
-1013@1@@pp@«as much as»/«to the same degree as», an oper. used before args to give the accompanying non comparative {preda} a comparative sense (PA). E.g. {Da farfu ciu de} -- X is a father as much as Y is X is as much a father as Y is. Cf. {mou}.@@
+1013@1@@pp@«as much as»/«to the same degree as», an oper. used before args to give the accompanying non comparative {preda} a comparative sense (PA). E.g. {Da farfu ciu de} -- X is as much a father as Y is. Cf. {mou}.@@
 1014@1@@2a@D is «indifferent» to B, have the same opinion about .... E.g. I'm indifferent to whether to use '{norfio}' or '{fiocle}'.@@D-B
 1014@2@po %@n@an «indifference» to /about ..., same opinion about ....@@
 1015@1@@3n@B is an «equation» relating C and C.@@B-CC
@@ -4244,7 +4244,7 @@
 2277@1@@3v@K «press»/«express»/«squeeze out» the liquid from S producing juice/liquid output P.@@K-SP
 2278@1@@1n@B is a «pitcher»/«ewer».@@B-
 2279@1@@3v@K «dive»/«plunge» into D for purpose P.@@K-DP
-2279@2@po %@n@a «dive»/«emersion» (into ... for ...).@@
+2279@2@po %@n@a «dive»/«immersion» (into ... for ...).@@
 2280@1@@2n@B is some «lava» from S.@@B-S
 2281@1@@1n@B is a «vapor», a normal liquid in a gaseous state, e.g. steam.@@B-
 2281@2@@a@«vaporous», of vaporized liquids.@@
@@ -6564,7 +6564,7 @@
 3475@1@@3v@K treat D for N with «hydrotherapy».@@K-DN
 3475@2@@n@a «hydrotherapist».@@
 3475@3@po %@n@an instance of «hydrotherapy».@@
-3476@1@@ms@initial close «parenthesis», in mathematical contexts; used with {hiu}.@@
+3476@1@@ms@initial open «parenthesis», in mathematical contexts; used with {hiu}.@@
 3477@1@@1n@B is some «mercury», element 80 (Hg).@@B-
 3478@1@@af@a combining form of {hijra}, «here».@@
 3479@1@@3v@K «invite» B to go with him/her to D.@@K-BD
@@ -14769,7 +14769,7 @@
 7929@2@nu %@a@«frozen»/«freezing», of temps. at which ... -es.@@
 7929@3@po %@n@a spec. «freeze»/«freezing»/«solidification»/«crystallization».@@
 7930@1@@1n@B is some «sleet»/«freezing rain», precipitation freezing on impact.@@B-
-7931@1@@2v@N «freeze»/«solidify»/«crystallize» D, nonintentional; 'The sun melts the snow'.@@N-D
+7931@1@@2v@N «freeze»/«solidify»/«crystallize» D, nonintentional.@@N-D
 7931@2@@n@a «solidifier», that which makes ... solid.@@
 7931@3@po %@n@a specific instance of «freezing»/«solidification»/«crystallization» <unintentional>.@@
 7932@1@@2a@B is normally «solid», i.e. below conditions N pl.set (e.g. temperature and pressure).@@B-N
@@ -14814,7 +14814,7 @@
 7950@2@@n@a «contemporary» of ... one living at the same time.@@
 7951@1@@3v@K «dub» speech of D in film/programme B.@@K-DB
 7952@1@@1n@B is a «generation» of beings living contemporaneously.@@B-
-7953@1@@3n@B is a «second cousin» of B with grandfather S.@@B-BS
+7953@1@@3n@B is a «second cousin» of B with great-grandfather S.@@B-BS
 7954@1@@3n@B is a «second cousin» of B with great grandmother S.@@B-BS
 7955@1@@3n@B is a «second cousin» of B with greatgrandparents S.@@B-BS
 7956@1@@2v@B is the «identical»/«same» thing as B.@@B-B
@@ -15039,7 +15039,7 @@
 8079@2@@a@«seventh», of 7th members, before predicates.@@
 8080@1@@2n@B is a «brigadier»/«brigadier general»/«commodore»/etc. commanding/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murserkoi} -- commodore. Use {surkoi}. q.v., for officers in general.@@B-F
 8081@1@@2n@B is a «July» of year F.@@B-F
-8081@2@la %@na@«July» (the name of the 4th month of the year).@@
+8081@2@la %@na@«July» (the name of the 7th month of the year).@@
 8082@1@@2n@B is a «first»/«master sergeant» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {mursertro} -- senior chief petty officer.@@B-F
 8083@1@@af@a combining form of {sensi}, «science».@@
 8084@1@@3v@K «experiment» with V to find P.@@K-VP
@@ -15770,7 +15770,7 @@
 8477@1@@3n@B is a «sister» of B through parents S.@@B-BS
 8477@2@@a@«sororal», pert. to sisters, q.v.@@
 8478@1@@2n@B is a «June» of year F.@@B-F
-8478@2@la %@na@«June» (the name of the 4th month of the year).@@
+8478@2@la %@na@«June» (the name of the 6th month of the year).@@
 8479@1@@2n@B is a/the «prince» of domain N.@@B-N
 8480@1@@2n@B is a «platoon»/«technical sergeant» «controling»/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {mursortro} -- chief petty officer.@@B-F
 8481@1@@af@a combining form of {solte}, «salt».@@
@@ -16765,7 +16765,7 @@
 9021@1@@1v@K «triplicate»/«triple», multiply threefold.@@K-
 9021@2@@a@«threefold».@@
 9022@1@@2n@V is a «March» of year F.@@V-F
-9022@2@la %@na@«March» (the name of the 4th month of the year).@@
+9022@2@la %@na@«March» (the name of the 3rd month of the year).@@
 9023@1@@2n@B is the «day before the day before yesterday» of day F.@@B-F
 9024@1@@2n@B is a/the «count»/«earl» of domain N.@@B-N
 9025@1@lao %@na@a variety of «turtle».@@
@@ -17142,7 +17142,7 @@
 9237@1@@2v@K «double»/«duplicate»/«make two of» B.@@K-B
 9237@2@po %@n@a «duplication», an act of doubling.@@
 9238@1@@2n@V is a «February» of year F.@@V-F
-9238@2@la %@na@«February» (the name of the 4th month of the year).@@
+9238@2@la %@na@«February» (the name of the 2nd month of the year).@@
 9239@1@@1a@B is «binocular».@@B-
 9240@1@@2v@D «twist», become twisted under load C.@@D-C
 9240@2@@a@«twisted», of naturally -ed things.@@

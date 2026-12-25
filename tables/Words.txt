@@ -5929,7 +5929,7 @@
 5942@1-Cpx@Predicate@@@L4@1975@7.4@ner+ku(nc)i@first kin@@
 5943@2-Cpx@Predicate@@@L4@1975@7.4@ner+(c)lin(a)+ku(nc)i@1st lineal kin@@
 5944@1-Cpx@Predicate@@@L4@1975@1.0@ner+ma(dz)o@one make@@
-5945@1-Cpx@Predicate@@@L4@1975@1.2@ner+me(ns)a@5 month@@
+5945@1-Cpx@Predicate@@@L4@1975@1.2@ner+me(ns)a@1 month@@
 5946@1-Cpx@Predicate@@@MD@1991@7+@ner+merji@one marriage@@
 5947@1-Cpx@Predicate@@@APL@1995@7+@ner+mo(dv)i@one motive@@
 5948@1-Cpx@Predicate@@@JCB/RAM@1990@3.5@ner+ner+ko(rj)i@11th commander@@
