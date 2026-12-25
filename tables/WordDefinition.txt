@@ -64,7 +64,7 @@
 41@1@@1n@B is some «absinthe», a liqueur.@@B-
 42@1@@1n@B is an «acid».@@B-
 42@2@@a@«acidic»/«acid», pertaining to -s.@@
-43@1@@1@K suffer(s) from «acidosis», presence of acids in the blood over normal limits.@@K-
+43@1@@1v@K suffer(s) from «acidosis», presence of acids in the blood over normal limits.@@K-
 43@2@lopo %@n@«acidosis», collective term for the condition.@@
 44@1@@1n@B is some «acetanilide», a pharmaceutical.@@B-
 45@1@@1n@B is a «cricket» (insect).@@B-
@@ -383,7 +383,7 @@
 262@1@@2n@B is a «slab» of (material) S.@@B-S
 263@1@@af@a combining form of {basni}, «base».@@
 264@1@@2n@C is a «dimensionality» of B.@@C-B
-265@1@@1@B is some «basalt», an igneous rock.@@B-
+265@1@@1n@B is some «basalt», an igneous rock.@@B-
 266@1@@2n@B is/are «foothill»(s) at the base of mountain(s) F.@@B-F
 267@1@@2n@B is a «base»/«basis»/«foundation»/«bottom» of F.@@B-F
 267@2@@a@«basal»/«basic»/«fundamental», pertaining to foundations.@@
@@ -501,7 +501,7 @@
 332@1@@1n@B is some «benzene», the simplest aromatic hydrocarbon.@@B-
 333@1@@l@«beta», Greek lower case letter, one of a pool of symbols.@@
 334@1@@af@a combining form of {berti}, «carry».@@
-335@1@@1@B is a «Moor», one of a North African people.@@B-
+335@1@@1n@B is a «Moor», one of a North African people.@@B-
 336@1@@1@V is «Moorish» culture, of a North African people.@@V-
 337@1@@1n@B is a «ewe», a female sheep.@@B-
 338@1@@1a@B is «ovine»/«sheepish», like a sheep.@@B-
@@ -668,7 +668,7 @@
 434@1@@af@a combining form of {bisli}, «ice».@@
 435@1@@2n@B is a/some «frost» on F.@@B-F
 435@2@nu %@a@«frosty».@@
-436@1@@1@B is a «bison»/American «buffalo», of the genus Bison.@@B-
+436@1@@1n@B is a «bison»/American «buffalo», of the genus Bison.@@B-
 437@1@@1a@B is «icy», covered in ice.@@B-
 437@2@pu %@n@an «iciness».@@
 438@1@@1n@B is a piece of «ice».@@B-
@@ -855,7 +855,7 @@
 531@1@@af@a combining form of {botci}, «boy».@@
 532@1@@2a@G is more «boyish»/«boylike» than J.@@G-J
 532@2@pu %@n@a «boyishness», a spec. prop.@@
-533@1@@1@B is a «Beaujolais», a French red wine.@@B-
+533@1@@1n@B is a «Beaujolais», a French red wine.@@B-
 534@1@@1n@B is a «bomb», an exploding weapon.@@B-
 534@2@lo %@n@«bomb»(s), mass term.@@
 535@1@@2n@B is a «bomber» aircraft of airforce F.@@B-F
@@ -1103,7 +1103,7 @@
 669@1@@1n@B is a «bulb», a bulb shaped thing.@@B-
 669@2@@a@«bulbous», pert. to -s.@@
 670@1@@2v@D «boil»(s) at temperature C.@@D-C
-671@1@@2@B is a «boulevard» of F (Loglandian slang).@@B-F
+671@1@@2n@B is a «boulevard» of F (Loglandian slang).@@B-F
 672@1@@af@a combining form of {bunbo}, «fool».@@
 673@1@@1a@K is «foolish»/a «fool» about ....@@K-
 673@2@@av@«foolishly», in a foolish way.@@
@@ -1174,7 +1174,7 @@
 716@1@@1n@B is an infant «camel».@@B-
 717@1@@1n@B is a male «camel».@@B-
 718@1@@1n@B is a «camel», non specific term.@@B-
-719@1@@1@B is a «champagne», a sparkling wine.@@B-
+719@1@@1n@B is a «champagne», a sparkling wine.@@B-
 720@1@@af@a combining form of {tcane}, «chance».@@
 721@1@@1v@D «ignite»/«catch on fire».@@D-
 722@1@@2n@B is a/some «felt» of material S.@@B-S
@@ -1313,7 +1313,7 @@
 799@1@@2n@N measure(s) C in «degree C», default 1.@@N-C
 799@2@Da % lio 50@ph@It has a «temperature» of 50°C.@@
 800@1@@af@a combining form of {centi}, «hundredth».@@
-801@1@@2@B costs C in «cent»(s) of unit ..., use {cen} with appropriate unit, {dalra}, {paondu} etc.@@B-C
+801@1@@2v@B costs C in «cent»(s) of unit ..., use {cen} with appropriate unit, {dalra}, {paondu} etc.@@B-C
 802@1@@3v@B «become»/«change naturally»/«vary» into P from S, as auxiliary før intransitive, passive or cause unspecified causations.@@B-PS
 802@2@@a@«changing»/«changeable»/«unsettled»/«fickle», naturally, without intervention.@@
 802@3@lopo %@n@«change», mass term.@@
@@ -1348,7 +1348,7 @@
 824@1@@2v@K «date»/record the date of V.@@K-V
 825@1@@1n@V is a «dawn»/«sunrise».@@V-
 826@1@@af@a combining form of {denro}, «danger».@@
-827@1@@1@B is a «dendrite», a tree like crystal.@@B-
+827@1@@1n@B is a «dendrite», a tree like crystal.@@B-
 827@2@@a@«dendritic», tree like.@@
 828@1@@2n@P is some «adventure»/«thriller» fiction by S.@@P-S
 829@1@@1v@K «desert» companions in danger.@@K-
@@ -1417,7 +1417,7 @@
 866@1@@3v@K «lecture»/«teach» D about subject V, as a professor -s.@@K-DV
 867@1@@h@«dear»/«darling»/«precious», etc., an attitudinal indicating love/intimacy; part of the series '{rie}/{kae}/{nue}/{fie}/{die}', q.v.; always used after a designation/vocative. E.g. '{Meris, Die}' -- ' Mary, Dear' used as the salutation of a letter. (DIE).@@
 868@1@@1n@B is a «diaeresis»/«dieresis», a mark ¨ to indicate vowels are to be pronounced separately.@@B-
-869@1@@1@B is a «diesel», a type of internal combustion motor.@@B-
+869@1@@1n@B is a «diesel», a type of internal combustion motor.@@B-
 869@2@@a@«diesel», pert. to -- motors and fuel.@@
 870@1@@pp@«for»/on-«behalf of»/in order to help ..., before designations (PA).@@
 870@2@@pp@on the «part»/«account» of<, before designations (PA).>.@@
@@ -1429,7 +1429,7 @@
 873@1@@2v@K (representatives) «govern» D (the populace).@@K-D
 873@2@@a@«republican».@@
 873@3@nu %@n@a «republic», a polity so governed.@@
-874@1@@1@K is a «republican», one who favors republican government.@@K-
+874@1@@1n@K is a «republican», one who favors republican government.@@K-
 875@1@@3n@B is a «congress»/«council»/«board» of state/organisation F with remit P, any meeting of representatives.@@B-FP
 876@1@@3a@B is «delicate»/«subtle»/«pleasing» to D in quality N.@@B-DN
 876@2@@n@«delicacy», a delicate thing.@@
@@ -1449,7 +1449,7 @@
 880@2@@a@«delegating»/«deputizing» (... to do ... for ...), pertaining to the act.@@
 880@3@nu %@n@«delegate»/«deputy» (by ... to do ... for ...), the one -ed.@@
 880@4@po %@n@an instance of «delegation»/«deputizing» (... to do ... for ...).@@
-881@1@@1@B is a «dinosaur», an extinct reptile.@@B-
+881@1@@1n@B is a «dinosaur», an extinct reptile.@@B-
 882@1@@pp@Destinations/Receivers, case tag («destination»/«receiver»).@@
 883@1@@2v@K «look at» B.@@K-B
 884@1@@3v@K «fire»/«shoot» weapon B at D.@@K-BD
@@ -1512,7 +1512,7 @@
 910@3@@n@a «fit»/«match», that which fits.@@
 911@1@@2v@K «inaugurate» (person/process) D.@@K-D
 911@2@po %@n@an «inauguration» (of ...), a specific event.@@
-912@1@@1@F is an instance of «geometry».@@F-
+912@1@@1n@F is an instance of «geometry».@@F-
 912@2@@a@«geometric», pert. to geometry.@@
 913@1@@2v@K is «insolently polite» to B. (as of a traffic policeman who has just stopped you).@@K-B
 914@1@@3v@K «notify» (in writing)/serves «notice on» D that N.@@K-DN
@@ -1877,8 +1877,8 @@
 1085@6@po %@n@a «life», a spec. state of being alive.@@
 1085@7@pu %@n@some «life», a property of being alive.@@
 1086@1@@af@a combining form of {cloro}, «chlorine».@@
-1087@1@@1@B is some «chlorine», element 17.@@B-
-1088@1@@1@B is some «chlorophyll», plant solar receptor material.@@B-
+1087@1@@1n@B is some «chlorine», element 17.@@B-
+1088@1@@1n@B is some «chlorophyll», plant solar receptor material.@@B-
 1089@1@@af@a combining form of {cluva}, «love».@@
 1090@1@@3a@K is «affectionate» toward D in ways/by doing V.@@K-DV
 1090@2@lopo %@n@«affection», the mass of such acts.@@
@@ -2129,7 +2129,7 @@
 1208@2@@c@«if» and only if, bet. modifiers/ied: 'Wise, if and only if good, man'.@@
 1209@1@@av@in «short»/«sum»/«brief».@@
 1209@2@@av@«briefly»/«concisely»/«summarily»/«summing up»/by way of summary, a discourse operator (UI).@@
-1210@1@@1@B is some «cobalt», element 27 (Co).@@B-
+1210@1@@1n@B is some «cobalt», element 27 (Co).@@B-
 1211@1@lao %@na@the «Coelenterata», a phylum of many celled animals.@@
 1212@1@@2n@B is a «coelenterate» of species F.@@B-F
 1212@2@@a@«coelenterate», pert. to -s.@@
@@ -2287,7 +2287,7 @@
 1290@6@@1n@X is «rained on».@@
 1291@1@@2n@N is a «rainstorm» in B, e.g. {Mu pa nu critetri} -- We had a rainstorm.@@N-B
 1291@2@@a@«stormy» (of the type specified).@@
-1292@1@@1@B is some «chromium», element 24 (Cr).@@B-
+1292@1@@1n@B is some «chromium», element 24 (Cr).@@B-
 1293@1@@af@a combining form of {cteki}, «tax».@@
 1294@1@@2v@B is free of «tax»/«duty» C.@@B-C
 1294@2@@a@«tax»/«duty» free.@@
@@ -2364,7 +2364,7 @@
 1339@1@@af@a combining form of {cundo}, «window».@@
 1340@1@@af@a combining form of {cupro}, «copper».@@
 1341@1@@2a@G is (more) «coppery» than J, more like copper than ....@@G-J
-1342@1@@1@B is some «copper», element 29 (Cu).@@B-
+1342@1@@1n@B is some «copper», element 29 (Cu).@@B-
 1342@2@@a@«cupric» / ous, pert. to copper.@@
 1343@1@@af@a combining form of {curca}, «safe».@@
 1344@1@@2a@B is «safe»/«secure» from danger V.@@B-V
@@ -2400,7 +2400,7 @@
 1351@3@lopo %@n@«defence», mass term of acts.@@
 1351@4@nu %@a@«defendable», can be -ed, conv. of defend.@@
 1351@5@po %@n@a «defence», a spec. act of defending.@@
-1352@1@@1@B is some «curium», element 96 (Cm).@@B-
+1352@1@@1n@B is some «curium», element 96 (Cm).@@B-
 1353@1@@4a@G is «safer»/more «secure» from N than J is from (danger) N.@@G-NJN
 1354@1@@2n@B is a «seat belt»/«safety belt» of vehicle F.@@B-F
 1355@1@@1n@B is a «shirt», an article of clothing.@@B-
@@ -2431,7 +2431,7 @@
 1375@1@@3v@K «say»/«comment»/«utter» B to D.@@K-BD
 1375@2@nu %@n@an «utterance», something said to someone.@@
 1375@3@nu %@n@«utterable», conv. of say.@@
-1376@1@@1@B is a quantity of «steam», water in a gaseous state.@@B-
+1376@1@@1n@B is a quantity of «steam», water in a gaseous state.@@B-
 1376@2@lo %@n@«steam», mass term.@@
 1377@1@@2n@B is a «steamship» of F.@@B-F
 1378@1@@2v@K produce «steam» from S.@@K-S
@@ -2721,7 +2721,7 @@
 1531@2@@n@a «discussant»/«speaker», one participating in a discussion.@@
 1531@3@nu %@n@a «topic»/«subject»/«theme», of a discussion, conv. form.@@
 1531@4@po %@n@a «discussion», an act of -ing.@@
-1532@1@@1@B is some «dysprosium», element 66 (Dy).@@B-
+1532@1@@1n@B is some «dysprosium», element 66 (Dy).@@B-
 1533@1@@3v@K «decide» (to do) V about N.@@K-VN
 1533@2@@n@a «decision maker»/«official», one who decides.@@
 1533@3@nu %@n@a «decision», a conclusion reached by -ing.@@
@@ -3329,7 +3329,7 @@
 1821@1@@i@is that «so»/is it «true that» ..., a question about the truth of ....@@B-
 1821@2@-ei@af@the mark of «Latin» lower case consonant names, in {bei}/{cei}/{dei}/etc.@@
 1821@3@% tu djela?@i@«how are you»?/«how do you feel»? (literal sense).@@
-1822@1@@1@B is some «einsteinium», a transuranic element.@@B-
+1822@1@@1n@B is some «einsteinium», a transuranic element.@@B-
 1823@1@@2n@B is an «echinoderm» of type F.@@B-F
 1824@1@@1n@B is an «electron», a component of matter.@@B-
 1825@1@lo %@1n@N is «electronics», mass term.@@N-
@@ -3347,7 +3347,7 @@
 1831@3@@pp@«except».@@
 1832@1@@1@C is some «entropy», a measure of unavailable energy.@@C-
 1832@2@le zo %@n@«entropy», the measured quantity.@@
-1833@1@@1@B is an «enzyme», a biological catalyst.@@B-
+1833@1@@1n@B is an «enzyme», a biological catalyst.@@B-
 1833@2@@a@«enzymatic», pert. to enzymes.@@
 1834@1@@i@«please»/«will you let»/«may» I ..., request for permission, a petition, e.g. '{Eo mi godzi}' -- Please, may I go.@@B-
 1834@2@-eo@af@the mark of «Greek» lower case consonant names, as in {beo}/{ceo}/{deo}/etc.@@
@@ -3358,18 +3358,18 @@
 1837@1@@1n@B is some «erbium», element 68 (Er).@@B-
 1838@1@la %@na@«Spain», the name of the country.@@
 1839@1@la %@na@«Spanish», the language.@@
-1840@1@@1@B is some «ethanol», the common beverage alcohol.@@B-
-1841@1@@3@B is an «ether», compound with a C O C link.@@B-CC
-1842@1@@1@B is some «ethylene», an unsaturated gas.@@B-
+1840@1@@1n@B is some «ethanol», the common beverage alcohol.@@B-
+1841@1@@3n@B is an «ether», compound with a C O C link.@@B-CC
+1842@1@@1n@B is some «ethylene», an unsaturated gas.@@B-
 1843@1@@i@on the «supposition» that ... <, sign of supposition/subjunctive mood>.@@
 1843@2@@i@(let us) «suppose»/(as) «if»/«imagine» ..., sign of supposition/subjunctive mood.@@
 1843@3@% mu@ph@«what» if we ..., a supposition.@@
 1844@1@@i@«Isn't it?»/«Don't you?» An interjection corresponding to French 'n'est-ce pas', German 'nicht wahr?', Spanish 'No es asi?', etc.@@
-1845@1@@1@B is some «europium», element 63 (Eu).@@B-
+1845@1@@1n@B is some «europium», element 63 (Eu).@@B-
 1846@1@la %@na@«Europe» (the name of the continent).@@
-1847@1@@1@F is a «European» language.@@F-
+1847@1@@1n@F is a «European» language.@@F-
 1848@1@@1a@B is a «European» place/territory, a region inhabited by Europeans.@@B-
-1849@1@@1@B is a «European» person.@@B-
+1849@1@@1n@B is a «European» person.@@B-
 1850@1@@1a@B is of «European»/«Caucasian» extraction.@@B-
 1851@1@@1@N is a «European» culture.@@N-
 1852@1@@l@«epsilon», Greek lower case letter, one of a pool of symbols.@@
@@ -3500,7 +3500,7 @@
 1908@3@lopu %@n@«delusion», mass property.@@
 1908@4@nu %@a@«deluded» by ... about ....@@
 1908@5@po %@n@a «delusion» of ... about ..., a specific instance.@@
-1909@1@@1@B is a «falcon», generic term for a bird of the genus Falco.@@B-
+1909@1@@1n@B is a «falcon», generic term for a bird of the genus Falco.@@B-
 1910@1@@3v@K «falsify»/«counterfeit»/«forge»/make «untrue» S as P, makes ... appear to be ....@@K-SP
 1910@2@@n@a «counterfeiter»/«falsifier»/«forger», one who -s.@@
 1910@3@fu %@n@a «falsification»/«counterfeit», a counterfeit thing.@@
@@ -3848,7 +3848,7 @@
 2072@1@@v@K «fall in» to D from S via V.@@K-DSV
 2073@1@@1n@B is a «parachute».@@B-
 2074@1@@2n@K is a «paratrooper» of military group F.@@K-F
-2075@1@@1@B is a «feline», one of the cats.@@B-
+2075@1@@1n@B is a «feline», one of the cats.@@B-
 2075@2@@a@«feline», pert. to the cat family.@@
 2076@1@@2n@B is a «precipice» of F, distinguished from cliff {vrelai}.@@B-F
 2077@1@@3v@K «dive» to D from S.@@K-DS
@@ -4268,7 +4268,7 @@
 2292@1@@2n@B is a «flower» of F.@@B-F
 2292@2@@a@«floral», pert. to flowers.@@
 2293@1@@af@a combining form of {fluro}, «fluorine».@@
-2294@1@@1@B is some «fluorine», element 9 (F).@@B-
+2294@1@@1n@B is some «fluorine», element 9 (F).@@B-
 2295@1@@a@«four» (4), in math. expressions.@@
 2295@2@@af@the «digit four» (4), as in {fofeso} (456).@@
 2295@3@@l@«four» (4) (of), a description quantifier. E.g. {Fo le fumna pa merji} -- (Some) Four of the women were married; {Fo fumna pa hijra} -- (Some) Four women were here independently. Cf., {focu}.@@
@@ -4495,7 +4495,7 @@
 2398@3@fu %@n@«ransom» (for ... asked by ...).@@
 2398@4@nu %@n@«kidnapper»/«hostage taker» (of ... for ...).@@
 2398@5@nu %@v@«kidnap»/take «hostage» ... for reasons ....@@
-2399@1@@1@B is a «fossil».@@B-
+2399@1@@1n@B is a «fossil».@@B-
 2399@2@@a@«fossil», pert. to fossils.@@
 2400@1@@3v@K «demand»/«insist on» action/object B from/of D.@@K-BD
 2400@2@@a@«demanding», of that which demands.@@
@@ -4583,8 +4583,8 @@
 2441@3@pu %@n@a «colorfulness», a spec. property.@@
 2441@4@pu nu %@n@a «colorlessness», a spec. property.@@
 2442@1@@2n@B is some «cabbage» from S.@@B-S
-2443@1@@1@B is some «choline», an alcohol from bile.@@B-
-2444@1@@1@B is a «colloid», a finely dispersed substance.@@B-
+2443@1@@1n@B is some «choline», an alcohol from bile.@@B-
+2444@1@@1n@B is a «colloid», a finely dispersed substance.@@B-
 2444@2@@a@«colloidal», pert. to colloids.@@
 2445@1@@2n@B is a/some «cauliflower» from source S.@@B-S
 2446@1@@4n@V is a/the «hue»/«tint»/«shade» of S to K in lighting N.@@V-SKN
@@ -4899,7 +4899,7 @@
 2650@1@@3n@B is a/the «frame»/protective «surround» of F in environment N. (figuratively, a «context»).@@B-FN
 2650@2@nu %@a@«framed», conv. of frame.@@
 2651@1@@3n@B is a/the (paternal) «grandmother» of P through father S.@@B-PS
-2652@1@@1@B is some «francium», element 87 (Fr).@@B-
+2652@1@@1n@B is some «francium», element 87 (Fr).@@B-
 2653@1@la %@na@«France», the name of the country.@@
 2654@1@@1n@B is an element/feature/expression of the «French» language.@@B-
 2654@2@@a@«French», pert. to the French language.@@
@@ -4976,7 +4976,7 @@
 2690@1@@2n@B is a «front yard»/«forecourt» of F, any space in front of someone/something else.@@B-F
 2690@2@vi le %@av ph@«in front of»/«before».@@
 2691@1@@1n@B is an «apron», the front part of a stage.@@B-
-2692@1@@1@K «stand out», be conspicuous.@@K-
+2692@1@@1v@K «stand out», be conspicuous.@@K-
 2692@2@@2a@more «salient»/«conspicuous»/«outstanding»/«prominent»/«obvious»/«evident»/«manifest» than ....@@
 2692@3@lopu %@n@«prominence»/«obviousness», mass term of properties.@@
 2692@4@pu %@n@a «conspicuousness»/«obviousness»/«prominence»/«salience», a spec. property.@@
@@ -4996,7 +4996,7 @@
 2699@1@@af@a combining form of {forli}, «strong».@@
 2700@1@@af@a combining form of {fruta}, «fruit».@@
 2701@1@@2n@B is a «stone»/«pit» from fruit F (for large stones as in peaches, mangoes, cherries).@@B-F
-2702@1@@1@B is some «fructose», a common sugar.@@B-
+2702@1@@1n@B is some «fructose», a common sugar.@@B-
 2703@1@@2n@B is a «blossom»/«flower» of F, a fruit producing plant.@@B-F
 2704@1@@2n@B is a/the «peel»/«husk»/«rind» of edible fruit, nut, or root F.@@B-F
 2705@1@@2n@B is a «fruit» of F.@@B-F
@@ -5248,7 +5248,7 @@
 2804@1@@2v@K «hymn»/sing hymn P.@@K-P
 2804@2@nu %@n@a «hymn».@@
 2805@1@@2n@N is a «heaven», the home of god(s) B.@@N-B
-2806@1@@1@B is some «gadolinium», element 64 (Gd).@@B-
+2806@1@@1n@B is some «gadolinium», element 64 (Gd).@@B-
 2807@1@@3v@K «damn» D for V.@@K-DV
 2808@1@@2v@D is/are «damned» for V.@@D-V
 2809@1@@2n@D is an «apostle» of B.@@D-B
@@ -5274,15 +5274,15 @@
 2817@3@lo %@n@«government», mass term of groups.@@
 2818@1@@af@a combining form of {ganli}, «organize».@@
 2819@1@@2a@B is «organizationally impaired»/«messy» in conditions N.@@B-N
-2820@1@@1@B is a «galaxy».@@B-
-2821@1@@1@B is some «gallium», element 31 (Ga).@@B-
+2820@1@@1n@B is a «galaxy».@@B-
+2821@1@@1n@B is some «gallium», element 31 (Ga).@@B-
 2822@1@@2n@B measures C in «gallon»(s), a unit of liquid volume more or less than 4 liters, depending on location. Specify {merko} or {gleco}.@@B-C
 2822@2@@n@n «gallons», something measuring n .... E.g. {Vedma dio mi fe galno je gasoline} -- Sell to me five gallons of gasoline.@@
 2822@3@gleco %@2n@... measure(s) ... in Imperial «gallon»(s) (80 Imperial Fl. oz.), default 1.@@
 2822@4@merko %@2n@... measure(s) ... in US «gallon»(s) (128 US Fl. oz.), default 1.@@
 2823@1@@2n@B is a «department»/«faculty»/«division»/«branch»/«section» of organization F.@@B-F
 2824@1@@2n@K is a «role»/«position» in (organization) F.@@K-F
-2825@1@@1@B is a «gamete», a sexual reproductive cell.@@B-
+2825@1@@1n@B is a «gamete», a sexual reproductive cell.@@B-
 2826@1@la %@na@«God», the judeo christian deity.@@
 2827@1@@af@a combining form of {ganta}, «high».@@
 2828@1@@2n@B is an upper «arm» of F.@@B-F
@@ -5475,8 +5475,8 @@
 2916@1@@av@«again»/I «repeat», a discourse operator (UI).@@
 2918@1@@l@«g», Latin lower case letter, one of a pool of symbols.@@
 2919@1@@3a@K is «acquisitive» of B in conditions N.@@K-BN
-2920@1@@1@B is a male «gecko», a small reptile.@@B-
-2921@1@@1@B is a «gecko», a small reptile.@@B-
+2920@1@@1n@B is a male «gecko», a small reptile.@@B-
+2921@1@@1n@B is a «gecko», a small reptile.@@B-
 2922@1@@af@a combining form of {genza}, «again».@@
 2923@1@@2v@K «look over»/«review» B.@@K-B
 2923@2@@n@«reviewer», one who -s.@@
@@ -5544,7 +5544,7 @@
 2951@1@@2v@K «visit»/«stay with» as a guest of B.@@K-B
 2952@1@@2n@B is a «gamma ray» from source F.@@B-F
 2953@1@@af@a combining form of {genru}, «gene».@@
-2954@1@@1@B is some «germanium», element 32 (Ge).@@B-
+2954@1@@1n@B is some «germanium», element 32 (Ge).@@B-
 2955@1@@3n@B is the «gene pool» of deme/breeding population F of species S.@@B-FS
 2955@2@nu %@n@is a «deme»/«breeding population» with gene pool ... of species ....@@
 2956@1@@3v@B, a species or lineage, «adapts» genetically to habitat N by genetic change V.@@B-NV
@@ -6804,7 +6804,7 @@
 3625@1@@c@«that», in order that, motiv'l with clauses.@@
 3625@2@@c@«because»/«since»/«for»/«as», of motives, as in 'because I wanted it'.@@
 3626@1@@2n@B measures C in «inch»(es), a unit measuring 2.54 cm.@@B-C
-3627@1@@1@B is some «indium», element 49 (In).@@B-
+3627@1@@1n@B is some «indium», element 49 (In).@@B-
 3628@1@@1n@D suffers from «flu»/«influenza».@@D-
 3628@2@lopo %@n@«influenza», the mass of ... cases.@@
 3628@3@po %@n@an instance/case of «influenza».@@
@@ -7257,7 +7257,7 @@
 3883@4@po %@n@an «abandonment»/«desertion», an act of -ing.@@
 3883@5@po nu %@n@an «abandonment», a state of being -ed.@@
 3884@1@@2v@D «know»(s) F completely, have complete knowledge of ....@@D-F
-3885@1@@3@V is an «algorithm» that produces results P from data of type B.@@V-PB
+3885@1@@3n@V is an «algorithm» that produces results P from data of type B.@@V-PB
 3886@1@@2v@K «collapse» from condition N.@@K-N
 3887@1@@2v@K practises «circuits and bumps»/«touch and goes» at airport N.@@K-N
 3888@1@@2a@F is (completely) «full»/«filled» of/with B.@@F-B
@@ -7523,7 +7523,7 @@
 4013@1@@2n@B is a «carcinogen» causing N, cancer causing substance.@@B-N
 4014@1@@2a@G is more «heartbreaking» than J.@@G-J
 4014@2@pu %@a@«heartbroken»/«broken-hearted».@@
-4015@1@@1@B is a «cardiograph».@@B-
+4015@1@@1n@B is a «cardiograph».@@B-
 4016@1@@1n@B is a «card».@@B-
 4017@1@@2v@K «photograph»/make a photograph of B.@@K-B
 4017@2@@n@a «photographer», one who -s.@@
@@ -7590,7 +7590,7 @@
 4050@1@@3v@K «catalyse» reaction D by V.@@K-DV
 4050@2@@n@a «catalyst», that which -s.@@
 4050@3@po %@n@an instance of «catalysis».@@
-4051@1@@1@B is a «cathode», a negative «electrode».@@B-
+4051@1@@1n@B is a «cathode», a negative «electrode».@@B-
 4052@1@@1a@B is «Catholic», pertaining to the Catholic church.@@B-
 4053@1@@2v@B «have»/be «characterized by» quality/property/feature/relation N.@@B-N
 4053@2@nu %@a@«qualitative», of properties generally.@@
@@ -7739,7 +7739,7 @@
 4124@1@@2a@G is more «airy»/full of air than J.@@G-J
 4124@2@po %@n@an «airiness», a state of being full of air.@@
 4125@1@@1n@B is a «hovercraft».@@B-
-4126@1@@1@B is some «keratin», component of skin, horn etc.@@B-
+4126@1@@1n@B is some «keratin», component of skin, horn etc.@@B-
 4127@1@@2v@K «keep»/take care of/«care for» D.@@K-D
 4127@2@@n@a «custodian»/«keeper»/«caretaker», one who takes care of ....@@
 4127@3@po %@n@the «care», a spec. act of taking care of ....@@
@@ -7793,7 +7793,7 @@
 4152@1@@av@«parenthetically», parentheses as spoken.@@
 4152@2@@pm@(left «parenthesis»), used with {kiu} as in '{kie ... kiu}'.@@
 4153@1@@pp@«with»/«accompanied by», a relative oper. before {de}sign'ns (PA).@@
-4154@1@@1@K «walk together».@@K-
+4154@1@@1v@K «walk together».@@K-
 4155@1@@af@a combining form of {kinku}, «sharp».@@
 4156@1@@2v@K «sharpen» D, nonintentional.@@K-D
 4156@2@@n@a «sharpener», that which -ens.@@
@@ -7943,7 +7943,7 @@
 4228@1@@2n@B is a «keyboard»/«console» of device F.@@B-F
 4229@1@@3v@K «key»/«enter» (data) B into device/system F.@@K-BF
 4230@1@@2n@B is a «keyboard arrangement», arrangement of keys in device F.@@B-F
-4231@1@@2@B is some «claret» from S, a red wine.@@B-S
+4231@1@@2n@B is some «claret» from S, a red wine.@@B-S
 4232@1@@af@a combining form of {klesi}, «class».@@
 4233@1@@3a@G is «cooler»/«colder» than J by C.@@G-JC
 4233@2@lopo %@n@«cold», mass term of states.@@
@@ -8080,7 +8080,7 @@
 4300@4@nu %@a@«countable»/«counted», conv. of count.@@
 4300@5@po %@n@a «counting»/«count», an act of -ing.@@
 4301@1@@1n@B is a «counter», a machine for counting.@@B-
-4302@1@@2@B is a «cone» with dimensions C.@@B-C
+4302@1@@2n@B is a «cone» with dimensions C.@@B-C
 4303@1@@2n@B is some «cognac» from S, a French brandy.@@B-S
 4304@1@@2n@B is an integral «multiple» of F (Technically this would be {fu konfurjaijai}, the (perhaps non integral) product of x multiplied by an integer y, but {konjai} seems better for this common notion.).@@B-F
 4305@1@@c@«either» ... or, exclusive, free form.@@
@@ -8120,7 +8120,7 @@
 4321@2@@a@«adapted»/«adaptable», of that which changes bodily.@@
 4321@3@po %@n@an «adaptation», a spec. state/process.@@
 4321@4@pu %@n@an «adaptability», a spec. prop. of bodies.@@
-4322@1@@1@B is some «cordite», a smokeless propellant.@@B-
+4322@1@@1n@B is some «cordite», a smokeless propellant.@@B-
 4323@1@@2n@B is a «toilet»/«john»/«convenience»/«loo»/«lavatory»/«WC», the room.@@B-C
 4324@1@@2n@B is a «toilet»/«john»/«convenience»/«loo»/«lavatory»/«WC», the appliance.@@B-C
 4325@1@@3a@K is «physically weak»/«frail» at task V and conditions N.@@K-VN
@@ -8161,7 +8161,7 @@
 4344@3@pu %@n@a «curviness»/«curvature», a spec. property.@@
 4345@1@@af@a combining form of {konsu}, «consul».@@
 4346@1@@4n@B is the «consulate» of country S in place N with consul K.@@B-SNK
-4347@1@@1@F is an ordered «world»/«universe».@@F-
+4347@1@@1n@F is an ordered «world»/«universe».@@F-
 4347@2@@a@«cosmic», pert. to the cosmos.@@
 4347@3@% kreni@ph@«cosmic ray»(s).@@
 4348@1@@1n@a «cosmologist».@@N-
@@ -8384,8 +8384,8 @@
 4462@1@@3v@K «grin» at D about N.@@K-DN
 4463@1@@1@N is the «Cuban» (language).@@N-
 4464@1@@1a@B is a «Cuban» place/territory, a region inhabited by «Cubans».@@B-
-4465@1@@1@B is a «Cuban» (person).@@B-
-4466@1@@1@B is an instance of «Cuban» (culture).@@B-
+4465@1@@1n@B is a «Cuban» (person).@@B-
+4466@1@@1n@B is an instance of «Cuban» (culture).@@B-
 4467@1@@1a@B is very «wide».@@B-
 4468@1@@2v@K «dilate»/«widen»/«broaden»/«enlarge»/«expand» D (intentional).@@K-D
 4468@2@nu %@a@«dilated»/«widened»/«broadened»/«enlarged»/«expanded» (by ...).@@
@@ -9641,7 +9641,7 @@
 5177@1@@1n@B is some «methane», CH4, «marsh gas»/«natural gas».@@B-
 5178@1@@1n@B is some «methylamine», CH3NH2.@@B-
 5179@1@@1@B is «methyl», the CH3 radical.@@B-
-5180@1@@1@B is a bird of the genus «Metopidius».@@B-
+5180@1@@1n@B is a bird of the genus «Metopidius».@@B-
 5181@1@@1n@B is a «horn»/«trumpet»/«bugle»/«brass instrument», any of the brass musical instruments.@@B-
 5182@1@@3v@K «plate» (metal) B on (substrate) D.@@K-BD
 5183@1@@3n@B is a «beam»/«girder» supporting load S in structure F.@@B-SF
@@ -10935,7 +10935,7 @@
 5850@3@@n@an «invoker», one who -s.@@
 5851@1@@3v@K «flow» into D through channel(s) V.@@K-DV
 5852@1@@af@a combining form of {nerji}, «energy».@@
-5853@1@@3@G is (more) «intense»/«energetic» in quality B than J is.@@G-BJ
+5853@1@@3a@G is (more) «intense»/«energetic» in quality B than J is.@@G-BJ
 5853@2@po %@n@an «intensity», a state of being full of energy.@@
 5854@1@@2@C is the (measured) «intensity» of property B.@@C-B
 5855@1@@2n@B is a «fuel», energy providing material of composition S.@@B-S
@@ -11692,7 +11692,7 @@
 6222@2@@a@«Japanese», pert. to the Japanese culture.@@
 6222@3@lo %@n@«Japanese», the mass of such elements.@@
 6223@1@@1n@K is a «Japanese speaker», a speaker of the ... language.@@K-
-6224@1@@1@B is a «communist», one who believes in -ism.@@B-
+6224@1@@1n@B is a «communist», one who believes in -ism.@@B-
 6224@2@@a@«communistic», pert. to communal creeds.@@
 6225@1@@1n@V is an instance of «communism».@@V-
 6225@2@@a@«communistic», pert. to communal creeds.@@
@@ -11771,7 +11771,7 @@
 6259@10@nu %@n@«opponent»/«opposition», one opposed, converse form.@@
 6259@11@po %@n@an «opposition»/«resistance», a spec. act of -ing.@@
 6259@12@pu %@n@a «resistance», a spec. prop. of -ers.@@
-6260@1@@1@B is an «antibody», a biological defensive substance.@@B-
+6260@1@@1n@B is an «antibody», a biological defensive substance.@@B-
 6260@2@@a@«antibody», pert. to -ies.@@
 6261@1@@4a@B is «powerless»/«impotent» to oppose/resist K doing V to D.@@B-KVD
 6261@2@po %@n@an instance of «impotence»/«powerlessness», to resist/prevent ....@@
@@ -11783,7 +11783,7 @@
 6264@1@@1a@B is «positive», as a number/electricity etc.@@B-
 6265@1@@2v@D «succumb»/«sink» under burden B.@@D-B
 6266@1@@af@a combining form of {prase}, «process».@@
-6267@1@@1@B is an «individual», a thing enduring in time with a specific name.@@B-
+6267@1@@1n@B is an «individual», a thing enduring in time with a specific name.@@B-
 6268@1@@3v@K «beg»/«beseech»/«entreat»/«implore» D to/for V.@@K-DV
 6268@2@@n@«beggar»/«beseecher».@@
 6269@1@@2v@K «stare» at D, look continuously at.@@K-D
@@ -11977,7 +11977,7 @@
 6367@1@@1n@B is a «reclining chair»/«recliner».@@B-
 6368@1@@af@a combining form of {tedji}, «attend», «pay attention».@@
 6369@1@@2a@D is «absent minded»/«distracted» by V.@@D-V
-6370@1@@2@B is a «spectator»/«auditor» in audience/spectacle F.@@B-F
+6370@1@@2n@B is a «spectator»/«auditor» in audience/spectacle F.@@B-F
 6371@1@@2v@K «attend»/pay «attention» to D.@@K-D
 6371@2@@a@«attentive», pert. to one who attends.@@
 6371@3@@i@«look here»!/«listen»/«attention»!, attend, w/o; 1st arg., an imp.@@
@@ -12336,7 +12336,7 @@
 6573@2@@2n@B is a «case»/«argument» of predicate/verb F.@@
 6574@1@@2n@N is a «dimension», scalable property of B, pl.set.@@N-B
 6575@1@@1n@B is a «seat», anything one can sit on.@@B-
-6576@1@@3@B is a written «note»/«message»/«work»/«text»/«theme»/«composition»/«document» about V written by K.@@B-VK
+6576@1@@3n@B is a written «note»/«message»/«work»/«text»/«theme»/«composition»/«document» about V written by K.@@B-VK
 6576@2@lo %@1n@«literature», the mass of written material on/about topic ....@@
 6577@1@@2n@D is a/the «victim of»/is «injured by» V.@@D-V
 6578@1@@2n@B is a «part»/«role»/«character» in play/drama F.@@B-F
@@ -12808,7 +12808,7 @@
 6846@2@po %@n@an instance of «suspension», being suspended from ....@@
 6847@1@@3v@K «hang»/«suspend» B from D.@@K-BD
 6847@2@po %@n@a «suspension», an act of -ing.@@
-6848@1@@1@B is a «swing», a play device for children.@@B-
+6848@1@@1n@B is a «swing», a play device for children.@@B-
 6849@1@@3v@K «swing»/«sway» from B under the influence of N.@@K-BN
 6849@2@po %@n@a «swing», an instance of -ing.@@
 6850@1@@af@a combining form of {penre}, «parent».@@
@@ -13180,7 +13180,7 @@
 7050@1@@2v@K «tinker»/«fiddle» with D.@@K-D
 7050@2@@n@a «tinkerer».@@
 7051@1@@3n@V is a «game» of B played by K, pl. set.@@V-BK
-7052@1@@1@B is a little «rascal»/«imp»/«naughty child».@@B-
+7052@1@@1n@B is a little «rascal»/«imp»/«naughty child».@@B-
 7052@2@@a@«mischievous» < char. of a naughty child.>.@@
 7052@3@lopu %@n@«mischief», mass property.@@
 7052@4@po %@n@an instance of «mischief».@@
@@ -14984,7 +14984,7 @@
 8049@1@@af@a combining form of {selji}, «self».@@
 8050@1@@1a@B is «vain»/«narcissistic».@@B-
 8050@2@lopu %@1n@«vanity».@@
-8051@1@@1@B is a «reflector»/«mirror» <that which -s>.@@B-
+8051@1@@1n@B is a «reflector»/«mirror» <that which -s>.@@B-
 8052@1@@2v@K «give»/«devote»/«abandon» oneself to V.@@K-V
 8052@2@lopu %@n@«devotion», mass prop.@@
 8052@3@po %@n@a «devotion», an act of -ing oneself.@@
@@ -15653,7 +15653,7 @@
 8404@1@@1v@D is «embarrassed»/socially «shamed», cause unspecified.@@D-
 8405@1@@2v@N «embarrass»/cause social «shame» to D, nonintentional.@@N-D
 8405@2@nu %@a@«embarrassed».@@
-8406@1@@1@B is an «embarrassment», a state of being -ed.@@B-
+8406@1@@1n@B is an «embarrassment», a state of being -ed.@@B-
 8407@1@@3v@K «embarrass»/cause social «shame» to D by V, intentional.@@K-DV
 8407@2@nu %@a@«embarrassed».@@
 8408@1@@2v@K «associate», meet socially with D.@@K-D
@@ -16329,7 +16329,7 @@
 8766@1@@3v@K «sniff» B for signal V.@@K-BV
 8767@1@@3v@K «smell» scent/«scent» V from/on odoriferous object B.@@K-VB
 8767@2@nu %@n@a «smell»/«scent», a detected odor, conv. form.@@
-8768@1@@2@K «sniff» for B, hunt by scent.@@K-B
+8768@1@@2v@K «sniff» for B, hunt by scent.@@K-B
 8769@1@@1a@B is «harsh» in smell, see specific sense words.@@B-
 8769@2@lopu %@n@«harshness» (to smell).@@
 8770@1@@2n@B is a/the sense of «smell» of F.@@B-F
@@ -16528,7 +16528,7 @@
 8874@2@nu %@a@«abomination»/«abhorrence»/«loathing».@@
 8875@1@@3v@N is/are «abominating»/«abhorrent»/«loathing» to (person) D by V.@@N-DV
 8876@1@@3v@K is «abominating»/«abhorrent»/«loathing» to (person) D by V.@@K-DV
-8877@1@@1@V is an «abomination», a disgustingly immoral act.@@V-
+8877@1@@1n@V is an «abomination», a disgustingly immoral act.@@V-
 8877@2@@2a@«abominable», relating to an --.@@
 8878@1@@af@a combining form of {tatro}, «theatre».@@
 8879@1@@1n@B is a «straw mat».@@B-
@@ -17313,7 +17313,7 @@
 9340@1@@2n@B is a «bush»/«forest» in N.@@B-N
 9341@1@@1@B is «rubber», an elastic substance from tree sap.@@B-
 9341@2@@1a@(made of) «rubber».@@
-9342@1@@1@B is a «rubber» tree, the rubber producing tree.@@B-
+9342@1@@1n@B is a «rubber» tree, the rubber producing tree.@@B-
 9343@1@@3v@K «attract»/«entice»/«allure»/«appeal» to D by doing/being V.@@K-DV
 9343@2@@a@«appealing»/«attractive»/«enticing»/«alluring», of attractive things.@@
 9343@3@lopu %@n@«appeal»/«attractiveness», mass term, qualities.@@
@@ -18130,7 +18130,7 @@
 9760@1@@2n@B is a «bank»/«river bank»/«shore» of river N.@@B-N
 9761@1@@3n@B is a «river» draining basin N of land mass F.@@B-NF
 9762@1@@2n@B is a/the «mouth» of river F.@@B-F
-9763@1@@3@B is a «swimming race» from S to D. (Use of {por} is considered poor Loglan).@@B-SD
+9763@1@@3n@B is a «swimming race» from S to D. (Use of {por} is considered poor Loglan).@@B-SD
 9764@1@@2n@B is a «river-taxi» of waterway system F.@@B-F
 9765@1@@av@«far» (away)/«away» from here, before predicates.@@
 9765@2@@av@«there», in the far distance (a location op.).@@
@@ -18244,7 +18244,7 @@
 9811@2@@a@«malicious».@@
 9811@3@lopu %@n@«malice», mass property.@@
 9811@4@po %@n@an instance of «malice», wishing evil to so.@@
-9812@1@@3@G is (more) «malicious» to D (than J).@@G-DJ
+9812@1@@3a@G is (more) «malicious» to D (than J).@@G-DJ
 9813@1@@2a@B is «infamous» for V.@@B-V
 9814@1@@2v@B «anticipate»/be «anxious»/«concerned about» D.@@B-D
 9814@2@@a@«anxious»/«anticipating», pertaining to -ing.@@
