@@ -5581,7 +5581,7 @@
 2969@1@@va@am/is/are «-ing», continuous in a time free sense.@@
 2970@1@@ms@initial (left) «bracket», in mathematical contexts; used with {giu}.@@
 2971@1@@af@a combining form of {gigdo}, «billionfold» (US).@@
-2972@1@@2n@F is 2E30 fold «quantity» of B (ISV gibi).@@F-B
+2972@1@@2n@F is 2^30 fold «quantity» of B (1,073,741,824; ISV gibi).@@F-B
 2973@1@@2n@F is a «billionfold» (US)/«thousand million» fold/«milliard» of B, (10E9) international prefix.@@F-B
 2974@1@@2v@K «perform» gymnastic feat(s) V.@@K-V
 2974@2@@n@a «gymnast», one who does gymnastic feats ....@@
@@ -7805,14 +7805,14 @@
 4160@2@lopu %@n@«wit», mass property.@@
 4160@3@po %@n@an instance of «wit».@@
 4161@1@@af@a combining form of {kilto}, «thousandfold».@@
-4162@1@@2n@F is 2E10 fold «quantity» of B (ISV kibi).@@F-B
+4162@1@@2n@F is 2^10 fold «quantity» of B (1024; ISV kibi).@@F-B
 4163@1@@2n@B measure(s) C in «kilocalorie»(s), default 1.@@B-C
 4164@1@@2n@B measure(s) C in «kilogram»(s), default 1.@@B-C
 4165@1@@2n@B measure(s) C in «kilohertz» (kilocycles), default 1.@@B-C
 4166@1@@2n@B measure(s) C in «kilometer»(s), default 1.@@B-C
 4167@1@@2n@B measure(s) C in «millennium» (millennia), default 1.@@B-C
 4168@1@@2n@B is a «millennium» of epoch F.@@B-F
-4169@1@@2n@F is a «thousandfold» of B, (10E3) international prefix.@@F-B
+4169@1@@2n@F is a «thousandfold» of B, (10^3; 1000) international prefix.@@F-B
 4170@1@@2n@B measure(s) C in «kilowatt» quantities, default 1.@@B-C
 4171@1@@2n@B measure(s) C in «kilowatt hour» quantities, default 1.@@B-C
 4172@1@@2n@B measure(s) C in «kilovolt»(s), default 1.@@B-C
