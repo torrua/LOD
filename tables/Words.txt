@@ -6110,7 +6110,7 @@
 6123@N-Prim@Predicate@@@JCB@1988@7+@norsk@Norwegian@@
 6124@2-Cpx@Predicate@@@JCB/RAM@1983@2.9@nor+si(t)c(i)+ha(sf)a@not city house@@
 6125@2-Cpx@Predicate@@@JCB/RAM@1990@2.2@nor+si(t)c(i)+la(nd)i@farm land@@
-6126@2-Cpx@Predicate@@@JCB/RAM@1990@4.6@nor+si(t)c(i)+pe(rn)u@not country person@@
+6126@2-Cpx@Predicate@@@JCB/RAM@1990@4.6@nor+si(t)c(i)+pe(rn)u@not city person@@
 6127@2-Cpx@Predicate@@@FR@1987@2.8@nor+sim(ci)+fi(lm)o@not seem feeler@@
 6128@1-Cpx@Predicate@@@JFB@1984@3.6@nor+sirto@not certain@@
 6129@1-Cpx@Predicate@@@JCB@1990@7+@nor+sli(ti)@not sweet@@
@@ -6967,7 +6967,7 @@
 6981@2-Cpx@Predicate@@@JCB@1986@3.5@pi(fn)o+stu(ci)@frequent story@@
 6982@Afx@Affix@@@JCB@1988@7+@pip(lo)@@@
 6983@2-Cpx@Predicate@@@JCB/RAM@1991@3.8@pip(lo)+ce(nj)a@peopled become@@
-6984@3-Cpx@Predicate@@@JCB/RAM@1990@4.7@pip(lo)+ga(rn)i+kri(do)@people rule system@@
+6984@3-Cpx@Predicate@@@JCB/RAM@1990@4.7@pip(lo)+ga(rn)i+kri(do)@people rule belief@@
 6985@3-Cpx@Predicate@@@JCB/RAM@1990@4.7@pip(lo)+gar(ni)+si(st)o@people rule system@@
 6986@I-Prim@Predicate@pip@@JCB@1989@7+@Int?@@hisypipstu | lidpipstu | majpipstu | pipcea | pipgaikri | pipgarsio | pipstu@
 6987@2-Cpx@Predicate@@@SLR@1992@7+@pip(lo)+stu(ci)@people story@@
@@ -7318,7 +7318,7 @@
 7335@3-Cpx@Predicate@@@APL@1996@7+@(t)rac(i)+ve(s)l(o)+karti@travel vessel cart@@
 7336@2-Cpx@Predicate@@@L4@1991@3.0@(t)rac(i)+ve(sl)o@travel container@@
 7337@2-Cpx@Predicate@@@JCB@1983@2.2@(t)rac(i)+y+karti@travel cart@@
-7338@2-Cpx@Predicate@@@JPC@1985@2.8@(t)rac(i)+y+sakli@travel sit@@
+7338@2-Cpx@Predicate@@@JPC@1985@2.8@(t)rac(i)+y+sakli@travel sack@@
 7339@2-Cpx@Predicate@@@JPC@1985@2.8@(t)rac(i)+y+ski(tu)@travel sit@@
 7340@2-Cpx@Predicate@@@SLR@1994@7+@(t)rac(i)+y+spe(ni)@travel experience@@
 7341@Afx@Affix@@@JCB@1988@7+@ra(n)d(e)@@@
@@ -8459,7 +8459,7 @@
 8480@1-Cpx@Predicate@@@JCB/RAM@1990@3.5@sor+tro(li)@6th controller@@
 8481@Afx@Affix@@@JCB@1988@7+@so(l)t(e)@@@
 8482@2-Cpx@Predicate@@@L4@1975@7.4@so(l)t(e)+fo/l(ma)@salt full@@
-8483@2-Cpx@Predicate@@@JCB/RAM@1991@3.6@so(l)t(e)+gu(st)o@sharp taste@@
+8483@2-Cpx@Predicate@@@JCB/RAM@1991@3.6@so(l)t(e)+gu(st)o@salt taste@@
 8484@Bor.@Predicate@@@JCB@1988@7+@F. Sauterne@@@
 8485@2-Cpx@Predicate@@@FR@1987@4.1@so(l)t(e)+y+du(rz)o@salt do@@
 8486@Afx@Affix@@@JCB@1988@7+@spa(si)@@@
@@ -8996,7 +8996,7 @@
 9017@1-Cpx@Predicate@@@L4@1975@7.4@ter+ku/(t)l(a)@three cut@@
 9018@1-Cpx@Predicate@@@JCB/RAM@1990@3.5@ter+ko(rj)i@3rd commander@@
 9019@L-Prim@Predicate@tel@@L4@1975@7.4@L. terra@@midtelmursi | telbie | telfoa | telfomspa | telkeo | telnorloi | telsensi | telsesmao | telzvo | telzvospa@
-9020@1-Cpx@Predicate@@@RAM@1991@2.8@ter+ma(tm)a@three father@@
+9020@1-Cpx@Predicate@@@RAM@1991@2.8@ter+ma(tm)a@three mother@@
 9021@1-Cpx@Predicate@@@FR@1986@5.0@ter+ma(dz)o@three make@@
 9022@1-Cpx@Predicate@@@JCB@1988@2.1@ter+me(ns)a@3 month@@
 9023@2-Cpx@Predicate@@@L4@1975@1.0@ter+pas(ko)+de(nl)i@three before day@@
@@ -9617,7 +9617,7 @@
 9640@3-Cpx@Predicate@@@RAM@1993@2.8@vid(re)+ce(nj)a+cko(zu)@change cause@@
 9641@I-Prim@Predicate@@@SLR@1991@7+@Int.@@vidhydandi | vidhydandyveo | vidhyrirda | vidhyrirmai@
 9642@2-Cpx@Predicate@@@SLR@1991@7+@vidh(e)+y+dandi@video tape@@
-9643@3-Cpx@Predicate@@@SLR@1991@7+@vidh(e)+y+dand(i)+y+ve(sl)o@sound tape container@@
+9643@3-Cpx@Predicate@@@SLR@1991@7+@vidh(e)+y+dand(i)+y+ve(sl)o@video tape container@@
 9644@2-Cpx@Predicate@@@SLR@1991@7+@vidh(e)+y+rirda@video record@@
 9645@3-Cpx@Predicate@@@SLR@1991@7+@vidh(e)+y+rir(da)+ma(tc)i@video record machine@@
 9646@C-Prim@Predicate@vij viu@54%@L4@1975@1.0@3/3E view | 3/3R vid | 3/6C jing j | 2/5S vista@@graviu | graviuvei | lanviu | mutkubviu | nerviukaa | pasviu | rirgyviu | rirgyviudou | simviu | staviu | vijbangoi | vijgoi | vijkaa | vijliu@

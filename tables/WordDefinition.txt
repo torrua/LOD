@@ -4395,7 +4395,6 @@
 2355@1@@3v@K «study» (about) D in/from sources S.@@K-DS
 2355@2@@n@a «student», one who learns formally.@@
 2355@3@lopo %@n@«study», mass term of acts.@@
-2355@4@lopo %@n@«study», mass term of acts.@@
 2355@5@po %@n@a «study», an act of -ing.@@
 2355@6@zo %@n@«units», at a college or university. An amount of study.@@
 2356@1@@2a@K is/are «courteous»/«polite»/«civil» to D.@@K-D
@@ -6007,7 +6006,6 @@
 3180@1@@1a@N is «upright»/(self) «righteous».@@N-
 3181@1@@2a@V is «in»/«on time for» purpose P, as of acts/events.@@V-P
 3181@2@@a@«timely», of acts done on time.@@
-3181@3@lo %@n@the «good», mass term, morality.@@
 3181@4@lopu %@n@«timliness», mass term of props.@@
 3181@5@pu %@n@a «timeliness», a spec. property.@@
 3182@1@@1v@B «live well».@@B-
@@ -7317,8 +7315,6 @@
 3908@2@@2v@«differ» completely from ....@@
 3908@3@@av@not at all «like», completely different.@@
 3909@1@@2n@K «reads»/«completely reads»/«reads the whole of» document B.@@K-B
-3909@2@@a@«mature»/«adult», pert. to any species.@@
-3909@3@lopo %@n@«adulthood», collective state/condition.@@
 3910@1@@2n@B is an «adult» of species F.@@B-F
 3910@2@@a@«mature»/«adult», pert. to any species.@@
 3910@3@lopo %@n@«adulthood», collective state/condition.@@
@@ -12159,7 +12155,6 @@
 6470@1@@2n@B is «waste»/«refuse»/«garbage»/«trash»/«junk»/«scrap» from process V.@@B-V
 6470@2@lo %@n@«refuse»/«scrap», the mass of all trash.@@
 6471@1@@3a@G is more «fearsome»/«formidable»/«redoubtable» than J to D.@@G-JD
-6471@2@pu %@n@an «emptiness», partial, a spec. property.@@
 6472@1@@3a@G is less «full»/«emptier» than J of B.@@G-JB
 6472@2@pu %@n@an «emptiness», partial, a spec. property.@@
 6473@1@@2n@B is a «brochure» describing V.@@B-V
@@ -12175,7 +12170,6 @@
 6478@1@@2n@F is «confederacy» of polities B, states/provinces with a common government.@@F-B
 6479@1@@3v@D is the «recipient» of K's «gratitude» for V.@@D-KV
 6479@2@% mi!@ph@«Thanks»! / Be the recipient of my gratitude!@@
-6479@3@lopo %@n@«submission», mass term of acts.@@
 6480@1@@2v@D «submit» to the rule/government of K.@@D-K
 6480@2@lopo %@n@«submission», mass term of acts.@@
 6480@3@po %@n@a «submission», an act of -ing to rule.@@
@@ -12446,7 +12440,7 @@
 6634@1@@2n@B is an «orogenesis» of V, mountain building.@@B-V
 6634@2@@a@«orogenetic», pert. to orogenesis.@@
 6635@1@@2n@B is an «orthogenesis» of D, directed evolution.@@B-D
-6635@2@@a@«orthogenetic», pert. to orogenesis.@@
+6635@2@@a@«orthogenetic», pert. to orthogenesis.@@
 6636@1@@2n@B is an «oscillator» of frequency C.@@B-C
 6636@2@@a@«oscillatory», pert. to oscillation.@@
 6637@1@@1n@B is some «osmium», element 76 (Os).@@B-
