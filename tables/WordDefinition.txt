@@ -6642,7 +6642,7 @@
 3522@1@@1a@«fluttery».@@K-
 3522@2@@1v@K «flutter».@@
 3523@1@@ms@final close «parenthesis», in mathematical contexts; used with {hie}.@@
-3524@1@@q@«How many», quantifier interrogative. E.g. {Tu danza hu pligo?} -- You want how many apples?@@
+3524@1@@q@«How many», quantifier interrogative. E.g. {Tu danza ho pligo?} -- You want how many apples?@@
 3525@1@@af@a combining form of {horma}, «horse».@@
 3526@1@@ms@«Hey»/«O», vocative mark.@@
 3527@1@@2v@K «thirst»/be «thirsty» for B, lack drink.@@K-B
@@ -11003,7 +11003,7 @@
 5886@3@@av@«exclusively», in an excluding way.@@
 5886@4@nu %@a@«excluded»/«shut out»/«barred», excluded/shut out, conv. form.@@
 5887@1@@2n@B is the «palm» of F, the inside of the hand.@@B-F
-5888@1@@a@«ten» (of) ..., a description quantifier. E.g. {Teni le fumna pa merji} -- (Some) Ten of the women were married; {Teni fumna pa hijra} -- (Some) Ten women were here independently. Cf., {tenicu}.@@
+5888@1@@a@«ten» (of) ..., a description quantifier. E.g. {Neni le fumna pa merji} -- (Some) Ten of the women were married; {Neni fumna pa hijra} -- (Some) Ten women were here independently. Cf., {tenicu}.@@
 5888@2@@n@«ten», the number 10, in math. exp.@@
 5888@3@lio %@n@«ten», the number 10, non math.@@
 5889@1@@a@«ten» thousand (of) ..., a quantifying operator.@@
@@ -15214,7 +15214,7 @@
 8187@4@po %@n@an «understanding»/«comprehension», a state of -ing.@@
 8188@1@@pp@«would»/«would certainly», a probability specific subjective subjunctive operator; used before an argument, usually a {lepo} clause, to give the accompanying predicate a subjunctive sense (PA). E.g. {Mi hapci siomia lepo mi bragai} -- I am certainly happy in the mental place where I am king (I would certainly be happy if I were king).@@
 8188@2@% ba@ph@«would»/«would certainly», as used in subjective subjunctive sentences in which the causal condition is missing. E.g. {Mi hapci siomia ba} -- I would certainly be happy (in some mental place/under some unspecified condition x).@@
-8189@1@@1v@V is a «system crash», an inadvertent system failure ({sisrod -cko} and {-mao} are also possible).@@V-
+8189@1@@1v@V is a «system crash», an inadvertent system failure ({siorbod -cko} and {-mao} are also possible).@@V-
 8189@2@po %@n@an inst. of a «system crash».@@
 8190@1@@3v@K «reform» D by V.@@K-DV
 8190@2@fu %@n@a «reform», the change itself.@@
@@ -16280,10 +16280,10 @@
 8741@1@@2a@D is more «southern»/«southerly» than S.@@D-S
 8741@2@@av@to the «south of»/«southward» (from) ....@@
 8741@3@@pp@«south» (ward) of ..., toward the south.@@
-8742@1@@2n@B is a «military unit» of some larger «military force»/ «organization» F, without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is added. For specific military units, viz. {sergru, torgru, ..., sorgru}.@@B-F
+8742@1@@2n@B is a «military unit» of some larger «military force»/«organization» F, without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is added. For specific military units, viz. {nergru, torgru, ..., sorgru}.@@B-F
 8743@1@@1a@a «considerable» amount of ....@@
 8744@1@@2n@B is a/the «air marshal» of F, rank identified by number.@@B-F
-8745@1@@2n@B is a «second lieutenant»/«ensign»/«flying officer» commanding/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murnerkoi} -- ensign. Use {surkoi}. q.v., for officers in general.@@B-F
+8745@1@@2n@B is a «second lieutenant»/«ensign»/«flying officer» commanding/«attached to» military unit F, within a military service addressed without service designation, otherwise {lan} -- (land), {mur} -- (sea), {ker} -- (air), or {spa} -- (space) is prefixed; e.g. {murnerkoi} -- ensign. Use {surpoi}. q.v., for officers in general.@@B-F
 8746@1@@2n@B is a «sector»/«quadrant»/«octant», a pie shaped fraction of a circle with radius C.@@B-C
 8747@1@@3v@K «hurt»/«harm»/«injure»/«damage» D at/in V.@@K-DV
 8747@2@@a@«injurious», of that which -s.@@
