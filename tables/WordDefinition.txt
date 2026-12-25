@@ -81,11 +81,11 @@
 54@1@@l@«a», Latin lower case letter, one of a pool of symbols.@@
 55@1@@1n@B is some «agar»/«agar agar», a gel prepared from seaweeds.@@B-
 56@1@@1n@B is a plant of the genus «Ageratum».@@B-
-57@1@@i@I «will»/«consent to»/«intend to» ... <, an exp. of consent/strong intention.>.@@
+57@1@@i@I «will»/«consent to»/«intend to» ..., an exp. of consent/strong intention.@@
 57@2@@i@«yes»/«certainly»/«of-course»/«OK»/«decidedly»/«by-all means», an exp. of consent/strong intention.@@
 57@3@-ai@af@the mark of «Latin» upper case consonant names, as in {Bai}/{Cai}/{Dai}/etc.@@
 57@4@% fazi@ph@«just going to»/«about to», intended immed. action, as '{ai mi fazi godzi}'.@@
-57@5@% no@ph@«certainly not»/I «refuse»/«of course not»<, an exp. of unwillingness.>.@@
+57@5@% no@ph@«certainly not»/I «refuse»/«of course not», an exp. of unwillingness.@@
 57@6@% no@ph@«no»/I «will not»/«by-no means», an expression of unwillingness/strong refusal.@@
 58@1@@i@«Amen»!, an expression of agreement.@@
 59@1@@2n@B is a «cashew» from S.@@B-S
@@ -377,9 +377,9 @@
 259@1@@1n@B is some «barium», element 56 (Ba).@@B-
 260@1@@2n@B is a «board»/«plank» of material S.@@B-S
 261@1@@2v@K «stretch the arms»/«reach» toward/for D.@@K-D
-261@2@nu %@a@«reachable»/«attainable». <D-K>.@@
-261@3@po %@n@«reach», a specific act of -ing. <V-KD>.@@
-261@4@pu %@n@«reach», a specific property. <B->.@@
+261@2@nu %@a@«reachable»/«attainable». [D-K].@@
+261@3@po %@n@«reach», a specific act of -ing. [V-KD].@@
+261@4@pu %@n@«reach», a specific property. [B-].@@
 262@1@@2n@B is a «slab» of (material) S.@@B-S
 263@1@@af@a combining form of {basni}, «base».@@
 264@1@@2n@C is a «dimensionality» of B.@@C-B
@@ -12583,11 +12583,11 @@
 6731@1@@2n@B is a pair of «suspenders»/«braces» (U.K.).@@B-K
 6732@1@@af@a combining form of {pasko}, «before».@@
 6733@1@@1a@B is «prenatal»/«antenatal».@@B-
-6734@1@@3v@«know that» ... will happen under condition ... <K-PN>.@@K-VN
+6734@1@@3v@«know that» ... will happen under condition ... [K-PN].@@K-VN
 6734@2@@3v@K «predict»/«foresee»/«foretell»/«prophesy» V under condition N.@@
-6734@3@lopo %@n@«prediction» (mass act). <V->.@@
-6734@4@nu %@n@a «prediction», a predicted event.<P-KN>.@@
-6734@5@po %@n@a «prediction», an act of -ing something. <V-KPN>.@@
+6734@3@lopo %@n@«prediction» (mass act). [V-].@@
+6734@4@nu %@n@a «prediction», a predicted event. [P-KN].@@
+6734@5@po %@n@a «prediction», an act of -ing something. [V-KPN].@@
 6735@1@@3v@K «prejudge» matter S to be D.@@K-SD
 6735@2@@a@«biased»/«prejudiced», one who -s.@@
 6735@3@lopu %@n@«bias»/«prejudice», mass property.@@
@@ -13009,7 +13009,7 @@
 6942@1@@af@a combining form of {pirle}, «parallel».@@
 6943@1@@3v@K «cut»/«slice» F into (parallel) slices D.@@K-FD
 6943@2@fu %@n@a «slice» (of ... by ...).@@
-6943@3@nu %@a@«sliced», <cut into parallel slices>.@@
+6943@3@nu %@a@«sliced», (cut into parallel slices).@@
 6944@1@@af@a combining form of {pifno}, «often».@@
 6945@1@@a@«half»/«fifty-percent»/«point five» of ..., a quantifying operator.@@
 6945@2@@ms@«one half», the number .5 in math. exp.@@
@@ -16107,7 +16107,7 @@
 8647@3@po %@n@a «struggle», a spec. event/process of -ing.@@
 8648@1@@2v@D is/are «melancholy about»/«pine for» V, a lengthy sad mood.@@D-V
 8648@2@lopu %@n@«melancholy», mass property.@@
-8648@3@po %@n@a specific state of «melancholy» <continuing sadness>.@@
+8648@3@po %@n@a specific state of «melancholy» (continuing sadness).@@
 8649@1@@3v@K «survive» N by V.@@K-NV
 8650@1@@3v@K «preserve»(s) D, cause ... to survive from danger/threat N, non intentional.@@K-DN
 8650@2@po %@n@an instance of «preservation».@@
