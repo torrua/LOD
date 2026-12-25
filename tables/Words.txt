@@ -264,7 +264,7 @@
 264@3-Cpx@Predicate@@@SLR@1992@7+@bas(ni)+di(rc)o+konte@basic direction count@@
 265@Bor.@Predicate@@@JCB@1988@7+@ISV@@@
 266@2-Cpx@Predicate@@@SLR@1995@7+@bas(ni)+mo(nc)a@base mountain@@
-267@C-Prim@Predicate@bas@38%@L4@1975@1.7@4/5G basis | 3/4S base | 2/3E base | 2/3F base | 2/3H niv | 2/3F base@@basdiokonte | basmoa | baspai | basynursri | basysapla | basysri | carnurbasni | cucbasmao | cucbasni | djabasni | djabasysensi | djabasysesmao | herbaslimji | kembasni | lilbasni | nurbaibasni | torbasni@
+267@C-Prim@Predicate@bas@38%@L4@1975@1.7@4/5G basis | 3/4S base | 2/3E base | 2/3F base | 2/3H niv@@basdiokonte | basmoa | baspai | basynursri | basysapla | basysri | carnurbasni | cucbasmao | cucbasni | djabasni | djabasysensi | djabasysesmao | herbaslimji | kembasni | lilbasni | nurbaibasni | torbasni@
 268@2-Cpx@Predicate@@@L4@1975@2.3@bas(ni)+pa(rt)i@base part@@
 269@2-Cpx@Predicate@@@RAM@1995@7+@bas(ni)+y+nur+sri(te)@base writing@@
 270@2-Cpx@Predicate@@@APL@1999@7+@bas(ni)+y+sapla@basic simple@@
@@ -316,7 +316,7 @@
 316@3-Cpx@Predicate@@@JCB@1999@7+@bek(ti)+y+kli(ri)+ma(dz)o@object clear make@@
 317@3-Cpx@Predicate@@@RAM@1987@2.2@bek(ti)+y+kro(li)+si(st)o@object flow system@@
 318@3-Cpx@Predicate@@@JFB/SLR@1991@3.2@bek(ti)+y+(c)li(n)a+cko(zu)@line cause@@
-319@3-Cpx@Predicate@@@FR/SLR@1991@3.2@bek(ti)+y+(c)lin(a)+ma(dz)o@line make@@
+319@3-Cpx@Predicate@@@FR/SLR@1991@3.2@bek(ti)+y+(c)lin(a)+ma(dz)o@object line make@@
 320@Afx@Affix@@@JCB@1988@7+@be(k)l(i)@@@
 321@2-Cpx@Predicate@@@RAM@1993@7+@be(k)l(i)+cpu(la)@bell pull@@
 322@C-Prim@Predicate@@50%@L4@1975@3.7@2/2C du | 3/4E belly | 3/8R zhyeludok@@beldygoi@
@@ -369,7 +369,7 @@
 369@LW@Struct@@@L4@1975@15+@bekti@@@
 370@LW@Struct@@@L4@1975@1.0@@@@
 371@LW@Struct@@@L4@1975@15+@@@@
-372@2-Cpx@Predicate@@@L4@1975@15@bi(ts)a+r+skapi@betwen skin@@
+372@2-Cpx@Predicate@@@L4@1975@15@bi(ts)a+r+skapi@between skin@@
 373@2-Cpx@Predicate@@@JCB/RAM@1991@3.4@bi(ts)a+r+tor+spa(si)@between two space@@
 374@2-Cpx@Predicate@@@RAM@1990@4.6@bi(ts)a+r+trida@between streets@@
 375@2-Cpx@Predicate@@@JCB/RAM@1990@3.0@bi(ts)a+ski(tu)@between sitters@@
@@ -3875,7 +3875,7 @@
 3884@2-Cpx@Predicate@@@SLR@1993@7+@ka(p)l(i)+dja(no)@complete know@@
 3885@3-Cpx@Predicate@@@JJ@1993@7+@ka(p)l(i)+dur(zo)+fo(rm)a@complete do form@@
 3886@2-Cpx@Predicate@@@APL@1985@7+@ka(p)l(i)+fe(ld)a@completely fall@@
-3887@3-Cpx@Predicate@@@APL@1995@7+@ka(p)l(i)+fle(ti)+sti(se)@no complete fly stop@@
+3887@3-Cpx@Predicate@@@APL@1995@7+@ka(p)l(i)+fle(ti)+sti(se)@complete fly stop@@
 3888@2-Cpx@Predicate@@@L4@1975@1.0@ka(p)l(i)+fo/l(ma)@completely full@@
 3889@3-Cpx@Predicate@@@JCB@1999@7+@ka(p)l(i)+fo/l(ma)+ce(nj)a@completely full become@@
 3890@2-Cpx@Predicate@@@JCB/JJ@1993@7+@ka(p)l(i)+ga(nc)u@completely win@@
@@ -4210,7 +4210,7 @@
 4219@2-Cpx@Predicate@@@L4@1975@7.4@(s)kiz(o)+pli(zo)@ski use@@
 4220@Afx@Affix@@@JCB@1988@7+@kla(bu)@@@
 4221@C-Prim@Predicate@kla@44%@L4@1975@1.3@2/2C bu | 2/4E cloth | 2/4S tela@@bedkla | canciekla | curkla | dramaokla | faslykla | folkla | fordykla | fordyklavea | hedkla | herkla | jarkla | kapkla | kapklacli | kiukla | kiurkladuo | laokla | lulkla | nandykla | nandyklamao | nazbykla | snekla | tcukla | tiokla@
-4222@C-Prim@Predicate@@29%@L4@1975@1.9@4/5E cloud | 2/5H badal | 2/6R iblako@@kladycle | kladydru | kladyflo | kladykua@
+4222@C-Prim@Predicate@@29%@L4@1975@1.9@4/5E cloud | 2/5H badal | 2/6R oblako@@kladycle | kladydru | kladyflo | kladykua@
 4223@2-Cpx@Predicate@@@SLR@1994@7+@klad(a)+y+cle(si)@cloud without@@
 4224@2-Cpx@Predicate@@@SLR@1993@7+@klad(a)+y+d(i)r(l)u@cloud lose@@
 4225@2-Cpx@Predicate@@@SLR@1993@7+@klad(a)+y+fo/l(ma)@cloud full@@
@@ -5651,7 +5651,7 @@
 5664@D-Prim@Predicate@@@JCB/RAM@1994@7+@musmu@@@
 5665@2-Cpx@Predicate@@@L4@1975@2.0@mus(lo)+mi(tr)o@muscle meat@@
 5666@D-Prim@Predicate@@@JCB/RAM@1994@7+@musmu@@@
-5667@S-Prim@Predicate@@@JCB@1994 (?)@4.4@Lin. Mus musculis@@@
+5667@S-Prim@Predicate@@@JCB@1994 (?)@4.4@Lin. Mus musculus@@@
 5668@2-Cpx@Predicate@@@L4@1975@1.7@mus(lo)+pli(zo)@muscle use@@
 5669@Name@Name@@@JCB@1988@7+@Lin.@@@
 5670@Bor.@Predicate@@@JCB@1988@7.2@Int.@@@
@@ -5877,7 +5877,7 @@
 5890@Cpd@Struct@@@L4@1975@7.6@ne+ni+ri@@@
 5891@2-Cpx@Predicate@@@SLR@1995@7+@nen(ri)+ja(gl)o@in angle@@
 5892@2-Cpx@Predicate@@@JCB@1991@2.6@nen(ri)+ka(ml)a@in come [from]@@
-5893@2-Cpx@Predicate@@@SLR@1991@7+@nen(ri)+merji@outside marriage@@
+5893@2-Cpx@Predicate@@@SLR@1991@7+@nen(ri)+merji@inside marriage@@
 5894@2-Cpx@Predicate@@@L4@1975@5.3@nen(ri)+mo(rd)u@in more@@
 5895@2-Cpx@Predicate@@@L4@1975@1.7@nen(ri)+mu(vd)o@in move@@
 5896@2-Cpx@Predicate@@@SLR@1995@7+@nen(ri)+pantu@inner pants@@
@@ -6276,7 +6276,7 @@
 6289@3-Cpx@Predicate@@@JCB/RAM@1988@4.5@sel(ji)+sal(di)+kri(do)@self solid belief@@
 6290@3-Cpx@Predicate@@@L4@1975@2.0@sel(ji)+sir(to)+ma(dz)o@self certain make@@
 6291@3-Cpx@Predicate@@@L4@1975@2.0@sel(ji)+spe(ni)+ve(tc)i@self experience let@@
-6292@2-Cpx@Predicate@@@L4@1975@5.7@sel(ji)+su(rv)a@sellf serve@@
+6292@2-Cpx@Predicate@@@L4@1975@5.7@sel(ji)+su(rv)a@self serve@@
 6293@2-Cpx@Predicate@@@L4@1975@7.4@sel(ji)+tcu(re)@self picture@@
 6294@3-Cpx@Predicate@@@L4@1975@1.0@sel(ji)+tse(ro)+cu(ts)e@self error say@@
 6295@3-Cpx@Predicate@@@JCB/RAM@1991@4.3@sel(ji)+tse(ro)+ta(kn)a@self error talk@@
@@ -6668,7 +6668,7 @@
 6682@Bor.@Predicate@@@RAM@1995@7+@Illinois pakani@@@
 6683@3-Cpx@Predicate@@@JCB@1985@2.6@pa(s)k(o)+no(r)m(a)+(s)ta(l)i@before average stand@@
 6684@3-Cpx@Predicate@@@JCB@1988@7+@pa(s)k(o)+nur+ma(dz)o+sensi@past artifact science@@
-6685@2-Cpx@Predicate@@@JCB@1993@4.6@pa(s)k(o)+nur+pe(tc)i@future payable@@
+6685@2-Cpx@Predicate@@@JCB@1993@4.6@pa(s)k(o)+nur+pe(tc)i@past payable@@
 6686@2-Cpx@Predicate@@@RAM@1991@1.8@pa(s)k(o)+nur+pli(zo)@before used@@
 6687@2-Cpx@Predicate@@@SLR@1988@7+@pa(s)k(o)+nur+vi(zk)a@before seen@@
 6688@3-Cpx@Predicate@@@RAM@1989@3.6@pa(s)k(o)+pu(rd)a+pli(zo)@previous words use@@
@@ -8067,7 +8067,7 @@
 8088@3-Cpx@Predicate@@@SLR@1992@7+@se(n)s(i)+y+bli(cu)+fikco@science possible fiction@@
 8089@2-Cpx@Predicate@@@SLR@1994@7+@se(n)s(i)+y+cko(zu)@science cause@@
 8090@2-Cpx@Predicate@@@SLR@1994@7+@se(n)s(i)+y+cle(si)@science lacking@@
-8091@4-Cpx@Predicate@@@SLR@1992@7+@se(n)s(i)+y+ma(d)j(i)+bli(cu)+fikco@magic possible fiction@@
+8091@4-Cpx@Predicate@@@SLR@1992@7+@se(n)s(i)+y+ma(d)j(i)+bli(cu)+fikco@science magic possible fiction@@
 8092@2-Cpx@Predicate@@@SLR@1994@7+@se(n)s(i)+y+pozfa@science opposed@@
 8093@2-Cpx@Predicate@@@TED@2002@7+@se(n)s(i)+y+sri(te)@science write@@
 8094@3-Cpx@Predicate@@@FR@1985@4.8@se(n)s(i)+y+tur(ka)+si(tf)a@scientific work place@@
@@ -9446,7 +9446,7 @@
 9469@3-Cpx@Predicate@@@FR/JCB/RAM@1991@3.1@tur(ka)+(c)ke(m)o+gru(pa)@work interval group i.e. day shift; night shift etc.@@
 9470@2-Cpx@Predicate@@@JCB/RAM@1990@2.1@tur(ka)+ko(rj)i@work order@@
 9471@2-Cpx@Predicate@@@APL@1998@7+@tur(ka)+nur+dje(la)@work sick@@
-9472@2-Cpx@Predicate@@@L4@1975@1.2@tur(ka)+nur+ka(kt)o@work action@@
+9472@2-Cpx@Predicate@@@L4@1975@1.2@tur(ka)+nur+ka(kt)o@work conv. action@@
 9473@2-Cpx@Predicate@@@SLR@1991@2.8@tur(ka)+nur+po(rl)i@work mastered@@
 9474@2-Cpx@Predicate@@@L4@1975@3.5@tur(ka)+pa(rt)i@work part@@
 9475@3-Cpx@Predicate@@@L4@1975@4.6@tur(ka)+pa(rt)i+sti(se)@work part stop@@
@@ -9637,7 +9637,7 @@
 9661@2-Cpx@Predicate@@@RAM@1995@7+@vi(d)j(u)+li(tn)u@view hinder@@
 9662@Afx@Affix@@@JCB@1988@7+@vi(z)k(a)@@@
 9663@2-Cpx@Predicate@@@L4@1975@2.3@vi(z)k(a)+cu(ts)e@see say@@
-9664@3-Cpx@Predicate@@@L4@1975@1.0@vi(z)k(a)+sa(n)s(e)+ka(tl)i@see sense@@
+9664@3-Cpx@Predicate@@@L4@1975@1.0@vi(z)k(a)+sa(n)s(e)+ka(tl)i@see sense quality@@
 9665@Afx@Affix@@@JCB@1988@7+@vin(jo)@@@
 9666@3-Cpx@Predicate@@@RAM@1987@5.0@vin(jo)+bun(bo)+ce(nj)a@wine stupid become@@
 9667@3-Cpx@Predicate@@@JCB/RAM@1987@5.0@vin(jo)+bun(bo)+(c)ke(m)o@drunken time@@
@@ -10091,4 +10091,4 @@
 10138@2-Cpx@Predicate@@@JCB@1994@@zvo(to)+va(lt)i@out jump@@
 10139@Cpd@Struct@@@RH (original L4)@2013 (original 1975)@7.4@to+moa@2000@@
 10140@Cpd@Struct@@@RH (original L4)@2013 (original 1975)@7.4@to+moa+moa@2000000@@
-10141@Cpd@Struct@@@RH (original L4)@2013 (original 1975)@7.4@to+moa+moa@2000000000@@
+10141@Cpd@Struct@@@RH (original L4)@2013 (original 1975)@7.4@to+moa+moa+moa@2000000000@@
