@@ -3954,7 +3954,7 @@
 2135@4@@pp@(ever) «since», continuously after, with terms.@@
 2135@5@% ta@av ph@ever «since», «thereafter», that time<, a modifying phrase.>.@@
 2135@6@% ti@av ph@ever «since», «thereafter», this time<, a modifying phrase.>.@@
-2136@1@@2v@N «frighten»/«scare» B by V, nonintentionally, as of an incident.@@K-BV
+2136@1@@3v@N «frighten»/«scare» B by V, nonintentionally, as of an incident.@@N-BV
 2136@2@@a@«frightening»/«scary»/«fearsome», actively causing fear.@@
 2136@3@lopo nu %@n@«fright», mass term of states.@@
 2136@4@nu %@a@«frightened»/«scared», conv. of scare.@@
@@ -4853,8 +4853,8 @@
 2622@2@lo %@n@«melon»(s), general term.@@
 2623@1@@3v@K «scale» (parameters) B by (factor/ratio) C.@@K-BC
 2624@1@@4n@C is a «measurement»/«value»/«score»/«measure»/«parameter» of (object) B in (dimension) N and (units) F.@@C-BNF
-2625@1@@2n@«ago», happened a measured interval ... ago.@@V-CN
-2625@2@@3n@V «happen before», happens an interval C before N.@@
+2625@1@@3v@V «happen before», happens an interval C before N.@@V-CN
+2625@2@@2n@«ago», happened a measured interval ... ago.@@
 2626@1@@4a@D is measurably «identical to»/«same as» D in props B by standard N.@@D-DBN
 2626@2@lopu %@n@«sameness»/«identity», the mass of such props.@@
 2626@3@no %@a@«different», not measurably identical.@@
@@ -6982,8 +6982,8 @@
 3739@1@@af@a combining form of {djipo}, «important».@@
 3740@1@@2a@B is «revolutionary» in features N.@@B-N
 3741@1@@2v@K «emphasize»/«stress» (the importance of) V.@@K-V
-3742@1@@1a@«major», <of more importance than>.@@G-BJB
-3742@2@@4a@G is more «important»/«significant» to B than J is to B.@@
+3742@1@@4a@G is more «important»/«significant» to B than J is to B.@@G-BJB
+3742@2@@1a@«major», <of more importance than>.@@
 3742@3@no %@1a@«minor», <of less importance than.>.@@
 3742@4@nu %@a@«unimportant»/«insignificant», less important than, q.v.@@
 3742@5@pu nu %@n@«unimportance»/«insignificance», a spec. property.@@
@@ -9047,8 +9047,8 @@
 4861@1@@3v@K do «penance» for (sin) B by V.@@K-BV
 4861@2@fu %@n@«penance»/«penitence», the punishment done for sin.@@
 4861@3@po %@n@an instance of «penitence», repentance for sins.@@
-4862@1@@1n@«pilgrim».@@K-DSV
-4862@2@@4v@K make a «pilgrimage» to D from S by route V.@@
+4862@1@@4v@K make a «pilgrimage» to D from S by route V.@@K-DSV
+4862@2@@1n@«pilgrim».@@
 4863@1@@2n@a «priest»/«imam»/«pastor»/«minister»/«teacher» of religion ....@@K-D
 4863@2@@2v@K «preach»/«catechize», teach religion to D.@@
 4863@3@lo %@2n@the «ministry» of church/religion ....@@
@@ -9090,8 +9090,8 @@
 4887@1@@af@a combining form of {lilfa}, «law».@@
 4888@1@@2n@B is the «constitution»/basis of law in group/polity F.@@B-F
 4888@2@@a@«constitutional», pert. to constitutions.@@
-4889@1@@2n@«currency» of ....@@B-SP
-4889@2@@3n@B is a «tender» (legal) of S for P.@@
+4889@1@@3n@B is a «tender» (legal) of S for P.@@B-SP
+4889@2@@2n@«currency» of ....@@
 4890@1@@3n@K is an «attorney»/«solicitor»/«lawyer» for D in matter V.@@K-DV
 4891@1@@3v@K «judge» D legally to be B.@@K-DB
 4891@2@@a@«judicial», pert. to legal judges.@@
@@ -10061,8 +10061,8 @@
 5379@2@lo %@n@«Norwegian areas», the mass of all such region.@@
 5380@1@@1a@B is «stable» (in the chemical sense).@@B-
 5381@1@@1n@B is a «meal ticket»/«board».@@B-
-5382@1@@1v@«dine».@@K-FB
-5382@2@@3v@K «eat» meal F consisting of B.@@
+5382@1@@3v@K «eat» meal F consisting of B.@@K-FB
+5382@2@@1v@«dine».@@
 5383@1@@af@a combining form of {midju}, «middle».@@
 5384@1@@2n@B is the «elbow» of F.@@B-F
 5385@1@@1a@N is «lukewarm»/«tepid».@@N-
@@ -12164,8 +12164,8 @@
 6474@4@nu %@n@an «obligation»/«duty», obligatory act, conv. of oblige.@@
 6475@1@@3v@D «form»/become «formed» (structure) B from (material) S.@@D-BS
 6475@2@po %@3n@a «formation» (in pattern/structure ... of material ...).@@
-6476@1@@1a@«stale».@@G-J
-6476@2@@2a@G is «staler» than J.@@
+6476@1@@2a@G is «staler» than J.@@G-J
+6476@2@@1a@«stale».@@
 6477@1@@2n@F is a «group»/«organization» for P.@@F-P
 6478@1@@2n@F is «confederacy» of polities B, states/provinces with a common government.@@F-B
 6479@1@@3n@D is the «recipient» of K's «gratitude» for V.@@D-KV
@@ -13314,8 +13314,8 @@
 7105@2@@n@«rebel», one who -s.@@
 7105@3@lopo %@n@«rebellion», mass term of acts.@@
 7105@4@po %@n@a «rebellion», an act/state of -ing.@@
-7106@1@@2v@«overthrow» ... /«put down» ....@@K-DN
-7106@2@@3v@K «depose»/«usurp» D from position of power N.@@
+7106@1@@3v@K «depose»/«usurp» D from position of power N.@@K-DN
+7106@2@@2v@«overthrow» ... /«put down» ....@@
 7106@3@@n@«tyrant»/«usurper», one who takes power.@@
 7106@4@@n@«deposer»/«usurper» (... from ...), one who takes power.@@
 7106@5@nu %@a@«overthrown»/«overcome».@@
@@ -13572,8 +13572,8 @@
 7242@1@@4v@K «hitchhike»/«thumb» to D from S via V.@@K-DSV
 7242@2@@n@a «hitchhiker».@@
 7242@3@po %@n@an instance of «hitchhiking».@@
-7243@1@@2v@«pulverize»/make powder of ....@@K-SP
-7243@2@@3v@K «grind» S into P.@@
+7243@1@@3v@K «grind» S into P.@@K-SP
+7243@2@@2v@«pulverize»/make powder of ....@@
 7244@1@@2n@B is a quantity of «powder»/«flour» of (material) S.@@B-S
 7244@2@@a@«powder»/«flour» (of ...), composed of powder.@@
 7245@1@@2v@K «powder» B, covers ... with powder.@@K-B
@@ -13596,8 +13596,8 @@
 7253@1@@2v@K act «impulsively» by doing V.@@K-V
 7253@2@@n@one who acts «impulsively».@@
 7253@3@po %@n@an «impulsive act».@@
-7254@1@@1n@«spur», that which -s.@@K-DV
-7254@2@@3v@K «urge on»/«spur»/«impel» D to do V.@@
+7254@1@@3v@K «urge on»/«spur»/«impel» D to do V.@@K-DV
+7254@2@@1n@«spur», that which -s.@@
 7255@1@@2a@G is more «impulsive», full of impulses than J.@@G-J
 7255@2@pu %@n@an «impulsiveness», a spec. property.@@
 7256@1@@1n@B is a «pulmo»/«lung», the organ for air breathing.@@B-
@@ -14471,8 +14471,8 @@
 7756@1@@2v@K «beat»/«pound»/«thrash» D, hit ... repeatedly.@@K-D
 7756@2@po %@n@a «thrashing»/«beating», an act of -ing something.@@
 7756@3@po nu %@n@a «beating», a process of being -en.@@
-7757@1@@1n@«mincer», that which -s.@@K-D
-7757@2@@2v@K «mince» D, to chop up finely.@@
+7757@1@@2v@K «mince» D, to chop up finely.@@K-D
+7757@2@@1n@«mincer», that which -s.@@
 7758@1@@2v@D «break»/«shatter» into fragments B.@@D-B
 7758@2@@a@«shatterable»/«breakable», shatterable.@@
 7758@3@nu %@n@a «piece»/«fragment», piece of something shattered.@@
