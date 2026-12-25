@@ -5350,7 +5350,7 @@
 5361@2-Cpx@Predicate@@@JCB/RAM@1991@3.3@nor+nur+ve(d)m(a)+se(tc)i@not sold set@@
 5362@1-Cpx@Predicate@@@FR@1987@4.2@nor+nur+vi(zk)a@not seen@@
 5363@2-Cpx@Predicate@@@FR@1986@2.5@nor+pas(ko)+ki(ts)a@not before copulate@@
-5364@2-Cpx@Predicate@@@SLR@1988@7+@nor+pas(ko)+nur+vi(zk)a@before seen@@
+5364@2-Cpx@Predicate@@@SLR@1988@7+@nor+pas(ko)+nur+vi(zk)a@not before seen@@
 5365@2-Cpx@Predicate@@@L4@1975@5.0@nor+(s)peb(i)+ti(sr)a@non partial@@
 5366@1-Cpx@Predicate@@@APL@1999@7+@nor+pilno@not plain@@
 5367@1-Cpx@Predicate@@@JCB/RAM@1990@3.4@nor+plu(ci)@not pleasant@@

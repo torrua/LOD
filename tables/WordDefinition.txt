@@ -6889,7 +6889,7 @@
 3687@2@@a@«angular», pert. to angles.@@
 3688@1@@l@«J», Latin upper case letter, one of a pool of symbols.@@
 3689@1@@af@a combining form of {jalti}, «product».@@
-3690@1@@2n@B is the 10E 24th «quantity» of F.@@B-F
+3690@1@@2n@B is the 10^-24 «quantity» of F (0.000000000000000000000001; ISV yocto).@@B-F
 3691@1@@af@a combining form of {jalti}, «product».@@
 3692@1@@3v@K «multiply» S (pl.) getting product P.@@K-SP
 3692@2@lopo %@n@«multiplication», mass term of acts.@@
@@ -10005,7 +10005,7 @@
 5346@1@@3v@K «mess up»/«disarrange»/«upset» B on D.@@K-BD
 5347@1@@2a@P is «unworthy» of S.@@P-S
 5348@1@@2a@B is «irresistible» to D.@@B-D
-5349@1@@1a@B is «nonchalont».@@B-
+5349@1@@1a@B is «nonchalant».@@B-
 5350@1@@2a@B is «detached»/«unconcerned» about V.@@B-V
 5350@2@lopo %@n@«detachment»/«unconcern» (about ...), mass state.@@
 5351@1@@2v@K «elude»/«evade» capture by V.@@K-V
@@ -13817,7 +13817,7 @@
 7380@1@@af@a combining form of {draka}, «dark».@@
 7381@1@@1v@N «darken», become dark.@@N-
 7382@1@@2v@N «darken» D, make ... dark, nonintentional 'the sun darkens the skin'.@@N-D
-7383@1@@1v@D suffer from «rachitis», a spinal inflammation.@@D-
+7383@1@@1v@D suffer from «rachitis»/«rickets», a bone-softening disease caused by vitamin D deficiency.@@D-
 7383@2@@a@«rachitic», pert. to rachitis.@@
 7383@3@po %@n@an inst. of «rachitis».@@
 7384@1@@2v@K «darken» D, make ... dark, intentional.@@K-D
