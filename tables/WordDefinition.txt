@@ -3364,7 +3364,7 @@
 1843@1@@i@on the «supposition» that ... <, sign of supposition/subjunctive mood>.@@
 1843@2@@i@(let us) «suppose»/(as) «if»/«imagine» ..., sign of supposition/subjunctive mood.@@
 1843@3@% mu@ph@«what» if we ..., a supposition.@@
-1844@1@@i@«Isn»'t it?/«Don»'t you? An interjection corresponding to French 'n"est ce pas', German 'nicht wahr?', Spanish 'No es asi?', etc.@@
+1844@1@@i@«Isn't it?»/«Don't you?» An interjection corresponding to French 'n'est-ce pas', German 'nicht wahr?', Spanish 'No es asi?', etc.@@
 1845@1@@1@B is some «europium», element 63 (Eu).@@B-
 1846@1@la %@na@«Europe» (the name of the continent).@@
 1847@1@@1@F is a «European» language.@@F-
@@ -3793,12 +3793,12 @@
 2040@3@@pp@«just after», before event terms.@@
 2040@4@@va@«will immediately» (be a) ..., modified tense operator.@@
 2040@5@% ti@av@«just then»/«momentarily»/«right now»/«thereupon»/«whereupon»/«upon which», «whereat», just after this, a mod. phrase.@@
-2040@6@% ti@av@«just then»/«thereupon», just after that, a mod. phrase.@@
+2040@6@% ta@av@«just then»/«thereupon», just after that, a mod. phrase.@@
 2041@1@@av@«eventually»/in the distant «future», before predicates.@@
 2041@2@@c@long «after», some event, before clauses.@@
 2041@3@@pp@long «after», some event, before terms.@@
 2041@4@@va@will «eventually» (be a), a modified tense oper.@@
-2041@5@% ta@av@«later on»/«long after this», a mod. phrase.@@
+2041@5@% ti@av@«later on»/«long after this», a mod. phrase.@@
 2041@6@% ta@av@«later on»/«after a long time»/«long after that», a mod. phrase.@@
 2042@1@@a@«five» (5), in math. expressions.@@
 2042@2@@af@the «digit five» (5), as in {fofeso} (456).@@
@@ -4603,7 +4603,7 @@
 2451@2@@a@«coal», made of coal.@@
 2451@3@lo %@n@«coal», mass term.@@
 2452@1@@3n@B is a/the «colour»/«color»/«color value»/«hue» of F to/as perceived by K.@@B-FK
-2452@2@fu %@3v@perceive object(s) to have colours/colors/hues ....@@
+2452@2@fu %@3v@«perceive» object(s) to have colours/colors/hues ....@@
 2452@3@lo %@n@«colour»/«color», the mass of all colours.@@
 2452@4@lo fu %@n@the mass of all «colour perceivers».@@
 2452@5@lo nu %@n@the mass of all «coloured»/«colored» things.@@
@@ -5423,7 +5423,7 @@
 2891@2@lopu %@n@«queenliness», mass term of properties.@@
 2891@3@pu %@n@a «queenliness», a spec. property.@@
 2892@1@@4v@N is a «government change» from S to D by V.@@N-SDV
-2892@2@po %@n@a «revolution»/«takeover»/«coup d»'etat.@@
+2892@2@po %@n@a «revolution»/«takeover»/«coup d'etat».@@
 2893@1@@2v@K «revolt»/«rebellion» against government S.@@K-S
 2893@2@@a@«revolutionary», pertaining to revolution.@@
 2893@3@@n@a «revolutionary»/«revolutionist», one who -s.@@
@@ -6432,7 +6432,7 @@
 3394@1@@2n@B is a «bandana»/«kerchief»/«headcloth» on F.@@B-F
 3395@1@@1n@B is a «pillow», head cushion.@@B-
 3396@1@@1n@B is a -«hedron»/ a regular solid.@@B-
-3397@1@@2v@K «headshake»/«shake one»'s head at D.@@K-D
+3397@1@@2v@K «headshake»/«shake one's head» at D.@@K-D
 3397@2@po %@n@a «headshake», an event of -ing.@@
 3398@1@@2n@B is a/the «temple», side of the head of F.@@B-F
 3399@1@@2n@B is the «head» of F.@@B-F
@@ -8797,8 +8797,8 @@
 4701@7@pu %@n@a «creativeness»/«artistry»/«creativity», a property of being an artist.@@
 4702@1@@3n@N is a «pseudonym»/«stage name» of K for work P.@@N-KP
 4703@1@@2n@B is a/the «title»/«name» of P, a work of art.@@B-P
-4704@1@@3v@K «macram»é P from S.@@K-PS
-4704@2@po %@n@an instance of «macram»é.@@
+4704@1@@3v@K «macramé» P from S.@@K-PS
+4704@2@po %@n@an instance of «macramé».@@
 4705@1@@3n@P is a piece of «literature», artful writing about B by K.@@P-BK
 4705@2@@a@«literary», pert. to --.@@
 4705@3@lo %@1n@«literature».@@
@@ -11467,7 +11467,7 @@
 6115@1@@i@I don't «suppose»/I don't «imagine», denial of supposition.@@
 6116@1@-noi@af@connective suffix as in {anoi, kanoi} etc. (A).@@
 6117@1@@i@I'm not «sure»/«certain», an denial of conviction.@@
-6118@1@@i@not «possibly»/it «couldn»'t be that ..., denial of possibility.@@
+6118@1@@i@not «possibly»/it «couldn't» be that ..., denial of possibility.@@
 6119@1@@i@I don't «expect» ... <, exp. of moderate disbelief.>.@@
 6119@2@@i@it isn't «probable that»/I don't «think» so/that ... <, exp. of moderate disbelief.>.@@
 6120@1@@3v@K «substitute»/«replace»/use replacement B for P.@@K-BP
@@ -12601,8 +12601,8 @@
 6739@1@@1n@B is a «paleontologist», a worker in paleontology.@@B-
 6740@1@@1a@B is «primitive»/«preliterate»/«uncivilized», as of societies.@@B-
 6741@1@@va@«had» (been) ... ed, sign of the past perfect tense.@@
-6741@2@% ta@av@«already»/by «then», by this (time), a modifying phrase.@@
-6741@3@% ti@av@«already»/by «then», by that (time), a modifying phrase.@@
+6741@2@% ti@av@«already»/by «then», by this (time), a modifying phrase.@@
+6741@3@% ta@av@«already»/by «then», by that (time), a modifying phrase.@@
 6742@1@@2n@B is a «papaya», a tropical fruit from S.@@B-S
 6743@1@@2n@B is a «poppy» of species F.@@B-F
 6744@1@@1n@B is a «papilionid», a swallow tailed butterfly.@@B-
@@ -14197,7 +14197,7 @@
 7591@1@@3v@K let «read» book B by D. Cf. {vizlei}.@@K-BD
 7592@1@@2v@K «experience» B «vicariously» by reading about it.@@K-B
 7593@1@@2v@K «discover»/«find out» B by reading about it.@@K-B
-7594@1@@h@«sir»/«madam»/«sire»/«m»'am/«honorable», an attitudinal used by an inferior addressing a superior; part of the series '{rie}/{kae}/{nue}/{fie}/{die}', q.v.; always follows a designation/vocative. E.g. '{Gandias Smiq, Rie}' -- 'Professor Smith, Sir'. (DIE).@@
+7594@1@@h@«sir»/«madam»/«sire»/«ma'am»/«honorable», an attitudinal used by an inferior addressing a superior; part of the series '{rie}/{kae}/{nue}/{fie}/{die}', q.v.; always follows a designation/vocative. E.g. '{Gandias Smiq, Rie}' -- 'Professor Smith, Sir'. (DIE).@@
 7595@1@@1n@B is an «instrument maker».@@B-
 7596@1@@af@a combining form of {briga}, «brave».@@
 7597@1@@2v@D is «discouraged» about V.@@D-V
