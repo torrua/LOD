@@ -1059,7 +1059,7 @@
 1059@2-Cpx@Predicate@@@JCB/RAM@1990@3.9@cla(do)+ma(dz)o@loud make@@
 1060@2-Cpx@Predicate@@@JCB/RAM@1991@3.3@cla(do)+(g)ro(c)i@loud anger@@
 1061@3-Cpx@Predicate@@@JCB/RAM@1991@3.3@cla(do)+(g)ro(c)i+cu(ts)e@loud anger say@@
-1062@3-Cpx@Predicate@@@L4@1975@2.4@cla(do)+tak(na)+so(nd)a@load talk sound@@
+1062@3-Cpx@Predicate@@@L4@1975@2.4@cla(do)+tak(na)+so(nd)a@loud talk sound@@
 1063@Afx@Affix@@@JCB@1988@15+@cle(si)@@@
 1064@2-Cpx@Predicate@@@L4@1975@2.2@cle(si)+ce(nj)a@without become@@
 1065@2-Cpx@Predicate@@@RAM@1987@2.5@cle(si)+cko(zu)@without cause@@
@@ -1369,7 +1369,7 @@
 1369@2-Cpx@Predicate@@@APL@1998@7+@cut(ri)+pinti@water paint@@
 1370@4-Cpx@Predicate@@@SLR@1995@7+@cut(ri)+pra(se)+val(ti)+bo(ts)u@water process jump boat@@
 1371@4-Cpx@Predicate@@@SLR@1995@7+@cut(ri)+pra(se)+val(ti)+re(nr)o@water process jump throw@@
-1372@2-Cpx@Predicate@@@JCB/RAM@1991@3.0@cut(ri)+(g)ra(s)a@flat grass@@
+1372@2-Cpx@Predicate@@@JCB/RAM@1991@3.0@cut(ri)+(g)ra(s)a@water grass@@
 1373@C-Prim@Predicate@cui cut@40%@L4@1975@1.0@3/4E water | 3/4C shuei@@bancycui | concui | concuirua | cuicli | cuidru | cuiflo | cuirclimao | cuirduo | cuirsatci | cuirtcenorbli | cutblabou | cutflemai | cuthou | cutkua | cutlaiflemai | cutlekykro | cutlenki | cutpalgoi | cutpinti | cutpravalbou | cutpravalreo | cutraa | cutrua | cutvao | cutvaobou | cutvaopro | fagcui | felcui | grocuiflemai | kukcui | mekcui | miurcui | nigslicui | norconcui | normuvcui | nurconcuidzo | slicui@
 1374@2-Cpx@Predicate@@@L4@1975@1.5@cut(ri)+ru(tm)a@water route@@
 1375@C-Prim@Predicate@cue cus@36%@L4@1975@1.0@2/3E said | 2/3C shuo@@bardycue | clacue | claroicue | clevolcue | corcue | corgencue | cuepre | cuesri | cuskue | djacue | djucue | drecue | dupcue | durcue | falcueste | folcue | fomcue | fomcuepre | furdoncue | furvemcue | gancue | gencue | gricue | gubdurcue | gundurcue | hapcue | hapviacue | jmicue | juircue | kafcue | kafdurcue | kakdurcue | kaorzavcue | katcue | keircue | kencue | kumcuetra | lalcue | lalnurcue | learcue | majpurcue | minridcue | movcue | nazbybricue | norcue | nordurcue | norgaucue | norklicue | norleicue | norponcue | norselfalcue | noryriucue | notpurcue | nurckocue | nurcuesaa | nurcuetra | nurjetcue | nursancue | pakcue | peircue | polcue | poncue | pracue | prutycue | pubcue | pubtracue | pubzavcue | ridcue | rircue | riurtracue | sacycue | sadnurcue | samcue | selfalcue | seltsecue | skucue | smicue | soncue | srudurcue | stucue | tencue | tetpaocue | tifnorcue | tordurcue | tordurcuepre | tracue | tradjocue | tsedasycue | tsidurcue | tsikaocue | vatcue | vetcue | vikcue | zavbivcue | zavcue | zavkaocue | zavspocue@
@@ -1931,7 +1931,7 @@
 1935@2-Cpx@Predicate@@@FR@1985@4.8@fan(ve)+du(rz)o@reverse do@@
 1936@3-Cpx@Predicate@@@JCB@1993@1.7@fan(ve)+dur(zo)+ma(dz)o@reverse do make@@
 1937@3-Cpx@Predicate@@@L4@1975@1.5@fan(ve)+fe(ld)a+le(tc)i@reverse fall let@@
-1938@3-Cpx@Predicate@@@JCB/RAM@1991@3.6@fan(ve)+fo(l)d(i)+ce(nj)a@reverse fold make@@
+1938@3-Cpx@Predicate@@@JCB/RAM@1991@3.6@fan(ve)+fo(l)d(i)+ce(nj)a@reverse fold become@@
 1939@3-Cpx@Predicate@@@JCB/RAM@1991@3.6@fan(ve)+fo(l)d(i)+cko(zu)@reverse fold cause@@
 1940@3-Cpx@Predicate@@@JCB/RAM@1991@3.6@fan(ve)+fo(l)d(i)+ma(dz)o@reverse fold make@@
 1941@2-Cpx@Predicate@@@RAM@1988@4.1@fan(ve)+fur+ve(dm)a@reverse buy@@
@@ -3275,7 +3275,7 @@
 3284@C-Prim@Predicate@han@42%@L4@1975@1.0@3/4G hand | 2/3C shou | 2/3H hath | 2/4E hand@@bamhanco | hanblo | hanbomba | hancai | hancapri | hancavle | handou | handuo | handuvrai | hanhozda | hanjokla | hanlae | hanlarmao | hanlea | hanleasri | hanpli | hansaa | hansakli | hansanfoa | hansanleu | hansanmao | hansilkue | hansiu | hansonmao | hanspu | hantco | hantorpuo | hanydji | hanynursri | klehansaa | nenhanco | rishansanduo | selhanduo | vayhansiu@
 3285@2-Cpx@Predicate@@@L4@1975@1.8@han(co)+do(ns)u@hand give@@
 3286@2-Cpx@Predicate@@@L4@1975@1.8@han(co)+du(rz)o@hand do@@
-3287@3-Cpx@Predicate@@@APL@1999@7+@han(co)+duv(ri)+(t)ra(t)i@hand discorver try@@
+3287@3-Cpx@Predicate@@@APL@1999@7+@han(co)+duv(ri)+(t)ra(t)i@hand discover try@@
 3288@2-Cpx@Predicate@@@JCB@1986@3.5@han(co)+hozda@hand sock@@
 3289@2-Cpx@Predicate@@@L4@1975@1.3@han(co)+jokla@hand clock@@
 3290@2-Cpx@Predicate@@@L4@1975@3.0@han(co)+la(rt)e@hand art@@
@@ -6275,7 +6275,7 @@
 6288@2-Cpx@Predicate@@@L4@1975@2.4@sel(ji)+sa(nt)i@self quiet@@
 6289@3-Cpx@Predicate@@@JCB/RAM@1988@4.5@sel(ji)+sal(di)+kri(do)@self solid belief@@
 6290@3-Cpx@Predicate@@@L4@1975@2.0@sel(ji)+sir(to)+ma(dz)o@self certain make@@
-6291@3-Cpx@Predicate@@@L4@1975@2.0@sel(ji)+spe(ni)+ve(tc)i@self experience letci@@
+6291@3-Cpx@Predicate@@@L4@1975@2.0@sel(ji)+spe(ni)+ve(tc)i@self experience let@@
 6292@2-Cpx@Predicate@@@L4@1975@5.7@sel(ji)+su(rv)a@sellf serve@@
 6293@2-Cpx@Predicate@@@L4@1975@7.4@sel(ji)+tcu(re)@self picture@@
 6294@3-Cpx@Predicate@@@L4@1975@1.0@sel(ji)+tse(ro)+cu(ts)e@self error say@@
@@ -6713,7 +6713,7 @@
 6727@Bor.@Predicate@@@JCB@1988@7+@ISV@@@
 6728@C-Prim@Predicate@@@JCB@1991@4.3@3/4E pine | 2/3C sung | 3/5J matsu | 2/4S pino | 2/4G Pinie | 3/8H sanaubar@@@
 6729@Bor.@Predicate@@@RAM@2001@7+@L. Pan troglodytes@@@
-6730@C-Prim@Predicate@@38%@L4@1975@5.6@2/4C ku dz | 3/7H patlun | 2/5E pants | 3/8R herbalon | 2/6S herbalone s | 2/6G herbalone@@jitpantu | nenpantu | pantyjuo@
+6730@C-Prim@Predicate@@38%@L4@1975@5.6@2/4C ku dz | 3/7H patlun | 2/5E pants | 3/8R pantalon | 2/6S pantalones | 2/6G pantalone@@jitpantu | nenpantu | pantyjuo@
 6731@2-Cpx@Predicate@@@SLR@1995@7+@pant(u)+y+(d)ju(p)o@pants support@@
 6732@Afx@Affix@@@JCB@1988@7+@pa(sk)o@@@
 6733@2-Cpx@Predicate@@@JCB@1988@7+@pa(sk)o+bra(na)@before born@@
@@ -7383,7 +7383,7 @@
 7400@3-Cpx@Predicate@@@L4@1975@3.0@(p)ral(i)+spo(pa)+se(tf)a@profit hope place@@
 7401@Afx@Affix@@@JCB@1988@7+@(f)ram(a)@@@
 7402@2-Cpx@Predicate@@@L4@1975@5.1@(f)ram(a)+ba(lc)i@frame build@@
-7403@C-Prim@Predicate@@49%@L4@1990@3.8@2/2C gu | 2/4E drum | 2/5E tambour | 2/5G Trommel | 2/6S tambor | 2/7R barabai@@@
+7403@C-Prim@Predicate@@49%@L4@1990@3.8@2/2C gu | 2/4E drum | 2/5E tambour | 2/5G Trommel | 2/6S tambor | 2/7R baraban@@@
 7404@Afx@Affix@@@JCB@1988@7+@ran(ta)@@@
 7405@2-Cpx@Predicate@@@L4@1975@2.6@ran(ta)+ce(nj)a@rotten become@@
 7406@2-Cpx@Predicate@@@JCB/RAM@1991@2.2@ran(ta)+cko(zu)@rotten cause@@
@@ -9088,7 +9088,7 @@
 9110@2-Cpx@Predicate@@@L4@1975@2.3@zbu(ma)+nun+re(nr)o@exploding thrown(missile)@@
 9111@2-Cpx@Predicate@@@JFB@1987@2.6@zbu(ma)+(g)ro(c)i@explode angry@@
 9112@LW@Struct@@@L4@1975@15@@@@
-9113@O-Prim@Predicate@@@FR@1987@3.6@Onamatopoetic@@@
+9113@O-Prim@Predicate@@@FR@1987@3.6@Onomatopoetic@@@
 9114@Afx@Affix@@@JCB@1988@7+@t(r)il(i)@@@
 9115@C-Prim@Predicate@@44%@L4@1975@2.1@3/3C i ba | 2/3E tail@@frenurtilba | hertilba | tilbybiatue | tilbysiu@
 9116@3-Cpx@Predicate@@@APL@1999@7+@tilb(a)+y+bi(ts)a+tu(gl)e@tail between legs@@
@@ -9814,7 +9814,7 @@
 9838@LW@Struct@@@L4@1975 (modified by RH '16)@15+@@@@
 9839@LW@Struct@@@L4@1975 (modified by RH '16)@15+@@@@
 9840@LW@Struct@@@L4@1981@15+@(d)zo(r)u@@@
-9841@O-Prim@Predicate@@@FR@1985 (fixed initial pair '16)@4.6@Onamatopoetic@@@
+9841@O-Prim@Predicate@@@FR@1985 (fixed initial pair '16)@4.6@Onomatopoetic@@@
 9842@LW@Struct@@@L4@1975@15@@@@
 9843@LW@Struct@@@L4@1981@15+@@@@
 9844@LW@Struct@@@L4@1981@15+@@@@
