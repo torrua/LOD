@@ -489,7 +489,7 @@
 324@3@lopo %@n@«crawling»/«creeping», collective term for the act.@@
 325@1@@2n@B is a «belfry» of structure F.@@B-F
 326@1@@2n@V is a/the «ringing» of (bell) B.@@V-B
-327@1@@1n@K «chime»(s), produce a bell like sound.@@K-
+327@1@@1v@K «chime»(s), produce a bell like sound.@@K-
 328@1@@af@a combining form of {bendu}, «band».@@
 329@1@@2n@F is a «band»/«orchestra», any music performing group with players K.@@F-K
 329@2@@a@«orchestral», pert. to -s.@@
@@ -627,7 +627,7 @@
 419@1@@2a@G is more «magnificent»/«grand»/«gorgeous»/«fine»/beautifully «great» than J.@@G-J
 419@2@lopu %@n@«grandness»/«magnificence», mass term.@@
 419@3@pu %@n@«grandness»/«magnificence», spec. instance.@@
-420@1@@3v@G is more «magnificent»/«splendid» in N than J.@@G-NJ
+420@1@@3a@G is more «magnificent»/«splendid» in N than J.@@G-NJ
 420@2@lopu %@n@«magnificence»/«splendor», mass property.@@
 420@3@po %@n@an instance of «magnificence»/«splendor».@@
 421@1@@2a@G is more «lovely» than J.@@G-J
@@ -2184,7 +2184,7 @@
 1234@1@@2v@K «grieve»/«lament» for D.@@K-D
 1234@2@lopu %@n@«grief», mass property.@@
 1234@3@po %@n@an instance of «grief».@@
-1235@1@@2n@K «gargle»(s) with V.@@K-V
+1235@1@@2v@K «gargle»(s) with V.@@K-V
 1236@1@@3v@K «deepen» D by V, make ... deeper, intentional.@@K-DV
 1236@2@po %@n@a «deepening», an act/process of -ing.@@
 1237@1@@c@«either» ... or, exclusive, between mods.@@
@@ -2998,7 +2998,7 @@
 1649@2@po %@n@«dark»/«darkness», a state/condition of -ness.@@
 1649@3@pu %@n@«darkness», a spec. quality of being dark.@@
 1650@1@@1n@B is a female «dragon».@@B-
-1651@1@@1n@G is more «dragon like» than J.@@G-J
+1651@1@@1a@G is more «dragon like» than J.@@G-J
 1652@1@@1n@B is an infant «dragon».@@B-
 1653@1@@1n@B is a male «dragon».@@B-
 1654@1@@1n@B is a generic «dragon».@@B-
@@ -3034,7 +3034,7 @@
 1673@3@pu nu %@n@an «injustice»/«unfairness», being less just than ....@@
 1674@1@@2v@K «act properly»/do the «right thing» in action/circumstance V.@@K-V
 1674@2@lopo %@n@an occasion of «right» action, e.g. strive to do right.@@
-1675@1@@2n@K «spell» D (in writing).@@K-D
+1675@1@@2v@K «spell» D (in writing).@@K-D
 1675@2@lopu %@n@«spelling»/«orthography», mass term.@@
 1676@1@@4v@K «correct» s B by changing element S to P.@@K-BSP
 1676@2@ju %@n@a «correction», the element actually changed.@@
@@ -3538,7 +3538,7 @@
 1923@2@@a@«boarding», relating to selling meals for money.@@
 1923@3@fu %@n@«board», money received for -ing.@@
 1923@4@nu %@a@«boarder», a person -ed.@@
-1924@1@@2v@B is the «device»/«emblem»/«motto»/«coat-of arms» of family F.@@B-F
+1924@1@@2n@B is the «device»/«emblem»/«motto»/«coat-of arms» of family F.@@B-F
 1925@1@@af@a combining form of {fanve}, «reverse».@@
 1926@1@@va@«shall»/«will» be then ... ing, sign of the future coincident tense.@@
 1927@1@@2v@K «disassemble»/«tear» down (vehicle/structure) B.@@K-B
@@ -3625,7 +3625,7 @@
 1964@4@lopu nu %@n@«displeasure», mass quality of being -ed.@@
 1964@5@nu %@n@«displeased» (by ... by ...).@@
 1964@6@po nu %@n@a «displeasure», state of being -ed.@@
-1965@1@@3n@K «deinstall»/«uninstall»(s) program V from system F.@@K-VF
+1965@1@@3v@K «deinstall»/«uninstall»(s) program V from system F.@@K-VF
 1966@1@@2n@B is a «farm» in countryside F.@@B-F
 1966@2@@a@«agrarian», pert. to farming.@@
 1966@3@nu %@a@«rural»/«rustic», pert. to farm country.@@
@@ -3709,7 +3709,7 @@
 2006@1@@af@a combining form of {fasru}, «easy».@@
 2007@1@@2n@B is a/the «face» of S.@@B-S
 2007@2@@a@«facial», pert. to faces.@@
-2008@1@@2n@K «countenance»/«make a face at» D, make a facial expression.@@K-D
+2008@1@@2v@K «countenance»/«make a face at» D, make a facial expression.@@K-D
 2008@2@po %@n@a «countenance», a particular facial expression.@@
 2009@1@@1n@B is a «veil», cloth covering the face.@@B-
 2010@1@@1n@B is a «face» mask, for protection, concealment, or decoration.@@B-
@@ -4130,7 +4130,7 @@
 2217@8@pu nu %@n@an «uncertainty»/«incertitude»/«inassurance», a spec. property of not being convincing.@@
 2218@1@@1n@B «gleam», by reflected light.@@B-
 2218@2@po %@n@a «gleam» (from ...), from a reflection.@@
-2219@1@@1n@K «gleam»/«glow», produce a dim light.@@K-
+2219@1@@1v@K «gleam»/«glow», produce a dim light.@@K-
 2219@2@po %@n@a «gleam»/«glow»(from ...), from a light source.@@
 2220@1@@af@a combining form of {fizdi}, «physical».@@
 2221@1@@1a@N is «physical»/non «mental».@@N-
@@ -4433,7 +4433,7 @@
 2367@2@fu %@n@a «treatment», a method/manner of -ing ....@@
 2367@3@nu %@a@«treated», of one who/that which is -ed.@@
 2367@4@po %@n@a «treatment»/«handling», a spec. case of treating ....@@
-2368@1@@2n@K «receive»/«welcome» (guest) D, a formal reception.@@K-D
+2368@1@@2v@K «receive»/«welcome» (guest) D, a formal reception.@@K-D
 2368@2@@n@a «host»/«hostess».@@
 2368@3@po %@n@an instance of «reception», the formal receiving of guests.@@
 2368@4@pu %@n@«hospitality».@@
@@ -4687,7 +4687,7 @@
 2501@2@po %@n@a «yawn», a specific instance.@@
 2502@1@@2n@B is a/the «palate» of F.@@B-F
 2503@1@@2n@P is a «breath» of S, air breathed out.@@P-S
-2504@1@@2n@K «wash»(es) the «mouth» with «mouthwash» V.@@K-V
+2504@1@@2v@K «wash»(es) the «mouth» with «mouthwash» V.@@K-V
 2504@2@nu %@n@a «mouthwash».@@
 2505@1@@2v@K «chew»/«munch» B.@@K-B
 2506@1@@af@a combining form of {malbi}, «sick».@@
@@ -4851,7 +4851,7 @@
 2621@1@@2v@B has a measured «speed» of C.@@B-C
 2622@1@@1n@B is a «melon»/quantity of melons from source F.@@B-F
 2622@2@lo %@n@«melon»(s), general term.@@
-2623@1@@3n@K «scale» (parameters) B by (factor/ratio) C.@@K-BC
+2623@1@@3v@K «scale» (parameters) B by (factor/ratio) C.@@K-BC
 2624@1@@4n@C is a «measurement»/«value»/«score»/«measure»/«parameter» of (object) B in (dimension) N and (units) F.@@C-BNF
 2625@1@@2n@«ago», happened a measured interval ... ago.@@V-CN
 2625@2@@3n@V «happen before», happens an interval C before N.@@
@@ -4925,7 +4925,7 @@
 2664@2@lopo %@n@«progress»/«advancement», mass term of acts.@@
 2664@3@po %@n@a «progress»/«advancement», a spec. act of -ing.@@
 2665@1@@4v@K «advance» B/make ... advance from S to D.@@K-BSD
-2666@1@@2n@K «face»/«turn toward» (person/object) B.@@K-B
+2666@1@@2v@K «face»/«turn toward» (person/object) B.@@K-B
 2667@1@@2v@K «rush headlong» into V.@@K-V
 2668@1@@4v@K «forerun»/«conduct»/«lead»/«precede»/go in «front of» B to D from S.@@K-BDS
 2668@2@@n@a «leader»/«forerunner», leader.@@
@@ -5159,7 +5159,7 @@
 2765@2@@n@the «function» of (system/tool) ....@@
 2766@1@@1n@B «function», to be operating. E.g. {le matci ga --.} -- The machine is functional. {le matci na --.} -- The machine is running.@@B-
 2766@2@@a@«functioning»/«operating», carrying out a --.@@
-2767@1@@3n@K «function» (system/apparatus) B to (do) V.@@K-BV
+2767@1@@3v@K «function» (system/apparatus) B to (do) V.@@K-BV
 2767@2@@a@«functioning», pert. to the act of -ing ....@@
 2768@1@@2a@B is «purposeless»/«useless» for purpose P.@@B-P
 2768@2@lopu %@n@«uselessness», mass term.@@
@@ -5245,7 +5245,7 @@
 2803@1@@3v@K «pray» for N from god S.@@K-NS
 2803@2@lopo %@n@«prayer», the mass of such acts.@@
 2803@3@po %@n@a «prayer», an act of praying.@@
-2804@1@@1n@K «hymn»/sing hymn P.@@K-P
+2804@1@@1v@K «hymn»/sing hymn P.@@K-P
 2804@2@nu %@n@a «hymn».@@
 2805@1@@2n@N is a «heaven», the home of god(s) B.@@N-B
 2806@1@@1@B is some «gadolinium», element 64 (Gd).@@B-
@@ -5709,7 +5709,7 @@
 3041@1@@1n@B is a male «goat»/«billy goat».@@B-
 3042@1@@1n@B is a «goat», non specific term.@@B-
 3043@1@@3n@V is an industrial «process» for making P out of S.@@V-PS
-3044@1@@3n@K «manufacture» P from S.@@K-PS
+3044@1@@3v@K «manufacture» P from S.@@K-PS
 3044@2@@n@«manufacturer»/«maker», one who -s.@@
 3044@3@lopo %@n@«manufacturing», mass instances.@@
 3045@1@@3n@V is an industrial «art» for producing P in culture N.@@V-PN
@@ -5737,7 +5737,7 @@
 3058@2@@2v@«part from»/take «leave of» ....@@
 3058@3@lopo %@n@«parting», mass term of acts.@@
 3058@4@po %@n@a «good bye»/«parting»/«farewell», an act/event of leave taking.@@
-3059@1@@2v@G is «later»/«tardier»/more «delayed» in departure than J.@@G-J
+3059@1@@2a@G is «later»/«tardier»/more «delayed» in departure than J.@@G-J
 3059@2@@a@«late»/«tardy»/«delayed» in departure.@@
 3059@3@lopu %@n@«lateness»/ being «delayed», mass prop.@@
 3059@4@po %@n@a «lateness»/«delay» in departure, an event of being delayed.@@
@@ -6550,7 +6550,7 @@
 3464@1@@2v@K «brush»/«groom» the hair of D.@@K-D
 3465@1@@1v@K «brush» their hair.@@K-
 3466@1@@2n@B is a «curler»/«roller» (U.K.).@@B-K
-3467@1@@2n@K «shampoo» (the hair of) D.@@K-D
+3467@1@@2v@K «shampoo» (the hair of) D.@@K-D
 3468@1@@2n@V has a frequency of C «hertz», default 1 (formerly cycles/sec).@@V-C
 3469@1@@pm@«close comma»/(,).@@
 3470@1@@af@a combining form of {hijra}, «here».@@
@@ -7050,12 +7050,12 @@
 3780@3@@op@conversion of 1st & 4th places of a pred. making «passive»s/antonyms/etc.@@
 3780@4@@va@«is -ed», passive of some predicates.@@
 3781@1@@af@a combining form of {jugra}, «grab».@@
-3782@1@@3a@K «grip» D strongly in conditions N.@@K-DN
-3783@1@@1v@B is a «vise», a device for holding workpieces.@@B-
+3782@1@@3v@K «grip» D strongly in conditions N.@@K-DN
+3783@1@@1n@B is a «vise», a device for holding workpieces.@@B-
 3784@1@@pp@«of»/«by»/«to», 2nd descriptive link.@@
 3785@1@@af@a combining form of {jugra}, «grab».@@
 3786@1@@3v@K «fumble» D in conditions N.@@K-DN
-3787@1@@3a@K «grip» D weakly in conditions N.@@K-DN
+3787@1@@3v@K «grip» D weakly in conditions N.@@K-DN
 3788@1@@2n@B is a «trap»/«pitfall» for P.@@B-P
 3789@1@@1n@B is a «lasso»/«lariat»/«riata».@@B-
 3790@1@@2n@B is a «walnut» from S.@@B-S
@@ -7314,7 +7314,7 @@
 3908@1@@2a@B is completely «different» from B.@@B-B
 3908@2@@2v@«differ» completely from ....@@
 3908@3@@av@not at all «like», completely different.@@
-3909@1@@2n@K «reads»/«completely reads»/«reads the whole of» document B.@@K-B
+3909@1@@2v@K «reads»/«completely reads»/«reads the whole of» document B.@@K-B
 3910@1@@2n@B is an «adult» of species F.@@B-F
 3910@2@@a@«mature»/«adult», pert. to any species.@@
 3910@3@lopo %@n@«adulthood», collective state/condition.@@
@@ -7392,7 +7392,7 @@
 3949@1@@2v@K «beckon» to D.@@K-D
 3949@2@po %@n@an instance of «beckoning».@@
 3950@1@@3n@B is a «committee» of organization F with function P.@@B-FP
-3951@1@@2v@G is «later»/«tardier»/more «delayed» in arrival than J.@@G-J
+3951@1@@2a@G is «later»/«tardier»/more «delayed» in arrival than J.@@G-J
 3951@2@@a@«late»/«tardy»/«delayed» in arrival.@@
 3951@3@lopu %@n@«lateness»/ being «delayed», mass prop.@@
 3951@4@po %@n@a «lateness»/«delay» in arrival, an event of being delayed.@@
@@ -7451,7 +7451,7 @@
 3977@4@nu %@a@«accountable», billable.@@
 3977@5@pu nu %@n@an «accountability», a spec. property.@@
 3978@1@@pp@Actors/Agents/Doers, «nominative» case tag («actor»/«agent»/«doer»).@@
-3979@1@@2n@K «fan up»/«activate» D.@@K-D
+3979@1@@2v@K «fan up»/«activate» D.@@K-D
 3980@1@@2a@G is more «urgent»/«pressing»/needful of action than J.@@G-J
 3980@2@pu %@n@an «urgency», a property of needing action.@@
 3981@1@@2a@G is more «active»/«energetic»/«lively» than J.@@G-J
@@ -7609,7 +7609,7 @@
 4060@1@@2n@B is a piece of «cotton» from S.@@B-S
 4060@2@@a@«cotton», made of cotton.@@
 4060@3@lo %@n@«cotton», mass term.@@
-4061@1@@4v@B is the «predicate»/«word» with meaning F and number of places X in (Loglandical) language Y.@@
+4061@1@@4n@B is the «predicate»/«word» with meaning F and number of places X in (Loglandical) language Y.@@
 4061@2@@n@a «predicate», a predicate word/expression.@@
 4061@3@nu %@n@a «meaning», of a predicate.@@
 4062@1@@aux@«can»/is «able to» ..., used before predicates (PA). E.g. {Mi kau godzi da} -- I can go to X.@@
@@ -8035,7 +8035,7 @@
 4272@1@@3v@K «clone» D by V.@@K-DV
 4273@1@@1n@B is a «safety pin».@@B-
 4274@1@@2n@N is a/the «circuit» of B.@@N-B
-4275@1@@2n@K «circulate» in N.@@K-N
+4275@1@@2v@K «circulate» in N.@@K-N
 4275@2@po %@n@an instance of «circulation».@@
 4276@1@@af@a combining form of {kutla}, «cut».@@
 4277@1@@1n@B is an «ax»/«axe»/«hatchet», a tool for chopping.@@B-
@@ -9029,7 +9029,7 @@
 4848@1@@3n@B is a «parish» of region S under system N.@@B-SN
 4849@1@@2n@F is a religious «sect»/«denomination» including member(s) B.@@F-B
 4849@2@@a@«sectarian»/«denominational», pert. to religious groups.@@
-4850@1@@2v@B is a «monk»/«friar»/religious «brother»/«nun» of F.@@B-F
+4850@1@@2n@B is a «monk»/«friar»/religious «brother»/«nun» of F.@@B-F
 4851@1@@2n@B is a «convent»/«monastery»/«nunnery» of order/religion N.@@B-N
 4852@1@@2n@B is the «gospel» of religion N.@@B-N
 4853@1@@2n@N is a «religion»/«religious» belief/practice of people(s) D.@@N-D
@@ -9123,7 +9123,7 @@
 4897@1@@3n@B is a «right», a legal privilege of D, under law/authority S.@@B-DS
 4897@2@@a@«rightful», of legal privileges.@@
 4898@1@@1n@B is a «lily», a flower of the Liliaceae.@@B-
-4899@1@@3n@K «has»/is «granted»/«possessed of»/ the legal right to be/do V as granted/determined by law/legal authority S.@@K-VS
+4899@1@@3v@K «has»/is «granted»/«possessed of»/ the legal right to be/do V as granted/determined by law/legal authority S.@@K-VS
 4899@2@lopo %@n@«rights», legal rights in general.@@
 4899@3@pu %@n@is a «right» of ... to do/be ... granted by ....@@
 4900@1@@2n@K is a «barrister»/«lawyer» certified by polity N.@@K-N
@@ -9218,7 +9218,7 @@
 4944@3@% neto@ph@a «dozen», 12 of anything.@@
 4945@1@@1n@B is an «alcoholic», addicted to liquor.@@B-
 4946@1@@af@a combining form of {klipu}, «keep».@@
-4947@1@@3a@K «drop»/«lose» D under conditions N.@@K-DN
+4947@1@@3v@K «drop»/«lose» D under conditions N.@@K-DN
 4948@1@@3v@K «keep» D with difficulty under conditions N.@@K-DN
 4949@1@@3v@K «hold on»/«hang on» to D under N.@@K-DN
 4950@1@@3v@K «consign» B to D.@@K-BD
@@ -10625,7 +10625,7 @@
 5699@2@lopu %@n@the mass property of «eloquence».@@
 5699@3@po %@n@an instance of «eloquence».@@
 5700@1@@2a@P is «animated» in/on medium S, e.g. movies, TV.@@P-S
-5701@1@@3a@K «animate» P in/on medium S.@@K-PS
+5701@1@@3v@K «animate» P in/on medium S.@@K-PS
 5702@1@@1n@B is an «escalator», set of moving stairs.@@B-
 5703@1@@af@a combining form of {muzgi}, «music».@@
 5704@1@@2n@P is a piece of «music» by composer S.@@P-S
@@ -10714,7 +10714,7 @@
 5743@4@po %@1n@a «baptism», a spec. instance of -ing.@@
 5744@1@@3n@F is a written «work» bearing title B by author K.@@F-BK
 5745@1@@3n@B is a «label»/«tag» on F with (sign) P.@@B-FP
-5746@1@@3n@K «label»/«tag» D with (sign) P.@@K-DP
+5746@1@@3v@K «label»/«tag» D with (sign) P.@@K-DP
 5746@2@nu %@a@«labelled»/«tagged» (by ... with ...).@@
 5747@1@@3v@X is a «name word» (in L, a consonant final single word) naming Y in language Z.@@
 5748@1@@2v@P «designate»/«mean»/«refer uniquely» to B.@@P-B
@@ -10793,7 +10793,7 @@
 5781@3@nu %@a@«dedicated»/«consecrated» (by ... to ...), referring to that which is -ed.@@
 5781@4@po %@n@a «dedication»/«consecration» (... to ...), a -ing event.@@
 5782@1@@3n@B is a «breach»/«gap» between S and D.@@B-SD
-5783@1@@3n@K «breach»/make a «gap» between S and D.@@K-SD
+5783@1@@3v@K «breach»/make a «gap» between S and D.@@K-SD
 5783@2@@a@«breaching», pertaining to --.@@
 5784@1@@2n@B is a side «dish» of F.@@B-F
 5785@1@@2a@V is «supernatural»/«miraculous»/«magical»/«wondrous»/«wonderful»/«mystical» to D.@@V-D
@@ -11016,7 +11016,7 @@
 5892@1@@2v@K «come out of»/«issue forth»/«emerge» from S.@@K-S
 5892@2@po %@n@an «emergence», a spec. act of -ing.@@
 5893@1@@2v@B is «married» to fellow group member B.@@B-B
-5894@1@@4v@G is more «concentrated» in/on B(1) than J in/on B(2).@@G-BJB
+5894@1@@4a@G is more «concentrated» in/on B(1) than J in/on B(2).@@G-BJB
 5894@2@@a@«concentrated»/«intense», of -ed substances/energies.@@
 5894@3@nu %@n@a «concentrate», that in which ... is -ed.@@
 5894@4@pu %@n@an «intensity»/«concentration», a prop. of a -ed thing.@@
@@ -11707,7 +11707,7 @@
 6227@3@nu %@n@a «landowner»/«landlord»/«proprietor», one who owns land, conv.@@
 6227@4@po nu %@n@a «proprietorship», a spec. state.@@
 6228@1@@2n@B is a «title»/«deed»/right of «ownership» to/in N.@@B-N
-6229@1@@3v@B is a/the «share»/«portion»/«stock» of D in property F.@@B-DF
+6229@1@@3n@B is a/the «share»/«portion»/«stock» of D in property F.@@B-DF
 6230@1@@3n@B is a «stock exchange», a place for exchanging stock in capital V of economy N.@@B-VN
 6231@1@@4n@B is a «title»/«deed» transferring property N to D from S.@@B-NDS
 6232@1@@3v@K «own»/«have»/«possess» D under social/legal system N.@@K-DN
@@ -11723,7 +11723,7 @@
 6236@1@@3n@B is a «poriferan»/«sponge» of genus/type F from S, one of the phylum of Porifera.@@B-FS
 6237@1@lao %@na@the phylum of «Porifera», sponges etc.@@
 6238@1@@1n@B is a «sow»/female «hog».@@B-
-6239@1@@1n@G is more «porcine»/«pig like» than J.@@G-J
+6239@1@@1a@G is more «porcine»/«pig like» than J.@@G-J
 6240@1@@1n@B is a «shoat»/«piglet»/«baby pig».@@B-
 6241@1@@1n@B is a «boar»/male «hog».@@B-
 6242@1@@1n@B is a/some «pig»/«hog»/«swine», an omnivorous mammal, genus Sus.@@B-
@@ -11798,7 +11798,7 @@
 6276@1@@3v@K «proceed»/«continue»/«persist» in activity V with end P.@@K-VP
 6276@2@po %@n@a «persistence», a spec. act of -ing.@@
 6277@1@@1a@B is «past»/«done»/«over»/«accomplished»/«ended»/«finished».@@B-
-6278@1@@3n@K «maintain»/«keep up», continuous caring for D by action V.@@K-DV
+6278@1@@3v@K «maintain»/«keep up», continuous caring for D by action V.@@K-DV
 6278@2@@n@«caretaker»/«maintainer», one who -s.@@
 6278@3@lopu %@n@«upkeep»/«maintenance», mass property.@@
 6278@4@po %@n@the «upkeep»/«maintenance» (of ... by ...), a specific instance.@@
@@ -11884,7 +11884,7 @@
 6317@1@@3n@P is a «child»/«offspring» of parent(s) S.@@P-S
 6317@2@@a@«filial».@@
 6318@1@@3v@K «feed»/assist to eat (person) D with food B.@@K-DB
-6319@1@@2v@B is a «generation» in family F.@@B-F
+6319@1@@2n@B is a «generation» in family F.@@B-F
 6320@1@@4v@K «adopt» D from S through agency V.@@K-DSV
 6320@2@@n@«adopter», one who -s.@@
 6320@3@nu %@n@an «adoptee», one -ed.@@
@@ -12104,7 +12104,7 @@
 6445@1@@3n@P is an «effect»/«result»/«consequence»/«issue» of cause S under conditions N.@@P-SN
 6445@2@@a@«ensuing», of effects, conv. of cause, q.v.@@
 6445@3@@v@«ensue»/«issue»/«result from», as an effect of cause ... under ....@@
-6446@1@@3n@K «impute»/«attribute» V to S.@@K-VS
+6446@1@@3v@K «impute»/«attribute» V to S.@@K-VS
 6447@1@@2a@G is «softer»/«less» loud/noisy than J.@@G-J
 6447@2@@a@«soft», less loud than ..., conv. of loud.@@
 6447@3@@av@«quietly»/«softly», as in 'speak quietly'.@@
@@ -12168,7 +12168,7 @@
 6476@2@@2a@G is «staler» than J.@@
 6477@1@@2n@F is a «group»/«organization» for P.@@F-P
 6478@1@@2n@F is «confederacy» of polities B, states/provinces with a common government.@@F-B
-6479@1@@3v@D is the «recipient» of K's «gratitude» for V.@@D-KV
+6479@1@@3n@D is the «recipient» of K's «gratitude» for V.@@D-KV
 6479@2@% mi!@ph@«Thanks»! / Be the recipient of my gratitude!@@
 6480@1@@2v@D «submit» to the rule/government of K.@@D-K
 6480@2@lopo %@n@«submission», mass term of acts.@@
@@ -12276,7 +12276,7 @@
 6541@1@@2av@B is «nearly»/«almost», not quite as large as quantity C.@@B-C
 6541@2@@n@negative «approximation», nearly ....@@
 6541@3@@ph@«bordering on», to be nearly/approximately ....@@
-6542@1@@3n@K «moderate» (the amount of) B caused/used by D.@@K-BD
+6542@1@@3v@K «moderate» (the amount of) B caused/used by D.@@K-BD
 6542@2@po %@n@an instance of «moderation».@@
 6543@1@@3a@G is more «moderate»/less «extreme» than J in quality B.@@G-JB
 6543@2@@1a@«sober»/«moderate»/«temperate», not extreme.@@
@@ -12391,7 +12391,7 @@
 6605@1@@4v@K «report»/«send back» news B from S to sender D.@@K-BSD
 6605@2@po %@n@a «report», an act of sending news ... from ... back to ....@@
 6606@1@@2n@K is an «announcer»/«newsreader» on radio/television station B.@@K-B
-6607@1@@4v@B is a «newspaper»/«magazine»/«periodical» issued by S to D each period C.@@B-SDC
+6607@1@@4n@B is a «newspaper»/«magazine»/«periodical» issued by S to D each period C.@@B-SDC
 6607@2@lo %@n@(the) «press», collective for periodicals.@@
 6607@3@lo nu %@n@(the) «press», periodical publishers.@@
 6607@4@nu %@n@a «publisher», of periodicals, q.v.@@
@@ -12654,7 +12654,7 @@
 6767@3@po %@n@an inst. of «punctuation».@@
 6768@1@@2n@S is a «co parent» of child/children/offspring P.@@S-P
 6769@1@@2n@B is a «stock»/«share of stock» in company F.@@B-F
-6770@1@@3v@B is a «partner»/«part owner»/«stockholder» of company F with share C.@@B-FC
+6770@1@@3n@B is a «partner»/«part owner»/«stockholder» of company F with share C.@@B-FC
 6771@1@@1v@D suffer from «paratyphoid», a disease resembling typhus/typhoid fever.@@D-
 6771@2@@a@«paratyphoid», pert. to the disease.@@
 6771@3@po %@n@a case of «paratyphoid» fever.@@
@@ -12749,7 +12749,7 @@
 6817@5@@va@«just» ... ed/was just (now a), a modified tense operator.@@
 6817@6@% ta@ph@«just then», just before that, a mod. phrase.@@
 6817@7@% ti@ph@«just then», just before this, a mod. phrase.@@
-6818@1@@3v@B is a «pause» of C for P.@@B-CP
+6818@1@@3n@B is a «pause» of C for P.@@B-CP
 6819@1@@2n@B is a «waiting room» of establishment F.@@B-F
 6820@1@@2n@F is a «queue»/«line» of persons waiting for event/service V. Cf., {linpaa}, to queue up/wait in line for something.@@F-V
 6821@1@@av@long «ago», a tense operator before predicates.@@
@@ -12930,7 +12930,7 @@
 6907@1@@3v@K «fire»/«dismiss»/«discharge» D from employment B.@@K-DB
 6908@1@@1n@B is a «pear»/a quantity of pears from source S.@@B-S
 6908@2@lo %@n@«pear»(s), mass term.@@
-6909@1@@3n@K «nominate» D for position N.@@K-DN
+6909@1@@3v@K «nominate» D for position N.@@K-DN
 6909@2@@n@«nominator», one who -s.@@
 6909@3@nu %@a@«nominated», conv. of --.@@
 6909@4@nu %@n@«nominee»/«nomination»/«candidate», one -ed.@@
@@ -13277,7 +13277,7 @@
 7088@1@@3n@V is a «program design» for a program to do P made by K.@@V-PK
 7089@1@@2n@V is a «programming language» on system F.@@V-F
 7090@1@@2n@B is a «programmable device» for doing P, e.g. microwave ovens, VCRs, looms, MIDI instruments.@@B-P
-7091@1@@4n@K «program»(s) system F to do P using language V.@@K-FPV
+7091@1@@4v@K «program»(s) system F to do P using language V.@@K-FPV
 7092@1@@3v@K «debug»(s) program V on system F.@@K-VF
 7092@2@@n@a «debugger», a person or program that aids debugging.@@
 7092@3@po %@n@an inst. of «debugging».@@
@@ -13414,7 +13414,7 @@
 7159@1@@3v@K «recess» B from D, as a house is recessed from a street.@@K-BD
 7160@1@@1n@B is behind the «scene».@@B-
 7161@1@@2v@K «turn away from»/the back to D.@@K-D
-7162@1@@2v@B is a «rear view mirror» of F.@@B-F
+7162@1@@2n@B is a «rear view mirror» of F.@@B-F
 7163@1@@2a@N is «private»/«personal», confined to person B.@@N-B
 7163@2@lopo %@n@«privacy», general state.@@
 7164@1@@af@a combining form of {proju}, «produce».@@
@@ -13813,7 +13813,7 @@
 7377@3@nu %@a@«engraved», what is written.@@
 7377@4@po %@n@an instance of «engraving».@@
 7378@1@@4n@P is an «etching» of B by K on medium S.@@P-BKS
-7379@1@@3n@K «etch» P on medium S.@@K-PS
+7379@1@@3v@K «etch» P on medium S.@@K-PS
 7380@1@@af@a combining form of {draka}, «dark».@@
 7381@1@@1v@N «darken», become dark.@@N-
 7382@1@@2v@N «darken» D, make ... dark, nonintentional 'the sun darkens the skin'.@@N-D
@@ -13867,7 +13867,7 @@
 7407@2@@a@«round»/«circular», pert. to circles.@@
 7407@3@pu %@n@a «circularity», of a spec. circle.@@
 7408@1@@1n@B is a female «frog», an amphibian of Spp. Rana.@@B-
-7409@1@@1n@G is more «frog like» than J.@@G-J
+7409@1@@1a@G is more «frog like» than J.@@G-J
 7410@1@@1n@B is a «tadpole»/baby «frog», an amphibian of Spp. Rana.@@B-
 7411@1@@1n@B is a male «frog», an amphibian of Spp. Rana.@@B-
 7412@1@@1n@B is any «frog», an amphibian of Spp. Rana.@@B-
@@ -14152,7 +14152,7 @@
 7570@1@@4n@B is a «holiday»/«vacation» from S to D for V.@@B-SDV
 7571@1@@1h@D is at «leisure», enjoying leisure time.@@D-
 7572@1@@4n@K is a «tourist» visiting D from S via V.@@K-DSV
-7573@1@@3n@K «discharge»/let «go»/«release» D from B (court, prison etc.).@@K-DB
+7573@1@@3v@K «discharge»/let «go»/«release» D from B (court, prison etc.).@@K-DB
 7573@2@po %@n@a «discharge»/«release» (of ... from ...).@@
 7574@1@@1a@B is «wild»/«untamed»/«free»/«undomesticated».@@B-
 7574@2@@n@some «wildlife», any instance of untamed life.@@
@@ -14328,7 +14328,7 @@
 7660@2@@n@«march», an event of -ing.@@
 7661@1@@1v@K «beat»/«pulsate», beat steadily.@@K-
 7661@2@po %@n@a «beating»/«pulsation», an act of -ing.@@
-7662@1@@2n@K «throb» in D, a throbbing «pain».@@K-D
+7662@1@@2v@K «throb» in D, a throbbing «pain».@@K-D
 7663@1@@2n@B is a «baton» of D, as used by an orchestra conductor.@@B-D
 7664@1@@af@a combining form of {srisu}, «serious».@@
 7665@1@@2a@G is more «grievous»/«grave»/«serious»/«severe» than J.@@G-J
@@ -14636,7 +14636,7 @@
 7853@2@@n@«cereal»/«grain», a cereal plant.@@
 7853@3@lo %@n@«cereal»/«grain», mass term.@@
 7854@1@@af@a combining form of {prusa}, «approve».@@
-7855@1@@2n@K «countenance»/«tolerate»/«approve» V, accept ...'s action/behaviour.@@K-V
+7855@1@@2v@K «countenance»/«tolerate»/«approve» V, accept ...'s action/behaviour.@@K-V
 7856@1@@1n@B is an element/feature/expression of the «Russian» language.@@B-
 7856@2@@a@«Russian», pert. to the Russian language.@@
 7856@3@lo %@n@«Russian», the mass of such elements.@@
@@ -14811,7 +14811,7 @@
 7953@1@@3n@B is a «second cousin» of B with great-grandfather S.@@B-BS
 7954@1@@3n@B is a «second cousin» of B with great grandmother S.@@B-BS
 7955@1@@3n@B is a «second cousin» of B with greatgrandparents S.@@B-BS
-7956@1@@2v@B is the «identical»/«same» thing as B.@@B-B
+7956@1@@2n@B is the «identical»/«same» thing as B.@@B-B
 7956@2@@a@«same»/«identical», of that which is -ical to ....@@
 7956@3@@v@«be» (identical to)/«equal», to be the same as/identical to ....@@
 7956@4@lopu %@n@«sameness»/«identity», mass prop. of being -ical.@@
@@ -14977,7 +14977,7 @@
 8043@1@@1n@B is an «insect».@@B-
 8044@1@@1n@B is an «insectivore».@@B-
 8044@2@@a@«insectivorous», of insect eaters.@@
-8045@1@@1n@G is more «insect like» than J.@@G-J
+8045@1@@1a@G is more «insect like» than J.@@G-J
 8046@1@@1n@B is a «nymph»/«larva»/immature «insect».@@B-
 8047@1@@1n@B is a male «insect».@@B-
 8048@1@@1n@B is any «insect».@@B-
@@ -15019,7 +15019,7 @@
 8068@5@po %@n@a state of «caution»/«precaution»/«care», being careful/cautious.@@
 8069@1@@2v@K «indulge» (self) in V.@@K-V
 8070@1@@1v@K «self-propel»/is/are «self-propelling».@@K-
-8071@1@@3n@K «hallow»/«sanctify» D by V.@@K-DV
+8071@1@@3v@K «hallow»/«sanctify» D by V.@@K-DV
 8072@1@@1n@B is/are «scripture»/«sacred writings», of any religious belief.@@B-
 8072@2@@a@«biblical»/«scriptural».@@
 8073@1@@2n@B is a «sanctuary» of/for N, a sacred/holy place.@@B-N
@@ -15338,7 +15338,7 @@
 8240@2@@a@«bruising», that which -s.@@
 8240@3@nu %@a@«bruised», the damaged thing.@@
 8240@4@po %@n@a «bruise», an instance of -ing.@@
-8241@1@@2v@B is a «scale» of/from F.@@B-F
+8241@1@@2n@B is a «scale» of/from F.@@B-F
 8242@1@@2v@K «scale» B, remove the scales from ....@@K-B
 8243@1@@3v@K «press» on membrane/surface D with force C.@@K-DC
 8243@2@zo %@n@«pressure», a measured «force per unit area».@@
@@ -15466,7 +15466,7 @@
 8311@1@@2v@K «smoke» B, breathes smoke from ..., as tobacco.@@K-B
 8311@2@@n@a «smoker», one who breathes smoke.@@
 8312@1@@2n@B is a «pipe» for smoking D.@@B-D
-8313@1@@2n@K «smoke» B in a pipe.@@K-B
+8313@1@@2v@K «smoke» B in a pipe.@@K-B
 8314@1@@1n@B is a «smoke flap», used in a tepee to let smoke out.@@B-
 8315@1@@1n@B is some «smectite», a clay mineral.@@B-
 8316@1@@af@a combining form of {smike}, «secret».@@
@@ -15632,7 +15632,7 @@
 8395@3@po %@n@a «visit» event.@@
 8396@1@@2n@F is a «social group» including member(s) B.@@F-B
 8396@2@@a@«social», pert. to social groups.@@
-8397@1@@3n@K «relieve»/«aid»/«assist» D socially by V.@@K-DV
+8397@1@@3v@K «relieve»/«aid»/«assist» D socially by V.@@K-DV
 8397@2@lopo %@n@«relief»/«welfare»/the «dole», mass instances.@@
 8398@1@@3n@F is a «class» with members B of social system N.@@F-BN
 8398@2@nu %@2n@a «member» of social class ....@@
@@ -15947,7 +15947,7 @@
 8566@4@po %@n@a «saving»/«reservation»/«conservation», an act of -ing.@@
 8567@1@@2n@B is a «spare»/«reserve» (part) for P.@@B-P
 8568@1@@3v@K «store» B in D.@@K-BD
-8569@1@@4n@K «outfit»/«equip» D with B for price C.@@K-DBC
+8569@1@@4v@K «outfit»/«equip» D with B for price C.@@K-DBC
 8569@2@@n@an «outfitter» of ... with ... for ....@@
 8570@1@@af@a combining form of {surna}, «injure».@@
 8571@1@@3v@B feel «vengeance» against D for V.@@B-DV
@@ -16140,7 +16140,7 @@
 8659@3@nu %@n@an «establishment»/«foundation», an -ed thing.@@
 8659@4@po %@n@an act of «establishment».@@
 8660@1@@2n@B is a «stain»/«brand»/«product name», a permanent mark on D.@@B-D
-8661@1@@2v@B is a «remainder»/«residue» of mathematical operation V.@@B-V
+8661@1@@2n@B is a «remainder»/«residue» of mathematical operation V.@@B-V
 8661@2@@a@«left over», as in division.@@
 8662@1@@3v@N «afflic» D by V.@@N-DV
 8662@2@@a@«grievous»/«afflicting», causing pain.@@
@@ -16303,7 +16303,7 @@
 8753@3@lopo %@n@«servitude», mass term of states.@@
 8753@4@po %@n@a «service»/«servitude», a spec. act of -ing.@@
 8754@1@@af@a combining form of {suske}, «suspect».@@
-8755@1@@2v@G is more «honourable»/«honorable» than J.@@G-J
+8755@1@@2a@G is more «honourable»/«honorable» than J.@@G-J
 8755@2@lopu %@n@«honour»/«honor», mass property.@@
 8755@3@no %@a@«dishonourable»/«dishonorable».@@
 8756@1@@3v@K «esteem»/«honour»/«honor» D for doing/being V.@@K-DV
@@ -16570,7 +16570,7 @@
 8901@1@@2n@B is a «parking lot»/«carpark» for/of community/building F.@@B-F
 8902@1@@1n@B is a portion/serving of «tea» from source S.@@B-S
 8902@2@lo %@n@«tea», collective term.@@
-8903@1@@4n@K «travels by automobile»/car to D from S via V.@@K-DSV
+8903@1@@4v@K «travels by automobile»/car to D from S via V.@@K-DSV
 8903@2@po %@n@a «car trip»/«automobile trip».@@
 8904@1@@5v@K «drive»/«conduct» vehicle/vessel B to D from S via V.@@K-BDSV
 8904@2@@n@a/the «driver»/«operator» of some vehicle/vessel during some journey; cf. {tcabapra}.@@
@@ -16677,7 +16677,7 @@
 8963@1@@4v@K «telephone»(s) D about B via V.@@K-DBV
 8964@1@@1n@B is a «telephone receiver».@@B-
 8965@1@@1v@K «use a telephone».@@K-
-8966@1@@1v@B is a «telephone answering machine».@@B-
+8966@1@@1n@B is a «telephone answering machine».@@B-
 8967@1@@1n@B is a «teleost», a bony fish.@@B-
 8968@1@@1n@B is some «tellurium», element 52 (Te).@@B-
 8969@1@@2n@V is an «age»/«epoch»/«eon», geological epoch lasting C.@@V-C
@@ -16748,7 +16748,7 @@
 9012@1@@2n@B is a «triangle» with vertices F.@@B-F
 9012@2@@a@«triangular», pert. to triangles.@@
 9013@1@@2n@B is a 3 place «property»/«relation» among N, collective.@@B-N
-9014@1@@3v@B is a «predicate» (3 place)/3 place «relation» V among F.@@B-VF
+9014@1@@3n@B is a «predicate» (3 place)/3 place «relation» V among F.@@B-VF
 9014@2@@n@a 3 place «predicate».@@
 9015@1@@3n@B is a «college» of/specializing in teaching P at (location) N.@@B-PN
 9016@1@@1n@B is a «turkey», a large American fowl.@@B-
@@ -16826,7 +16826,7 @@
 9066@1@@4v@K «weigh»/«measure» the «heaviness» of B to be C, a dim. num., on scale/balance/weighing machine V.@@K-BCV
 9066@2@fu %@n@a measured «weight».@@
 9067@1@@1n@V is a «scale»/«balance»/«weighing machine». Cf. {balpae}.@@V-
-9068@1@@2v@B is a «burden» of D.@@B-D
+9068@1@@2n@B is a «burden» of D.@@B-D
 9069@1@@pp@«with»/«through»/«by» (means of), any means/instrument.@@
 9069@2@% ba@ph@«somehow»/«anyhow»/«however».@@
 9069@3@% hu@q@«how»?/by «what means»?/with «what tools»? -- a question about means.@@
@@ -17550,7 +17550,7 @@
 9456@3@po %@a@an «apprenticeship», a spec. instance of work training.@@
 9457@1@@1n@B is «leisure», freedom from duties/responsibilities.@@B-
 9458@1@@1n@B is a female «thrush», bird of Spp. Turdus.@@B-
-9459@1@@1n@G is more «thrush like» than J.@@G-J
+9459@1@@1a@G is more «thrush like» than J.@@G-J
 9460@1@@1n@B is a baby «thrush», bird of Spp. Turdus.@@B-
 9461@1@@1n@B is a male «thrush», bird of Spp. Turdus.@@B-
 9462@1@@1n@B is any «thrush», bird of Spp. Turdus.@@B-
@@ -18575,7 +18575,7 @@
 10095@1@@op@initial marker for acronyms, proposed mandatory for acronyms used as «dimension»s.@@
 10096@1@@3n@B is a «blog»/computer web log about V by S.@@B-VS
 10097@1@@2n@B is a «kaleidoscope» of type N.@@B-N
-10098@1@@3n@G is more «aerodynamic» than J in medium N.@@G-JN
+10098@1@@3a@G is more «aerodynamic» than J in medium N.@@G-JN
 10099@1@@2n@B is a «battery» for appliance D.@@B-D
 10100@1@@c@short scope «event» predicate constructor, modification of {po}.@@
 10101@1@@op@short scope «quality» abstractor, variant of {pu}.@@
