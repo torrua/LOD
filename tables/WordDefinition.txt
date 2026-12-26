@@ -217,7 +217,7 @@
 160@2@po %@n@«autism», the condition.@@
 161@1@@l@«alpha»/(α), Greek lower case letter, one of a pool of symbols.@@
 162@1@@art@«a»/«an», in 'a man ... ' {ba mrenu}, some x is a man'.@@
-162@2@@ph@at «least» one /some ... <, a non designating variable>.@@
+162@2@@ph@at «least» one/some ..., a non designating variable.@@
 162@3@@p@«anybody»/«anything», as in 'Get anybody'.@@
 162@4@@p@«something»/«someone» x, 1st non designating variable of the {ba} series.@@
 162@5@% crina@ph@It is «raining», 'some x is -ing'.@@
@@ -6876,7 +6876,7 @@
 3675@1@la %@na@«Italy», the name of the country.@@
 3676@1@@1n@B is some «ytterbium», element 70 (Yb).@@B-
 3677@1@@1n@B is some «yttrium», element 39 (Y).@@B-
-3678@1@@i@Idon't «know»/have no «idea», an expression of ignorance/absence of knowledge/belief.@@
+3678@1@@i@I don't «know»/have no «idea», an expression of ignorance/absence of knowledge/belief.@@
 3679@1@la %@na@the «United» States (the name of the country).@@
 3680@1@Aksfrrd %@na@Oxford «University», as used in names.@@
 3681@1@@l@«iota»/(ι), Greek lower case letter, one of a pool of symbols.@@
@@ -12400,12 +12400,12 @@
 6609@1@@2n@K is a «journalist»/«reporter» for publication P.@@K-P
 6610@1@@c@«if and only if»/«means»/is «equivalent to»/«provided that», logical equivalence between terms.@@
 6611@1@@i@I/he/they «must»/it is «obligatory»/«necessary that» ..., exp. of ethical obligation.@@
-6612@1@@i@I would «prefer that» ... <, exp. of ethical preference.>.@@
-6612@2@@i@it is «better»/«preferable that» ... <, exp. of ethical preference.>.@@
+6612@1@@i@I would «prefer that» ..., exp. of ethical preference.@@
+6612@2@@i@it is «better»/«preferable that» ..., exp. of ethical preference.@@
 6612@3@@i@I/he/they «should»/«ought to» ..., exp. of ethical preference.@@
 6613@1@@l@«o», Latin lower case letter, one of a pool of symbols.@@
-6614@1@@i@«yes»/(I)(he)(they) «may» ... <, exp. of ethical permissibility.>.@@
-6614@2@@i@(it is)all right/«OK»/«permissible that» ..., exp. of ethical permissibility.@@
+6614@1@@i@«yes»/(I)(he)(they) «may» ..., exp. of ethical permissibility.@@
+6614@2@@i@(it is) all right/«OK»/«permissible that» ..., exp. of ethical permissibility.@@
 6615@1@@1n@B is some «oxygen», the 8th element (O).@@B-
 6615@2@% ci te@n@some «ozone», O3.@@
 6615@3@% ci to@n@some molecular «oxygen», O2.@@
@@ -17591,7 +17591,7 @@
 9483@1@@c@«whether» (or not), logical independence between terms.@@
 9484@1@@i@«there»!/«that»'s it!/«finally»!/at «last»/«done» ..., an exp. of satisf'n.@@
 9485@1@@2a@B is «sacred» to K.@@B-K
-9486@1@@i@«indeed»!/«oh»!/«really»!/«well»!/«what» ... <, exp./exclamation of surprise.>.@@
+9486@1@@i@«indeed»!/«oh»!/«really»!/«well»!/«what» ..., exp./exclamation of surprise.@@
 9486@2@@i@how «interesting»/«surprising» that ..., exp./exclamation of surprise.@@
 9487@1@@l@«u», Latin lower case letter, one of a pool of symbols.@@
 9488@1@@i@«fine»!/«good»!/oh! ..., an exp./exclamation of pleasure.@@
