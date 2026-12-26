@@ -12403,7 +12403,7 @@
 6612@1@@i@I would «prefer that» ... <, exp. of ethical preference.>.@@
 6612@2@@i@it is «better»/«preferable that» ... <, exp. of ethical preference.>.@@
 6612@3@@i@I/he/they «should»/«ought to» ..., exp. of ethical preference.@@
-6613@1@@l@«o», latin lower case letter, one of a pool of symbols.@@
+6613@1@@l@«o», Latin lower case letter, one of a pool of symbols.@@
 6614@1@@i@«yes»/(I)(he)(they) «may» ... <, exp. of ethical permissibility.>.@@
 6614@2@@i@(it is)all right/«OK»/«permissible that» ..., exp. of ethical permissibility.@@
 6615@1@@1n@B is some «oxygen», the 8th element (O).@@B-
@@ -12412,7 +12412,7 @@
 6616@1@@2v@K «oxidize»/«rust» D.@@K-D
 6617@1@@1n@B is an «olive».@@B-
 6618@1@@1n@B is an «olive» tree.@@B-
-6619@1@@l@«O», latin upper case letter, one of a pool of symbols.@@
+6619@1@@l@«O», Latin upper case letter, one of a pool of symbols.@@
 6620@1@@2n@B measures C in «ounce»(s), 1/16 of an avoirdupois pound.@@B-C
 6621@1@@c@«or», exclusive sense, 'either ... or ... but not both', between terms.@@
 6621@2@@c@«unless», ... means not ..., between terms.@@
@@ -12490,7 +12490,7 @@
 6665@1@@1n@B is a «cushion»/«pillow»/«pad», general term.@@B-
 6666@1@@av@«etc»/«et cetera»/«and so forth»/on, a discourse operator (UI).@@
 6667@1@@af@a combining form of {pafko}, «dig».@@
-6668@1@@va@«was»/«were» going to ..., sign of past progressive tense, english inexact.@@
+6668@1@@va@«was»/«were» going to ..., sign of past progressive tense, English inexact.@@
 6669@1@@2n@C is a «spadeful» of B.@@C-B
 6670@1@@1n@B is a «spade», a shovel, a tool for digging.@@B-
 6671@1@@3v@K «dig»/«scoop» up/out B from D.@@K-BD
@@ -17593,7 +17593,7 @@
 9485@1@@2a@B is «sacred» to K.@@B-K
 9486@1@@i@«indeed»!/«oh»!/«really»!/«well»!/«what» ... <, exp./exclamation of surprise.>.@@
 9486@2@@i@how «interesting»/«surprising» that ..., exp./exclamation of surprise.@@
-9487@1@@l@«u», latin lower case letter, one of a pool of symbols.@@
+9487@1@@l@«u», Latin lower case letter, one of a pool of symbols.@@
 9488@1@@i@«fine»!/«good»!/oh! ..., an exp./exclamation of pleasure.@@
 9488@2@@i@how «nice»!/I am «happy»/«pleased» that ..., an exp./exclamation of pleasure.@@
 9489@1@@1n@B is some «wolfram», element 74 (W).@@B-
