@@ -6146,7 +6146,7 @@
 {"wid":3249,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"F-","body":"F — «азиатские» языки (языки Востока).","keys":["азиатский"]}
 {"wid":3250,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «азиатские» местности, области проживания народов Востока.","keys":["азиатский"]}
 {"wid":3251,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"F-","body":"F — «азиатский» народ, люди с Востока.","keys":["азиатский"]}
-{"wid":3252,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — элемент «азиатской» культуры Востока (обычай, искусство, артефакт и т.д.).","keys":["азиатский"]}
+{"wid":3252,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «азиатской» культуры Востока (обычай, искусство, артефакт и т.д.).","keys":["азиатский"]}
 {"wid":3253,"position":1,"language":"ru","usage":null,"grammar":"3n","case_tags":"B-DV","body":"B — «каска»/«шлем», который носит D для защиты от V.","keys":["каска","шлем"]}
 {"wid":3254,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"K-D","body":"K «закаляет» D, придавая твёрдость (как стали).","keys":["закалять"]}
 {"wid":3255,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-F","body":"B — «корка»/«кора» объекта F.","keys":["корка","кора"]}
@@ -6457,7 +6457,7 @@
 {"wid":3418,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «греческое» слово, звук речи или выражение; греческий язык.","keys":["греческий"]}
 {"wid":3419,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «греческое» место или территория, область, населённая греками.","keys":["греческий"]}
 {"wid":3420,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «грек»/«гречанка» (человек).","keys":["грек","гречанка"]}
-{"wid":3421,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — элемент «греческой» культуры (обычай, искусство, артефакт и т.д.).","keys":["греческий"]}
+{"wid":3421,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «греческой» культуры (обычай, искусство, артефакт и т.д.).","keys":["греческий"]}
 {"wid":3422,"position":1,"language":"ru","usage":null,"grammar":"3n","case_tags":"V-SP","body":"V — «ресурс» S для P.","keys":["ресурс"]}
 {"wid":3423,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент, особенность или выражение «швейцарского» (одного из языков Швейцарии).","keys":["швейцарский"]}
 {"wid":3423,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«швейцарский», относящийся к диалектам официальных языков Швейцарии.","keys":["швейцарский"]}

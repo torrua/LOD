@@ -6159,7 +6159,7 @@
 3249@1@@1a@F are «Asian» languages, from the Orient.@@F-
 3250@1@@1a@B are «Asian» localities, regions where Orientals settle.@@B-
 3251@1@@1a@F are «Asian» people, from the Orient.@@F-
-3252@1@@1a@N is «Asian» culture, from the Orient.@@N-
+3252@1@@1a@B is «Asian» culture, from the Orient.@@B-
 3253@1@@3n@B is a «helmet»/«hard hat» worn by D to protect from V.@@B-DV
 3254@1@@2v@K «temper» D, render hard, as of steel.@@K-D
 3255@1@@2n@B is a «crust» of F.@@B-F
@@ -6470,7 +6470,7 @@
 3418@1@@1a@B is a «Greek» word/speechsound/expression, the Greek language.@@B-
 3419@1@@1a@B is a «Greek» place/territory, a region inhabited by Greeks.@@B-
 3420@1@@1n@B is a «Greek» (person).@@B-
-3421@1@@1a@N is «Greek», cultural aspect as custom/artform/artifact.@@N-
+3421@1@@1a@B is «Greek», cultural aspect as custom/artform/artifact.@@B-
 3422@1@@3n@V is a «resource» of S for P.@@V-SP
 3423@1@@1n@N is an element/feature/expression of «Swiss»/one of the languages spoken in Switzerland.@@N-
 3423@2@@a@«Swiss», pert. to the dialects of Swiss official languages.@@
