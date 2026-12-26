@@ -169,7 +169,7 @@
 {"wid":123,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «арабский язык».","keys":["арабский язык"]}
 {"wid":124,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «арабская территория»/«страна», населённая арабами.","keys":["арабская территория"]}
 {"wid":125,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «араб», человек арабского происхождения.","keys":["араб"]}
-{"wid":126,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «арабской» культуры (обычай, вид искусства, артефакт).","keys":["арабский"]}
+{"wid":126,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «арабской» культуры (обычай, искусство, артефакт и т.д.).","keys":["арабский"]}
 {"wid":127,"position":1,"language":"ru","usage":"lao %","grammar":"na","case_tags":null,"body":"«археоптерикс» (Archaeopteryx), ископаемая птица юрского периода.","keys":["археоптерикс"]}
 {"wid":128,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «серебро», химический элемент 47 (Ag).","keys":["серебро"]}
 {"wid":129,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «аргон», химический элемент 18 (Ar), инертный газ.","keys":["аргон"]}
@@ -4824,7 +4824,7 @@
 {"wid":2609,"position":2,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«подмигивание», конкретный случай.","keys":["подмигивание"]}
 {"wid":2610,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «мексиканская местность», место, где живут мексиканцы.","keys":["мексиканская местность"]}
 {"wid":2611,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «мексиканец», житель Мексики.","keys":["мексиканец"]}
-{"wid":2612,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «мексиканской» культуры (обычай, вид искусства, артефакт).","keys":["мексиканский"]}
+{"wid":2612,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «мексиканской» культуры (обычай, искусство, артефакт и т.д.).","keys":["мексиканский"]}
 {"wid":2613,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «мексиканский американец».","keys":["мексиканский американец"]}
 {"wid":2614,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-F","body":"B — «бровь» у F.","keys":["бровь"]}
 {"wid":2615,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «окулист»/«офтальмолог».","keys":["окулист","офтальмолог"]}
@@ -6146,7 +6146,7 @@
 {"wid":3249,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"F-","body":"F — «азиатские» языки (языки Востока).","keys":["азиатский"]}
 {"wid":3250,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «азиатские» местности, области проживания народов Востока.","keys":["азиатский"]}
 {"wid":3251,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"F-","body":"F — «азиатский» народ, люди с Востока.","keys":["азиатский"]}
-{"wid":3252,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — элемент «азиатской» культуры Востока (обычай, вид искусства, артефакт).","keys":["азиатский"]}
+{"wid":3252,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — элемент «азиатской» культуры Востока (обычай, искусство, артефакт и т.д.).","keys":["азиатский"]}
 {"wid":3253,"position":1,"language":"ru","usage":null,"grammar":"3n","case_tags":"B-DV","body":"B — «каска»/«шлем», который носит D для защиты от V.","keys":["каска","шлем"]}
 {"wid":3254,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"K-D","body":"K «закаляет» D, придавая твёрдость (как стали).","keys":["закалять"]}
 {"wid":3255,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-F","body":"B — «корка»/«кора» объекта F.","keys":["корка","кора"]}
@@ -6457,7 +6457,7 @@
 {"wid":3418,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «греческое» слово, звук речи или выражение; греческий язык.","keys":["греческий"]}
 {"wid":3419,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «греческое» место или территория, область, населённая греками.","keys":["греческий"]}
 {"wid":3420,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «грек»/«гречанка» (человек).","keys":["грек","гречанка"]}
-{"wid":3421,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — элемент «греческой» культуры (обычай, вид искусства, артефакт).","keys":["греческий"]}
+{"wid":3421,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — элемент «греческой» культуры (обычай, искусство, артефакт и т.д.).","keys":["греческий"]}
 {"wid":3422,"position":1,"language":"ru","usage":null,"grammar":"3n","case_tags":"V-SP","body":"V — «ресурс» S для P.","keys":["ресурс"]}
 {"wid":3423,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент, особенность или выражение «швейцарского» (одного из языков Швейцарии).","keys":["швейцарский"]}
 {"wid":3423,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«швейцарский», относящийся к диалектам официальных языков Швейцарии.","keys":["швейцарский"]}
@@ -6800,7 +6800,7 @@
 {"wid":3631,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «инуитский» язык.","keys":["инуитский"]}
 {"wid":3632,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «инуитское» место или территория, область, населённая «инуитами».","keys":["инуитский","инуит"]}
 {"wid":3633,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «инуит» (человек).","keys":["инуит"]}
-{"wid":3634,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «инуитской» культуры (обычай, вид искусства, артефакт).","keys":["инуитский"]}
+{"wid":3634,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «инуитской» культуры (обычай, искусство, артефакт и т.д.).","keys":["инуитский"]}
 {"wid":3635,"position":1,"language":"ru","usage":null,"grammar":"c","case_tags":null,"body":"«влечёт»/«только если»/«если» ... то, логическая импликация между предложениями или частями сложного предложения.","keys":["влечь","только если","если"]}
 {"wid":3635,"position":2,"language":"ru","usage":null,"grammar":"c","case_tags":null,"body":"«не» ... и/или, одно слово между предложениями.","keys":["не"]}
 {"wid":3635,"position":3,"language":"ru","usage":null,"grammar":"c","case_tags":null,"body":"«запятая» в конструкции «если ..., ...» между частями сложного предложения.","keys":["запятая"]}
@@ -10867,7 +10867,7 @@
 {"wid":5829,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-B","body":"B — «смежный»/«прилегающий»/«сосед» (по дому/дверям) для B.","keys":["смежный","прилегающий","сосед"]}
 {"wid":5829,"position":2,"language":"ru","usage":null,"grammar":"2v","case_tags":null,"body":"«соседствовать»/«жить по соседству».","keys":["соседствовать"]}
 {"wid":5829,"position":3,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«соседний», о том, кто живёт по соседству.","keys":["соседний"]}
-{"wid":5830,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «нидерландской»/«голландской» культуры (обычай, вид искусства, артефакт).","keys":["нидерландский","голландский"]}
+{"wid":5830,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «нидерландской»/«голландской» культуры (обычай, искусство, артефакт и т.д.).","keys":["нидерландский","голландский"]}
 {"wid":5831,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"V-B","body":"V — «сразу»/«непосредственно»+«перед» B.","keys":["сразу","непосредственно","перед"]}
 {"wid":5831,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«предшествующий».","keys":["предшествующий"]}
 {"wid":5832,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"P-V","body":"P — «продолжение» V.","keys":["продолжение"]}
@@ -11611,7 +11611,7 @@
 {"wid":6194,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «польское» место или территория, регион, населённый поляками.","keys":["польский"]}
 {"wid":6195,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «поляк» / «полька».","keys":["поляк","полька"]}
 {"wid":6196,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"F-B","body":"F — «альянс» / «союз» государств B.","keys":["альянс","союз"]}
-{"wid":6197,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «польской» культуры (обычай, вид искусства, артефакт).","keys":["польский"]}
+{"wid":6197,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «польской» культуры (обычай, искусство, артефакт и т.д.).","keys":["польский"]}
 {"wid":6198,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-F","body":"B — «пыльца» F.","keys":["пыльца"]}
 {"wid":6199,"position":1,"language":"ru","usage":null,"grammar":"3v","case_tags":"K-DV","body":"K «опыляет» D посредством V.","keys":["опылять"]}
 {"wid":6200,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-F","body":"B — «штат» / «графство» / «округ» / «район» / «зона», частично самоуправляемая часть государства F.","keys":["штат","графство","округ","район","зона"]}
@@ -12425,7 +12425,7 @@
 {"wid":6639,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «остеобласт», клетка, образующая костную ткань.","keys":["остеобласт"]}
 {"wid":6640,"position":1,"language":"ru","usage":null,"grammar":"na","case_tags":null,"body":"«Австралия», страна и континент.","keys":["Австралия"]}
 {"wid":6641,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «австрийский» (об австрийцах, жителях Австрии).","keys":["австрийский","австриец"]}
-{"wid":6642,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «австрийской» культуры (обычай, вид искусства, артефакт).","keys":["австрийский"]}
+{"wid":6642,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «австрийской» культуры (обычай, искусство, артефакт и т.д.).","keys":["австрийский"]}
 {"wid":6643,"position":1,"language":"ru","usage":null,"grammar":"na","case_tags":null,"body":"«Австрия», страна.","keys":["Австрия"]}
 {"wid":6644,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «язык австралийских аборигенов».","keys":["австралийский","абориген","язык"]}
 {"wid":6645,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «австралийский абориген».","keys":["абориген","австралийский"]}
@@ -13397,7 +13397,7 @@
 {"wid":7167,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «прусский» язык (диалект).","keys":["прусский"]}
 {"wid":7168,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «прусское» место/территория, область, населённая пруссами.","keys":["прусский"]}
 {"wid":7169,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «пруссак»/«прусский» человек.","keys":["пруссак","прусский"]}
-{"wid":7170,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «прусской» культуры (обычай, вид искусства, артефакт).","keys":["прусский"]}
+{"wid":7170,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «прусской» культуры (обычай, искусство, артефакт и т.д.).","keys":["прусский"]}
 {"wid":7171,"position":1,"language":"ru","usage":null,"grammar":"3v","case_tags":"K-PV","body":"K «производит»/«создаёт» P, готовое изделие, посредством процесса V.","keys":["производить","создавать"]}
 {"wid":7171,"position":2,"language":"ru","usage":null,"grammar":"n","case_tags":null,"body":"«производитель», тот, кто производит.","keys":["производитель"]}
 {"wid":7171,"position":3,"language":"ru","usage":"fu %","grammar":"ph","case_tags":null,"body":"процесс «производства», конверсив от производить.","keys":["производство"]}
@@ -14430,7 +14430,7 @@
 {"wid":7746,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — человек/гражданин «римского» происхождения, «римлянин».","keys":["римлянин","римский"]}
 {"wid":7746,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«римский», относящийся к Риму/римлянам.","keys":["римский"]}
 {"wid":7746,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«римляне», совокупность всех римлян.","keys":["римлянин"]}
-{"wid":7747,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «римской» культуры (обычай, вид искусства, артефакт).","keys":["римский"]}
+{"wid":7747,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «римской» культуры (обычай, искусство, артефакт и т.д.).","keys":["римский"]}
 {"wid":7748,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"K-","body":"K — «говорящий на латыни», носитель латинского языка.","keys":["говорящий на латыни","носитель латыни"]}
 {"wid":7749,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «романский», относящийся к языкам, произошедшим от латыни ({romna}).","keys":["романский"]}
 {"wid":7750,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {brona} «коричневый».","keys":["коричневый"]}
