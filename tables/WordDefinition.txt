@@ -127,7 +127,7 @@
 90@1@@1a@B is «amino», having an amino group.@@B-
 90@2@% acdi@ph@an «amino» acid, a constituent of proteins.@@
 91@1@@2v@V measures C in «ampere»(s), a unit of electric current.@@V-C
-92@1@@1n@F is the «Ameslan» language, a sign language of the deaf.@@F-
+92@1@@1n@B is the «Ameslan» language, a sign language of the deaf.@@B-
 93@1@@1n@K is a user of «Ameslan», a sign language of the deaf.@@K-
 94@1@@1v@K suffers from «angina» pectoris, angina of the chest.@@K-
 94@2@tceti %@ph@«angina pectoris», chest pain from heart disease.@@
@@ -2972,7 +2972,7 @@
 1633@1@@1n@B is a «weapon»/«instrument» of war.@@B-
 1634@1@@3n@V is a «battle» between K and K, a specific engagement.@@V-KK
 1635@1@@af@a combining form of {dotra}, «winter».@@
-1636@1@@1n@N is an element/feature/expression of the «German» language.@@N-
+1636@1@@1n@B is an element/feature/expression of the «German» language.@@B-
 1636@2@@a@«German», pert. to the German language.@@
 1636@3@lo %@n@the «German» language.@@
 1637@1@@1a@B is a «German» place/territory, a region inhabited by Germans.@@B-
@@ -3367,7 +3367,7 @@
 1844@1@@i@«Isn't it?»/«Don't you?» An interjection corresponding to French 'n'est-ce pas', German 'nicht wahr?', Spanish 'No es asi?', etc.@@
 1845@1@@1n@B is some «europium», element 63 (Eu).@@B-
 1846@1@la %@na@«Europe» (the name of the continent).@@
-1847@1@@1n@F is a «European» language.@@F-
+1847@1@@1n@B is a «European» language.@@B-
 1848@1@@1a@B is a «European» place/territory, a region inhabited by Europeans.@@B-
 1849@1@@1n@B is a «European» person.@@B-
 1850@1@@1a@B is of «European»/«Caucasian» extraction.@@B-
@@ -3702,7 +3702,7 @@
 1999@2@Da % lio 50@ph@It has a «temperature» of 50°F.@@
 2000@1@@a@B is a «farm animal»/«domestic animal» of D.@@B-D
 2001@1@@1n@B is a «stable».@@B-
-2002@1@@1n@F is «Persian»/«Iranian» language.@@F-
+2002@1@@1n@B is «Persian»/«Iranian» language.@@B-
 2003@1@@1a@B is an «Iranian» place/territory, a region inhabited by Iranians.@@B-
 2004@1@@1n@B is «Persian»/ an «Iranian» person.@@B-
 2005@1@@1n@N is/are «Persian»/«Iranian» culture.@@N-
@@ -4790,7 +4790,7 @@
 2570@1@@1n@B is a male «walrus».@@B-
 2571@1@@1n@B is any «walrus», non specific term.@@B-
 2572@1@@2n@B is a «market» (place)/«trading place» of town/district F, a place for trading.@@B-F
-2573@1@@1n@F is an/some element(s) of the «Martian» language.@@F-
+2573@1@@1n@B is an/some element(s) of the «Martian» language.@@B-
 2574@1@@1n@D is a locality in which «Martian»(s) are found.@@D-
 2575@1@@1n@B is a «Martian», an inhabitant of Mars.@@B-
 2576@1@@1n@N is an element of the «Martian» culture.@@N-
@@ -4988,7 +4988,7 @@
 2693@6@no %@a@«unfree», not free to ..., neg. of free.@@
 2693@7@po %@n@a «freedom»/«liberty», a spec. state of being free.@@
 2693@8@pu %@n@a «liberty»/«freedom», a spec. property.@@
-2694@1@@1n@F are «African» language(s).@@F-
+2694@1@@1n@B are «African» language(s).@@B-
 2695@1@@1a@B is an «African» place/territory, a region inhabited by Africans.@@B-
 2696@1@@1n@B are «African» person(s).@@B-
 2697@1@@1n@N are «African» culture(s).@@N-
@@ -5622,7 +5622,7 @@
 2989@2@coi lo %@ph@in «principle».@@
 2989@3@lo %@n@basic «principles», mass term.@@
 2990@1@@af@a combining form of {gleca/e/i/o}, "«English»".@@
-2991@1@@1n@N is an element/feature/expression of the «English» language.@@N-
+2991@1@@1n@B is an element/feature/expression of the «English» language.@@B-
 2991@2@@a@«English», pert. to the «English» language.@@
 2991@3@lo %@n@«English», the mass of such elements.@@
 2992@1@@1a@N is an «English» place/territory, a region inhabited by English.@@N-
@@ -6810,7 +6810,7 @@
 3628@3@po %@n@an instance/case of «influenza».@@
 3629@1@la %@na@«English», the - language.@@
 3630@1@la %@na@«England», the name of the country.@@
-3631@1@@1n@N is the «Inuit» language.@@N-
+3631@1@@1n@B is the «Inuit» language.@@B-
 3632@1@@1a@B is an «Inuit» place/territory, a region inhabited by «Inuit».@@B-
 3633@1@@1n@B is an «Inuit» person.@@B-
 3634@1@@1a@B is an artefact/item/instance of «Inuit» culture.@@B-
@@ -7408,7 +7408,7 @@
 3955@7@po %@n@an «awareness», a spec. state of being aware.@@
 3955@8@po no %@n@an «unconsciousness», a spec. state.@@
 3956@1@@2n@D has «cancer» in organ S.@@D-S
-3957@1@@1n@N is an element/feature/expression of the «Canadian» language, the dialects of French and English spoken in Canada.@@N-
+3957@1@@1n@B is an element/feature/expression of the «Canadian» language, the dialects of French and English spoken in Canada.@@B-
 3958@1@@1a@B is a «Canadian» place/territory, a region inhabited by Canadians.@@B-
 3959@1@@1n@B is «Canadian», a Canadian person.@@B-
 3959@2@@a@«Canadian», of Canadian origin.@@
@@ -8382,7 +8382,7 @@
 4461@2@nu %@a@«dilated»/«widened»/«broadened»/«enlarged»/«expanded» (by ...).@@
 4461@3@po %@n@an event of «dilation»/«enlargement»/«expansion» (of ...).@@
 4462@1@@3v@K «grin» at D about N.@@K-DN
-4463@1@@1n@N is the «Cuban» (language).@@N-
+4463@1@@1n@B is the «Cuban» (language).@@B-
 4464@1@@1a@B is a «Cuban» place/territory, a region inhabited by «Cubans».@@B-
 4465@1@@1n@B is a «Cuban» (person).@@B-
 4466@1@@1n@B is an instance of «Cuban» (culture).@@B-

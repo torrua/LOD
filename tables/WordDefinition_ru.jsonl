@@ -127,7 +127,7 @@
 {"wid":90,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «амино-», содержащий аминогруппу.","keys":["амино"]}
 {"wid":90,"position":2,"language":"ru","usage":"% acdi","grammar":"ph","case_tags":null,"body":"«аминокислота», составная часть белков.","keys":["аминокислота"]}
 {"wid":91,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"V-C","body":"V измеряет C в «амперах», единице силы электрического тока.","keys":["ампер"]}
-{"wid":92,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"F-","body":"F — «амслен», американский жестовый язык глухих.","keys":["амслен"]}
+{"wid":92,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «амслен», американский жестовый язык глухих.","keys":["амслен"]}
 {"wid":93,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"K-","body":"K — пользователь «амслена», жестового языка глухих.","keys":["амслен"]}
 {"wid":94,"position":1,"language":"ru","usage":null,"grammar":"1v","case_tags":"K-","body":"K страдает от «стенокардии» (грудной жабы).","keys":["стенокардия","грудная жаба"]}
 {"wid":94,"position":2,"language":"ru","usage":"tceti %","grammar":"ph","case_tags":null,"body":"«стенокардия», боль в груди при заболевании сердца.","keys":["стенокардия"]}
@@ -2959,7 +2959,7 @@
 {"wid":1633,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «оружие»/«орудие» войны.","keys":["оружие","орудие"]}
 {"wid":1634,"position":1,"language":"ru","usage":null,"grammar":"3n","case_tags":"V-KK","body":"V — «битва»/«сражение» между K и K, конкретное столкновение.","keys":["битва","сражение"]}
 {"wid":1635,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {dotra} «зима».","keys":["зима"]}
-{"wid":1636,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент/черта/выражение «немецкого» языка.","keys":["немецкий"]}
+{"wid":1636,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент/черта/выражение «немецкого» языка.","keys":["немецкий"]}
 {"wid":1636,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«немецкий», относящийся к немецкому языку.","keys":["немецкий"]}
 {"wid":1636,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«немецкий» язык.","keys":["немецкий"]}
 {"wid":1637,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «немецкое» место/территория, область, населённая немцами.","keys":["немецкий"]}
@@ -3354,7 +3354,7 @@
 {"wid":1844,"position":1,"language":"ru","usage":null,"grammar":"i","case_tags":null,"body":"«не так ли»?/«правда»? Междометие, соответствующее французскому 'n\"est ce pas', немецкому 'nicht wahr?', испанскому 'No es asi?' и т. д.","keys":["не так ли","правда"]}
 {"wid":1845,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — количество «европия», элемента 63 (Eu).","keys":["европий"]}
 {"wid":1846,"position":1,"language":"ru","usage":"la %","grammar":"na","case_tags":null,"body":"«Европа» (название континента).","keys":["Европа"]}
-{"wid":1847,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"F-","body":"F — «европейский» язык.","keys":["европейский"]}
+{"wid":1847,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «европейский» язык.","keys":["европейский"]}
 {"wid":1848,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «европейское» место/территория, область, населённая европейцами.","keys":["европейский"]}
 {"wid":1849,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «европеец».","keys":["европеец"]}
 {"wid":1850,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «европейского»/«европеоидного» происхождения.","keys":["европейский","европеоидный"]}
@@ -3689,7 +3689,7 @@
 {"wid":1999,"position":2,"language":"ru","usage":"Da % lio 50","grammar":"ph","case_tags":null,"body":"имеет «температуру» 50°F.","keys":["температура"]}
 {"wid":2000,"position":1,"language":"ru","usage":null,"grammar":"a","case_tags":"B-D","body":"B — «сельскохозяйственное животное»/«домашнее животное» у D.","keys":["сельскохозяйственное животное","домашнее животное"]}
 {"wid":2001,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «конюшня»/«хлев».","keys":["конюшня","хлев"]}
-{"wid":2002,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"F-","body":"F — «персидский»/«иранский» язык.","keys":["персидский","иранский"]}
+{"wid":2002,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «персидский»/«иранский» язык.","keys":["персидский","иранский"]}
 {"wid":2003,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «иранское» место или территория, область, населённая иранцами.","keys":["иранский"]}
 {"wid":2004,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «перс»/«иранец».","keys":["перс","иранец"]}
 {"wid":2005,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «персидская»/«иранская» культура.","keys":["персидский","иранский"]}
@@ -4777,7 +4777,7 @@
 {"wid":2570,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — самец «моржа».","keys":["морж"]}
 {"wid":2571,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — любой «морж», неспецифический термин.","keys":["морж"]}
 {"wid":2572,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-F","body":"B — «рынок»/«торговая площадь» города/района F, место для торговли.","keys":["рынок","торговая площадь"]}
-{"wid":2573,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"F-","body":"F — элемент(ы) «марсианского» языка.","keys":["марсианский"]}
+{"wid":2573,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент(ы) «марсианского» языка.","keys":["марсианский"]}
 {"wid":2574,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"D-","body":"D — местность, где водятся/живут «марсиане».","keys":["марсианин"]}
 {"wid":2575,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «марсианин», житель Марса.","keys":["марсианин"]}
 {"wid":2576,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент «марсианской» культуры.","keys":["марсианский"]}
@@ -4975,7 +4975,7 @@
 {"wid":2693,"position":6,"language":"ru","usage":"no %","grammar":"a","case_tags":null,"body":"«несвободный», не имеющий свободы ..., отрицание от свободный.","keys":["несвободный"]}
 {"wid":2693,"position":7,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«свобода» или «вольность», частное состояние свободы.","keys":["свобода","вольность"]}
 {"wid":2693,"position":8,"language":"ru","usage":"pu %","grammar":"n","case_tags":null,"body":"«вольность» или «свобода», частное свойство.","keys":["вольность","свобода"]}
-{"wid":2694,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"F-","body":"F — «африканский» язык или языки.","keys":["африканский"]}
+{"wid":2694,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «африканский» язык или языки.","keys":["африканский"]}
 {"wid":2695,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «африканское» место или территория, область, населённая африканцами.","keys":["африканский"]}
 {"wid":2696,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «африканец» или африканцы.","keys":["африканец"]}
 {"wid":2697,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «африканская» культура или культуры.","keys":["африканский"]}
@@ -5609,7 +5609,7 @@
 {"wid":2989,"position":2,"language":"ru","usage":"coi lo %","grammar":"ph","case_tags":null,"body":"в «принципе».","keys":["принцип"]}
 {"wid":2989,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"базовые «принципы», собирательное название.","keys":["принцип"]}
 {"wid":2990,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {gleca/e/i/o} «английский».","keys":["английский"]}
-{"wid":2991,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент/особенность/выражение «английского языка».","keys":["английский язык"]}
+{"wid":2991,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент/особенность/выражение «английского языка».","keys":["английский язык"]}
 {"wid":2991,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«английский», относящийся к английскому языку.","keys":["английский"]}
 {"wid":2991,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«английский язык», совокупность таких элементов.","keys":["английский язык"]}
 {"wid":2992,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — «английское» место/территория, область, населённая англичанами.","keys":["английский"]}
@@ -6797,7 +6797,7 @@
 {"wid":3628,"position":3,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"случай «гриппа».","keys":["грипп"]}
 {"wid":3629,"position":1,"language":"ru","usage":"la %","grammar":"na","case_tags":null,"body":"«английский», язык --.","keys":["английский"]}
 {"wid":3630,"position":1,"language":"ru","usage":"la %","grammar":"na","case_tags":null,"body":"«Англия», название страны.","keys":["Англия"]}
-{"wid":3631,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «инуитский» язык.","keys":["инуитский"]}
+{"wid":3631,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «инуитский» язык.","keys":["инуитский"]}
 {"wid":3632,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «инуитское» место или территория, область, населённая «инуитами».","keys":["инуитский","инуит"]}
 {"wid":3633,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «инуит» (человек).","keys":["инуит"]}
 {"wid":3634,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «инуитской» культуры (обычай, искусство, артефакт и т.д.).","keys":["инуитский"]}
@@ -7395,7 +7395,7 @@
 {"wid":3955,"position":7,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«осознание»/«осведомлённость», конкретное состояние осознания.","keys":["осознание","осведомлённость"]}
 {"wid":3955,"position":8,"language":"ru","usage":"po no %","grammar":"n","case_tags":null,"body":"«потеря сознания»/«бессознательность», конкретное состояние.","keys":["потеря сознания","бессознательность"]}
 {"wid":3956,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"D-S","body":"D болен «раком» органа S.","keys":["рак"]}
-{"wid":3957,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент, черта или выражение «канадского» языка (диалектов французского и английского, на которых говорят в Канаде).","keys":["канадский"]}
+{"wid":3957,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент, черта или выражение «канадского» языка (диалектов французского и английского, на которых говорят в Канаде).","keys":["канадский"]}
 {"wid":3958,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «канадская» местность/территория, область, населённая канадцами.","keys":["канадский"]}
 {"wid":3959,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «канадец»/«канадка».","keys":["канадец","канадка"]}
 {"wid":3959,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«канадский», канадского происхождения.","keys":["канадский"]}
@@ -8369,7 +8369,7 @@
 {"wid":4461,"position":2,"language":"ru","usage":"nu %","grammar":"a","case_tags":null,"body":"«расширенный»/«увеличенный» (чем-либо).","keys":["расширенный","увеличенный"]}
 {"wid":4461,"position":3,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"событие «расширения»/«увеличения» (чего-либо).","keys":["расширение","увеличение"]}
 {"wid":4462,"position":1,"language":"ru","usage":null,"grammar":"3v","case_tags":"K-DN","body":"K «ухмыляется»/«широко улыбается» D по поводу N.","keys":["ухмыляться","улыбаться"]}
-{"wid":4463,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «кубинский» (язык).","keys":["кубинский"]}
+{"wid":4463,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «кубинский» (язык).","keys":["кубинский"]}
 {"wid":4464,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «кубинское» место/территория, область, населённая кубинцами.","keys":["кубинский"]}
 {"wid":4465,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «кубинец» (человек).","keys":["кубинец"]}
 {"wid":4466,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — проявление «кубинской» культуры.","keys":["кубинский"]}
