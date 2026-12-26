@@ -141,7 +141,7 @@
 100@1@@4v@K «waddle» to D from S via V.@@K-DSV
 101@1@@1n@B is an «annelid», a red blooded worm of the genus Annelida.@@B-
 102@1@@1a@K is «anaemic»/«anemic», suffering from anaemia.@@K-
-102@2@po %@n@a sp. case of «anaemia», bloodlessness.@@
+102@2@po %@n@a spec. case of «anaemia», bloodlessness.@@
 103@1@@1n@B is an «anaesthetic», a substance producing insensibility.@@B-
 103@2@@a@«anaesthetic», pert. to production of insensibility.@@
 103@3@lopo %@n@«anaesthesia», collective term.@@
@@ -260,7 +260,7 @@
 190@3@lopo %@n@«building»/«construction» (mass act).@@
 190@4@nu %@a@«buildable»/«constructable»/«erectable», capable of being -ed.@@
 190@5@nu %@n@a/the «building»/«construction»/«erection», the thing built.@@
-190@6@po %@n@a sp. act of «building»/«construction».@@
+190@6@po %@n@a spec. act of «building»/«construction».@@
 191@1@@2a@B is «unstable»/«unsteady», has a poor sense of balance under conditions N.@@B-N
 192@1@@2a@B is «well balanced», has a strong sense of balance under conditions N.@@B-N
 193@1@@2v@K is «steady»/«reliable» in situation N.@@K-N
@@ -289,7 +289,7 @@
 207@1@@3n@B is a «sphere», a geometrical figure with center C and radius C.@@B-CC
 207@2@@1a@«spherical», pertaining to geometrical spheres.@@
 207@3@lopu %@n@«sphericity» (mass term).@@
-207@4@pu %@n@«sphericity», sp. property.@@
+207@4@pu %@n@«sphericity», spec. property.@@
 208@1@@1n@B is a «globe», a spherical map.@@B-
 209@1@@1n@B is a «fist», a closed hand.@@B-
 210@1@@2n@V is a «roll on» «dispenser» of B.@@V-B
@@ -320,7 +320,7 @@
 225@3@nu %@n@«deposit», money banked.@@
 226@1@@2n@K is a «banker», owner of bank B.@@K-B
 226@2@lopo %@n@«banking», mass term.@@
-226@3@po %@n@«banking», a sp. event of bank keeping.@@
+226@3@po %@n@«banking», a spec. event of bank keeping.@@
 227@1@@2v@K «bank» at bank/financial institution D.@@K-D
 228@1@@4v@K «bank»/«deposit» money C in/at bank D in account B.@@K-CDB
 228@2@lo nu %@n@«deposits», all such.@@
@@ -464,9 +464,9 @@
 313@5@lopo %@n@«perception» (mass act).@@
 313@6@lopu %@n@«perception» (mass property).@@
 313@7@nu %@a@«perceptible».@@
-313@8@po %@n@«perception» (sp. act).@@
-313@9@pu %@n@«perception» (sp. property).@@
-313@10@pu nu %@n@«perceptibility» (sp. property).@@
+313@8@po %@n@«perception» (spec. act).@@
+313@9@pu %@n@«perception» (spec. property).@@
+313@10@pu nu %@n@«perceptibility» (spec. property).@@
 314@1@@1n@B is an «object»/«thing», anything enduring in space time.@@B-
 315@1@@1n@F is a «battery», a group of similar objects working together.@@F-
 316@1@@4v@K «interpret»/«clarify» object B as P for D.@@K-BPD
@@ -911,7 +911,7 @@
 574@2@@a@«regal»/«royal», pert. to kings.@@
 574@3@le fa %@n@a/the «crown» prince, a future king.@@
 574@4@nu %@n@a «domain»/«realm»/«kingdom», that which is ruled.@@
-574@5@po %@n@a «reign», sp. period of rule.@@
+574@5@po %@n@a «reign», spec. period of rule.@@
 575@1@@2a@G is more «regal»/«kingly» than J.@@G-J
 575@2@pu %@n@a «kingliness», a spec. property.@@
 576@1@@2a@G is more «grand»/«majestic»/«magnificent» than J.@@G-J
@@ -958,14 +958,14 @@
 594@1@@2n@B is a/the «brake»(s) of F.@@B-F
 595@1@@3v@K «prepare»/«ready» (object, system) D for/event V, intentional.@@K-DV
 595@2@@3v@make ... «ready» for ....@@
-595@3@po %@n@a «preparation», sp inst.@@
+595@3@po %@n@a «preparation», spec. inst.@@
 596@1@@af@a combining form of {brize}, «wind».@@
 597@1@@2v@K «blow»(s) at/on D, such as with mouth or fan.@@K-D
 597@2@@a@«blowing», pertaining to -ing.@@
 597@3@@n@«blower», that which -s.@@
 598@1@@2a@G is «windier»/«breezier» than J.@@G-J
 598@2@@a@«windy»/«breezy».@@
-598@3@po %@n@a «windiness», sp. event.@@
+598@3@po %@n@a «windiness», spec. event.@@
 599@1@@3a@G is «braver»/more «courageous»/«game» than J in conditions N.@@G-JN
 599@2@lo %@n@the «brave», mass term.@@
 599@3@lopo %@n@«bravery»/«courage», mass term.@@
@@ -997,7 +997,7 @@
 611@1@@2a@G is more «breakable»/«fragile»/«delicate» than J.@@G-J
 611@2@@a@«delicate»/«breakable»/«fragile».@@
 611@3@lopu %@n@«delicacy»/«fragility», mass term.@@
-611@4@pu %@n@a «delicacy»/«fragility», a sp. property.@@
+611@4@pu %@n@a «delicacy»/«fragility», a spec. property.@@
 612@1@@1n@B is a «brush», any bristled implement.@@B-
 613@1@@1a@N is «broken» (down)/«inoperative»/«inutile».@@N-
 614@1@@1a@N is «fragile»/«frail»/«weak»/«infirm».@@N-
@@ -1030,7 +1030,7 @@
 626@1@@1n@B is a «brooch», a pinned ornament.@@B-
 627@1@@2a@G is more «brotherly»/«fraternal» than J.@@G-J
 627@2@lopu %@n@«brotherliness»/«brotherhood», mass prop.@@
-627@3@pu %@n@some «brotherliness»/«brotherhood», a sp. instance.@@
+627@3@pu %@n@some «brotherliness»/«brotherhood», a spec. instance.@@
 628@1@@3n@N is a «niece», fraternal of B through brother S.@@N-BS
 629@1@@3n@N is a «brother» of N with parents S, collective.@@N-NS
 629@2@lopo %@n@«brotherhood», mass term.@@
@@ -1129,7 +1129,7 @@
 685@1@@1n@N is a «fiery»/«hot»/«spicy» taste/flavour.@@N-
 686@1@@1n@B is a «Chablis», a white Burgundy wine.@@B-
 687@1@@2v@K «burn»(s) D, intentional.@@K-D
-687@2@po %@n@an «incineration», sp. act of -ing.@@
+687@2@po %@n@an «incineration», spec. act of -ing.@@
 688@1@@2a@B is «fireproof» under conditions N.@@B-N
 689@1@@2v@D «burn»/«ignite» at temperature C.@@D-C
 689@2@@a@«burnable»/«flammable»/«inflammable» at temperature ....@@
@@ -1205,7 +1205,7 @@
 732@1@@4v@K «wager»/«gamble»/«bet» B with K that/on V.@@K-BKV
 732@2@@n@a «gambler»/«better»/«wagerer», one who -s.@@
 732@3@nu %@n@a «bet»/«gamble»/«wager», the thing -ed.@@
-732@4@po %@n@a «bet»/«gamble»/«wager», a sp. act of -ing.@@
+732@4@po %@n@a «bet»/«gamble»/«wager», a spec. act of -ing.@@
 733@1@@2n@N is «noise» in signal S.@@N-S
 734@1@@3v@V «speculate»/«risk»/«gamble» B that/on V.@@V-BV
 734@2@@n@a «speculator», one who -es for gain.@@
@@ -1223,7 +1223,7 @@
 738@2@@a@«incendiary», that which causes -ing.@@
 738@3@@n@a «burner»/«incendiary»/«incinerator», an apparatus for -ing.@@
 738@4@nu %@a@«burned», pert. to that -ed.@@
-738@5@po %@n@an «incineration», sp. act.@@
+738@5@po %@n@an «incineration», spec. act.@@
 739@1@@2n@B is a «fuel»/«flammable» material of composition S.@@B-S
 740@1@@af@a combining form of {capri}, «print».@@
 741@1@@1n@B is a «printing office»/«print shop».@@B-
@@ -2345,7 +2345,7 @@
 1325@1@@pm@(left mark of a left connectand in word strings).@@
 1326@1@@2a@G is more «watery»/«thin» than J is.@@G-J
 1326@2@nu %@a@«thick», less watery than ....@@
-1326@3@pu %@n@a «wateriness», sp. prop.@@
+1326@3@pu %@n@a «wateriness», spec. prop.@@
 1327@1@@1v@B «fade»/«wither»/«wilt»/«lose color» from desiccation.@@B-
 1327@2@@a@«faded»/«withered»/«wilted» (from desiccation).@@
 1328@1@@3a@G is (more) «aqueous»/«watery» than J is V, e.g. x is more watery than x is oily, or x is more watery than y (is watery).@@G-JV
@@ -3781,7 +3781,7 @@
 2036@1@@1a@N is/are «convenient»/no «trouble», e.g. could you do this for me, if it's --.@@N-
 2037@1@@2a@K is «troublesome» in V, as a troublesome person.@@K-V
 2038@1@@2v@D «undergo» an ordeal N.@@D-N
-2038@2@po %@n@an «ordeal», sp. inst.@@
+2038@2@po %@n@an «ordeal», spec. inst.@@
 2039@1@@av@«shortly» /in the «near future»/«soon», with predicates.@@
 2039@2@@c@«shortly after», with clauses.@@
 2039@3@@pp@«shortly» (after), some event, before predicates.@@
@@ -4169,7 +4169,7 @@
 2239@2@@n@K is an «aerobatic» flyer, performing manoeuvre(s) P.@@
 2239@3@lo nu %@n@«aerobatics», mass term for -ic manoeuvres.@@
 2239@4@lopo %@n@«aerobatics», the mass of such events.@@
-2239@5@nu %@n@a sp. «aerobatic» manoeuvre.@@
+2239@5@nu %@n@a spec. «aerobatic» manoeuvre.@@
 2239@6@po %@a@«aerobatic», pert. to aerobatic flight.@@
 2239@7@po %@n@an event of «aerobatic» flight.@@
 2240@1@@2n@B is an «airport» of place F.@@B-F
@@ -5587,7 +5587,7 @@
 2974@2@@n@a «gymnast», one who does gymnastic feats ....@@
 2974@3@lo nu %@n@«gymnastics», mass term for -ic feats.@@
 2974@4@lopo %@n@«gymnastics», the mass of such events.@@
-2974@5@nu %@n@a sp. feat of «gymnastics».@@
+2974@5@nu %@n@a spec. feat of «gymnastics».@@
 2974@6@po %@n@«gymnastic», pert. to gymnastic acts.@@
 2974@7@po %@n@an event of «gymnastics».@@
 2975@1@@1n@B is a «Gymnorhina», a genus of bird.@@B-
@@ -7758,7 +7758,7 @@
 4134@2@@n@a «fan».@@
 4135@1@@1v@B (an airmass) is «turbulent»/«bumpy».@@B-
 4135@2@@a@«turbulent»/«bumpy».@@
-4135@3@lepo %@n@«turbulence»/«air pocket», a sp. event.@@
+4135@3@lepo %@n@«turbulence»/«air pocket», a spec. event.@@
 4135@4@lopu %@n@«turbulence», a prop.@@
 4136@1@@2n@B is an «airscrew»/«propeller» of aircraft F.@@B-F
 4137@1@@1n@B is a quantity/mass of «air».@@B-
@@ -7778,7 +7778,7 @@
 4145@1@@2n@B is an «academy» of F.@@B-F
 4146@1@@3v@K «cry»/«shout» a warning to D of danger V.@@K-DV
 4146@2@@v@give an «alarm to»/«warn» ... of ....@@
-4146@3@po %@n@an «alarm»/«warning»/«shout», a sp. act of -ing. E.g. "Watch out".@@
+4146@3@po %@n@an «alarm»/«warning»/«shout», a spec. act of -ing. E.g. "Watch out".@@
 4147@1@@c@«then»/«or»/«and»/«nor» etc., infix mark of forethought connections.@@
 4148@1@@pm@(«delete» previous word).@@
 4149@1@@af@a combining form of {kicmu}, «doctor».@@
@@ -9543,7 +9543,7 @@
 5124@4@lo nu %@n@«magic», mass term for such tricks.@@
 5124@5@lopo %@n@«magic», mass term.@@
 5124@6@nu %@a@«magical» (a), apparently supernatural.@@
-5124@7@nu %@n@a sp. trick/event of «magic».@@
+5124@7@nu %@n@a spec. trick/event of «magic».@@
 5124@8@po %@n@an act of «magic».@@
 5125@1@@5n@B is a «symbol»/«sign»/«signal» meaning P to D prompting behav'r V under N.@@B-PDVN
 5125@2@@a@«symbolic», pert. to artificial signs.@@
@@ -9803,14 +9803,14 @@
 5257@1@@2v@V «alarm»/«worry»/make «anxious» D, nonintentional act; 'that swelling alarms me'.@@V-D
 5257@2@@a@«alarming»/«worrying», of -ing acts.@@
 5257@3@nu %@a@«alarmed»/«worried», of one made alarmed.@@
-5257@4@po nu %@n@a sp. «alarm»/«worry», a spec. state of being -ed.@@
+5257@4@po nu %@n@a spec. «alarm»/«worry», a spec. state of being -ed.@@
 5258@1@@1v@D become «alarmed»/«worried»/«anxious», intransitive.@@D-
 5258@2@@a@«alarmed»/«worried», of one who is alarmed.@@
-5258@3@po %@n@a sp. state of «alarm»/«worry», being -ed.@@
+5258@3@po %@n@a spec. state of «alarm»/«worry», being -ed.@@
 5259@1@@3v@K «alarm»/«worry»/make «anxious» D by doing/being V, intentional act.@@K-DV
 5259@2@fu %@a@«alarming»/«worrying», of -ing acts/people.@@
 5259@3@nu %@a@«alarmed»/«worried», of one made alarmed.@@
-5259@4@po nu %@n@a sp. «alarm»/«worry», a spec. state of being -ed.@@
+5259@4@po nu %@n@a spec. «alarm»/«worry», a spec. state of being -ed.@@
 5260@1@@2n@B is «agnostic» about D, believes ... is unknowable.@@B-D
 5261@1@@2n@B is a «patient»/an «unwell person» under the care of K.@@B-K
 5261@2@@a@«unwell»/«sick», in the sense of being under the care of some care provider.@@
@@ -13265,7 +13265,7 @@
 7083@1@@c@«that», event op., as in 'x said that y came'.@@
 7083@2@@op@... «-ing»/«-hood»/«-ion»/«-ment»/«-ness» to ..., the «event»/act/state/condition oper.@@
 7083@3@@va@«to» ..., infinitive, as in 'to swim is good'.@@
-7083@4@% da fremi de@ph@a sp. «friendship» between x and y.@@
+7083@4@% da fremi de@ph@a spec. «friendship» between x and y.@@
 7084@1@@af@a combining form of {ponda}, «respond».@@
 7085@1@@3a@G is more «sensitive» to N than J.@@G-NJ
 7085@2@lopu %@n@«sensitivity», mass property.@@
@@ -13893,7 +13893,7 @@
 7422@1@@4v@«divide» ... by ... with result ....@@K-FBC
 7422@2@@4v@K «divide» F into B equal parts of size C.@@
 7422@3@lopo %@n@«division», mass act.@@
-7422@4@po %@n@a «division», sp. instance.@@
+7422@4@po %@n@a «division», spec. instance.@@
 7423@1@@af@a combining form of {rapcu}, «ripe».@@
 7424@1@@3n@K has an «opportunity» to do P because of circumstances N.@@K-PN
 7425@1@@2v@D «ripen»/«mature»/«mellow» in conditions N.@@D-N
@@ -14232,7 +14232,7 @@
 7611@2@@a@«triumphant».@@
 7611@3@po %@n@a (specific) «triumph».@@
 7612@1@@2v@K «brighten»/«shine»/«polish» B, intentional.@@K-B
-7612@2@po %@n@a «shine» (sp. inst.).@@
+7612@2@po %@n@a «shine» (spec. inst.).@@
 7613@1@@2a@G is more «regular»/«cyclical»/«periodic»/«uniform» than J.@@G-J
 7613@2@pu %@n@a «regularity»/«uniformity»/«periodicity», a spec. property.@@
 7614@1@@2v@K earn a «wage»/«salary» at/for P.@@K-P
@@ -14243,7 +14243,7 @@
 7617@1@@3a@G is «cleverer»/more «brilliant» than J on topic/ s V.@@G-JV
 7617@2@@a@«bright»/«clever».@@
 7617@3@lopu %@n@«brightness»/«brilliance»/«cleverness», mass term.@@
-7617@4@pu %@n@a «brightness»/«brilliance»/«cleverness», sp. prop.@@
+7617@4@pu %@n@a «brightness»/«brilliance»/«cleverness», spec. prop.@@
 7618@1@@af@a combining form of {trime}, «tool».@@
 7619@1@@3v@K «whistle» (tune) V with whistle S.@@K-VS
 7619@2@@n@a «whistler», one who -s.@@
@@ -16886,7 +16886,7 @@
 9096@1@@2a@V is «sinister» to D.@@V-D
 9097@1@@1a@B is «sly».@@B-
 9098@1@@2a@G is more «devilish»/«diabolical»/«fiendish»/«satanic» than J.@@G-J
-9098@2@pu %@n@a «fiendishness», sp. prop.@@
+9098@2@pu %@n@a «fiendishness», spec. prop.@@
 9099@1@@3v@K speak(s) «curse» B to D.@@K-BD
 9099@2@nu %@n@a «curse».@@
 9099@3@po %@n@an instance of «cursing».@@
@@ -17453,10 +17453,10 @@
 9407@3@@n@a «condemner», one who asserts guilt.@@
 9407@4@nu %@a@«condemned»/«convicted».@@
 9407@5@po %@n@an act of «condemnation»/«conviction».@@
-9407@6@po nu %@n@a «sentence»/«conviction», of a sp. person.@@
+9407@6@po nu %@n@a «sentence»/«conviction», of a spec. person.@@
 9408@1@@5v@K «try» D for crime V under law N in court S.@@K-DVNS
 9408@2@nu %@ph@on «trial»/«accused».@@
-9408@3@po %@n@a «trial», a sp. event.@@
+9408@3@po %@n@a «trial», a spec. event.@@
 9408@4@po nu %@n@a «trial», of a specific person.@@
 9409@1@@3n@V is a «crime», an act among F punishable by B.@@V-FB
 9409@2@@a@«criminal», pert. to crime/proscribed acts.@@
@@ -17472,7 +17472,7 @@
 9411@5@po %@n@a «robbery»/«theft», a specific act of -ing.@@
 9412@1@@2v@K «hijacks» conveyance B.@@K-B
 9412@2@@n@a «hijacker».@@
-9412@3@po %@n@«hijacking», a sp. event.@@
+9412@3@po %@n@«hijacking», a spec. event.@@
 9413@1@@af@a combining form of {tsodi}, «hate».@@
 9414@1@@3v@K «hate»/«abhor»/«loathe» B for doing/being V.@@K-BV
 9414@2@@a@«hateful»/«abhorrent»/«odious», pert. to one who hates.@@
