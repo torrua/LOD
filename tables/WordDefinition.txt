@@ -502,7 +502,7 @@
 333@1@@l@«beta»/(β), Greek lower case letter, one of a pool of symbols.@@
 334@1@@af@a combining form of {berti}, «carry».@@
 335@1@@1n@B is a «Moor», one of a North African people.@@B-
-336@1@@1n@V is «Moorish» culture, of a North African people.@@V-
+336@1@@1n@B is «Moorish» culture, of a North African people.@@B-
 337@1@@1n@B is a «ewe», a female sheep.@@B-
 338@1@@1a@B is «ovine»/«sheepish», like a sheep.@@B-
 339@1@@1n@B is a «lamb», an infant sheep.@@B-
@@ -989,7 +989,7 @@
 606@1@@2n@V is a «windstorm» in F, e.g. {Mu pa nu britetri} -- We had a windstorm.@@V-F
 606@2@@a@«stormy» (of the type specified).@@
 607@1@@1n@B is a «British» person.@@B-
-608@1@@1n@V is «British» culture.@@V-
+608@1@@1n@B is «British» culture.@@B-
 609@1@@2n@B is a «wind»/«breeze», any movement of air from source S.@@B-S
 609@2@@v@«blow» from ....@@
 609@3@lo %@n@«breeze»/«wind», mass term.@@
@@ -1056,7 +1056,7 @@
 640@2@@a@«Buddhist», as of territory.@@
 641@1@@1n@B is a «Buddhist», a believer in/practitioner of Buddhism.@@B-
 641@2@@a@«Buddhist», as of persons.@@
-642@1@@1n@N is an element of «Buddhist» culture.@@N-
+642@1@@1n@B is an element of «Buddhist» culture.@@B-
 642@2@@a@«Buddhist», as of culture.@@
 643@1@@af@a combining form of {buste}, «step».@@
 644@1@@2v@K «stomp» on D.@@K-D
@@ -2981,7 +2981,7 @@
 1638@3@lo %@n@the «German» people, mass term.@@
 1639@1@@2a@G is more «wintry», like winter than J.@@G-J
 1639@2@pu %@n@«wintriness», a spec. property.@@
-1640@1@@1n@N is an element/feature/expression of the «German» culture.@@N-
+1640@1@@1n@B is an element/feature/expression of the «German» culture.@@B-
 1640@2@@a@«German», pert. to the German culture.@@
 1640@3@lo %@n@«German» culture, mass term.@@
 1641@1@@2n@V is the «springtime» of year C, any «spring».@@V-C
@@ -3371,7 +3371,7 @@
 1848@1@@1a@B is a «European» place/territory, a region inhabited by Europeans.@@B-
 1849@1@@1n@B is a «European» person.@@B-
 1850@1@@1a@B is of «European»/«Caucasian» extraction.@@B-
-1851@1@@1n@N is a «European» culture.@@N-
+1851@1@@1n@B is a «European» culture.@@B-
 1852@1@@l@«epsilon»/(ε), Greek lower case letter, one of a pool of symbols.@@
 1853@1@@c@«after», conjunction before clauses.@@
 1853@2@@pp@«after», operator before event terms.@@
@@ -3471,7 +3471,7 @@
 1897@3@nu %@a@«refuted», shown to be not true.@@
 1897@4@po %@n@an instance of «refutation».@@
 1898@1@@1n@B is a «Palestinian», an Arab inhabitant of the Holy Land.@@B-
-1899@1@@1n@N is/are «Palestinian», of Palestinian culture.@@N-
+1899@1@@1n@B is/are «Palestinian», of Palestinian culture.@@B-
 1900@1@@2a@P is «false»/«untrue», as of sentences, under epistemology N.@@P-N
 1900@2@@n@a «falsehood»/«untruth», a false sentence/statement.@@
 1900@3@lo %@n@«falsehood»/«untruth», the mass of such sentences.@@
@@ -3705,7 +3705,7 @@
 2002@1@@1n@B is «Persian»/«Iranian» language.@@B-
 2003@1@@1a@B is an «Iranian» place/territory, a region inhabited by Iranians.@@B-
 2004@1@@1n@B is «Persian»/ an «Iranian» person.@@B-
-2005@1@@1n@N is/are «Persian»/«Iranian» culture.@@N-
+2005@1@@1n@B is/are «Persian»/«Iranian» culture.@@B-
 2006@1@@af@a combining form of {fasru}, «easy».@@
 2007@1@@2n@B is a/the «face» of S.@@B-S
 2007@2@@a@«facial», pert. to faces.@@
@@ -4793,7 +4793,7 @@
 2573@1@@1n@B is an/some element(s) of the «Martian» language.@@B-
 2574@1@@1n@D is a locality in which «Martian»(s) are found.@@D-
 2575@1@@1n@B is a «Martian», an inhabitant of Mars.@@B-
-2576@1@@1n@N is an element of the «Martian» culture.@@N-
+2576@1@@1n@B is an element of the «Martian» culture.@@B-
 2577@1@@af@a combining form of {maksi}, «maximum».@@
 2578@1@@1n@B is a «supercomputer».@@B-
 2579@1@@af@a combining form of {matma}, «mother».@@
@@ -4909,7 +4909,7 @@
 2657@1@@1n@B is a «French person»/«Frenchman»/«Frenchwoman».@@B-
 2657@2@@a@«French», of French origin.@@
 2657@3@lo %@n@(the) «French», the mass of such persons.@@
-2658@1@@1n@N is an element/feature/expression of the «French» culture.@@N-
+2658@1@@1n@B is an element/feature/expression of the «French» culture.@@B-
 2658@2@@a@«French», pert. to the French culture.@@
 2658@3@% korne@ph@a «French horn», a musical instrument.@@
 2658@4@lo %@n@«French», the mass of such elements.@@
@@ -4991,7 +4991,7 @@
 2694@1@@1n@B are «African» language(s).@@B-
 2695@1@@1a@B is an «African» place/territory, a region inhabited by Africans.@@B-
 2696@1@@1n@B are «African» person(s).@@B-
-2697@1@@1n@N are «African» culture(s).@@N-
+2697@1@@1n@B are «African» culture(s).@@B-
 2698@1@@1a@N is of «African» extraction.@@N-
 2699@1@@af@a combining form of {forli}, «strong».@@
 2700@1@@af@a combining form of {fruta}, «fruit».@@
@@ -5629,7 +5629,7 @@
 2993@1@@1n@B is an «English person»/«English»:man/woman.@@B-
 2993@2@@a@«English», of «English» origin.@@
 2993@3@lo %@n@(the) «English», the mass of such persons.@@
-2994@1@@1n@N is an element/feature/expression of the «English» culture.@@N-
+2994@1@@1n@B is an element/feature/expression of the «English» culture.@@B-
 2994@2@@a@«English», pert. to the «English» culture.@@
 2994@3@lo %@n@«English», the mass of such elements.@@
 2995@1@@1n@K is an «anglophone»/«English speaker», a speaker of the ... language.@@K-
@@ -6413,7 +6413,7 @@
 3381@1@@1n@B is «Hebrew», of the Hebrew language.@@B-
 3382@1@@1a@B is a «Hebrew»/«Jewish» place/territory, a region inhabited by Jews.@@B-
 3383@1@@1n@B is a «Jew», of Jewish descent.@@B-
-3384@1@@1n@N is «Jewish», of Jewish culture.@@N-
+3384@1@@1n@B is «Jewish», of Jewish culture.@@B-
 3385@1@@1n@N is a science of «botany»/«plant science».@@N-
 3385@2@@a@«botanical», pert. to botany,.@@
 3385@3@lo %@n@«botany», mass term of instances.@@
@@ -6479,7 +6479,7 @@
 3425@1@@1n@B is a «Swiss», a Swiss person.@@B-
 3425@2@@a@«Swiss», of Swiss origin.@@
 3425@3@lo %@n@the «Swiss» people, mass term.@@
-3426@1@@1n@N is an element/feature/expression of the «Swiss» culture.@@N-
+3426@1@@1n@B is an element/feature/expression of the «Swiss» culture.@@B-
 3426@2@@a@«Swiss», pert. to the Swiss culture.@@
 3426@3@lo %@n@«Swiss» culture, mass term.@@
 3427@1@@1n@B is a «hemisphere».@@B-
@@ -6578,7 +6578,7 @@
 3484@2@@a@«Indian», of asiatic Indian origin.@@
 3484@3@lo %@n@«Indians», the mass of all indians.@@
 3485@1@la %@na@«Hindi», the -- language.@@
-3486@1@@1n@N is an element/feature/expression of the «Indian» culture.@@N-
+3486@1@@1n@B is an element/feature/expression of the «Indian» culture.@@B-
 3486@2@@a@«Hindi», pert. to the Indian culture.@@
 3486@3@lo %@n@«Hindi», the mass of such elements.@@
 3487@1@la %@na@«India», the name of the country.@@
@@ -7413,7 +7413,7 @@
 3959@1@@1n@B is «Canadian», a Canadian person.@@B-
 3959@2@@a@«Canadian», of Canadian origin.@@
 3959@3@lo %@n@the «Canadian» people, mass term.@@
-3960@1@@1n@N is an element/feature/expression of the «Canadian» culture.@@N-
+3960@1@@1n@B is an element/feature/expression of the «Canadian» culture.@@B-
 3960@2@@a@«Canadian», pert. to the Canadian culture.@@
 3960@3@lo %@n@«Canadian» culture, mass term.@@
 3961@1@@1n@B is a «bitch»/«female dog».@@B-
@@ -8303,7 +8303,7 @@
 4413@1@@1n@B is a «cross»/«crucifix», sign of Christ.@@B-
 4414@1@@1n@N an instance of «Christianity», a christian creed.@@N-
 4414@2@lo %@n@«Christianity», mass term of creeds.@@
-4415@1@@1n@N is an instance of «Christianity», an item of -ian culture.@@N-
+4415@1@@1n@B is an instance of «Christianity», an item of -ian culture.@@B-
 4415@2@@a@«Christian», as of culture.@@
 4416@1@@af@a combining form of {kroli}, «flow».@@
 4417@1@@3n@B is a «glacier» of region F flowing in direction P.@@B-FP
@@ -8515,7 +8515,7 @@
 4537@2@@a@«Confucian», as of territory.@@
 4538@1@@1n@B is a «Confucian», a believer in/practitioner of -ism.@@B-
 4538@2@@a@«Confucian», as of persons.@@
-4539@1@@1n@N is an instance of «Confucianism», an item of -ian culture.@@N-
+4539@1@@1n@B is an instance of «Confucianism», an item of -ian culture.@@B-
 4539@2@@a@«Confucian», as of culture.@@
 4540@1@@2n@a «guard»/«watchman»/«sentinel»/«sentry»/«look out» for ....@@K-B
 4540@2@@v@«guard», watch over ....@@
@@ -10538,7 +10538,7 @@
 5658@2@@a@«Islamic», as of territory.@@
 5659@1@@1n@B is a «Moslem»/«Muslim», a believer in/practitioner of Islam.@@B-
 5659@2@@a@«Islamic»/«Moslem», as of persons.@@
-5660@1@@1n@N is an instance of «Islam», an item of -ic culture.@@N-
+5660@1@@1n@B is an instance of «Islam», an item of -ic culture.@@B-
 5660@2@@a@«Islamic», as of culture.@@
 5661@1@@2n@B is a «muscle» of F.@@B-F
 5661@2@@a@«muscular», pert. to muscles.@@
@@ -16809,7 +16809,7 @@
 9054@1@@1n@B is the «Tibetan» language.@@B-
 9055@1@@1a@N is a «Tibetan» place/territory, a region inhabited by Tibetans.@@N-
 9056@1@@1n@B is a «Tibetan» person.@@B-
-9057@1@@1n@N is an element/feature/expression of «Tibetan» culture.@@N-
+9057@1@@1n@B is an element/feature/expression of «Tibetan» culture.@@B-
 9058@1@@af@a combining form of {tirca}, «wire».@@
 9059@1@@2a@G is more «wiry», wire like than J.@@G-J
 9059@2@pu %@n@a «wiriness», a spec. property.@@

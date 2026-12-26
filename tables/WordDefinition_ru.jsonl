@@ -502,7 +502,7 @@
 {"wid":333,"position":1,"language":"ru","usage":null,"grammar":"l","case_tags":null,"body":"«бета»/(β), строчная греческая буква, один из символов набора.","keys":["бета"]}
 {"wid":334,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {berti} «нести».","keys":["нести"]}
 {"wid":335,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «мавр»/«бербер», представитель североафриканского народа.","keys":["мавр","бербер"]}
-{"wid":336,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"V-","body":"V — «мавританская»/«берберская» культура североафриканского народа.","keys":["мавританский","берберский"]}
+{"wid":336,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «мавританская»/«берберская» культура североафриканского народа.","keys":["мавританский","берберский"]}
 {"wid":337,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «овца» (самка).","keys":["овца"]}
 {"wid":338,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «овцеподобный»/«робкий», похожий на овцу.","keys":["овцеподобный","робкий"]}
 {"wid":339,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «ягнёнок», детёныш овцы.","keys":["ягнёнок"]}
@@ -989,7 +989,7 @@
 {"wid":606,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"V-F","body":"V — «буря»/«ветровой шторм» в F, напр. {Mu pa nu britetri} — у нас была буря.","keys":["буря","шторм"]}
 {"wid":606,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«штормовой»/«бурный» (указанного типа).","keys":["штормовой","бурный"]}
 {"wid":607,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «британец»/«британка».","keys":["британец"]}
-{"wid":608,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"V-","body":"V — «британская» культура.","keys":["британский"]}
+{"wid":608,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «британская» культура.","keys":["британский"]}
 {"wid":609,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-S","body":"B — «ветер»/«бриз», движение воздуха из источника S.","keys":["ветер","бриз"]}
 {"wid":609,"position":2,"language":"ru","usage":null,"grammar":"v","case_tags":null,"body":"«дуть» из ….","keys":["дуть"]}
 {"wid":609,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«ветер»/«бриз», собирательное название.","keys":["ветер","бриз"]}
@@ -1056,7 +1056,7 @@
 {"wid":640,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«буддийский» (о территории).","keys":["буддийский"]}
 {"wid":641,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «буддист», последователь буддизма.","keys":["буддист"]}
 {"wid":641,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«буддийский» (о человеке).","keys":["буддийский"]}
-{"wid":642,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент «буддийской» культуры.","keys":["буддийский"]}
+{"wid":642,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент «буддийской» культуры.","keys":["буддийский"]}
 {"wid":642,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«буддийский» (о культуре).","keys":["буддийский"]}
 {"wid":643,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {buste} «шагать».","keys":["шагать"]}
 {"wid":644,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"K-D","body":"K «топает»/«топчется» по D.","keys":["топать","топтаться"]}
@@ -2968,7 +2968,7 @@
 {"wid":1638,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«немцы»/«немецкий народ», собирательное название.","keys":["немцы","немецкий"]}
 {"wid":1639,"position":1,"language":"ru","usage":null,"grammar":"2a","case_tags":"G-J","body":"G более «зимний», похожий на зиму, чем J.","keys":["зимний"]}
 {"wid":1639,"position":2,"language":"ru","usage":"pu %","grammar":"n","case_tags":null,"body":"«зимность»/«суровость зимы», частное свойство.","keys":["зимность"]}
-{"wid":1640,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент/черта/выражение «немецкой» культуры.","keys":["немецкий"]}
+{"wid":1640,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент/черта/выражение «немецкой» культуры.","keys":["немецкий"]}
 {"wid":1640,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«немецкий», относящийся к немецкой культуре.","keys":["немецкий"]}
 {"wid":1640,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«немецкая» культура, собирательное название.","keys":["немецкий"]}
 {"wid":1641,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"V-C","body":"V — «весеннее время» года C, любая «весна».","keys":["весеннее время","весна"]}
@@ -3358,7 +3358,7 @@
 {"wid":1848,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «европейское» место/территория, область, населённая европейцами.","keys":["европейский"]}
 {"wid":1849,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «европеец».","keys":["европеец"]}
 {"wid":1850,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «европейского»/«европеоидного» происхождения.","keys":["европейский","европеоидный"]}
-{"wid":1851,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «европейская» культура.","keys":["европейский"]}
+{"wid":1851,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «европейская» культура.","keys":["европейский"]}
 {"wid":1852,"position":1,"language":"ru","usage":null,"grammar":"l","case_tags":null,"body":"«эпсилон»/(ε), строчная греческая буква, один из символов набора.","keys":["эпсилон"]}
 {"wid":1853,"position":1,"language":"ru","usage":null,"grammar":"c","case_tags":null,"body":"«после того как», союз перед придаточными предложениями.","keys":["после"]}
 {"wid":1853,"position":2,"language":"ru","usage":null,"grammar":"pp","case_tags":null,"body":"«после», оператор перед обозначениями событий.","keys":["после"]}
@@ -3458,7 +3458,7 @@
 {"wid":1897,"position":3,"language":"ru","usage":"nu %","grammar":"a","case_tags":null,"body":"«опровергнутый», признанный неверным.","keys":["опровергнутый"]}
 {"wid":1897,"position":4,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"случай «опровержения».","keys":["опровержение"]}
 {"wid":1898,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «палестинец», арабский житель Святой земли.","keys":["палестинец"]}
-{"wid":1899,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «палестинский», относящийся к палестинской культуре.","keys":["палестинский"]}
+{"wid":1899,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «палестинский», относящийся к палестинской культуре.","keys":["палестинский"]}
 {"wid":1900,"position":1,"language":"ru","usage":null,"grammar":"2a","case_tags":"P-N","body":"P «ложный»/«неверный» (о высказываниях) в рамках эпистемологии N.","keys":["ложный","неверный"]}
 {"wid":1900,"position":2,"language":"ru","usage":null,"grammar":"n","case_tags":null,"body":"«ложь»/«неправда», ложное высказывание или утверждение.","keys":["ложь","неправда"]}
 {"wid":1900,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«ложь»/«неправда», совокупность таких высказываний.","keys":["ложь","неправда"]}
@@ -3692,7 +3692,7 @@
 {"wid":2002,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «персидский»/«иранский» язык.","keys":["персидский","иранский"]}
 {"wid":2003,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «иранское» место или территория, область, населённая иранцами.","keys":["иранский"]}
 {"wid":2004,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «перс»/«иранец».","keys":["перс","иранец"]}
-{"wid":2005,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «персидская»/«иранская» культура.","keys":["персидский","иранский"]}
+{"wid":2005,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «персидская»/«иранская» культура.","keys":["персидский","иранский"]}
 {"wid":2006,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {fasru} «лёгкий».","keys":["лёгкий"]}
 {"wid":2007,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-S","body":"B — «лицо» S.","keys":["лицо"]}
 {"wid":2007,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«лицевой», относящийся к лицам.","keys":["лицевой"]}
@@ -4780,7 +4780,7 @@
 {"wid":2573,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент(ы) «марсианского» языка.","keys":["марсианский"]}
 {"wid":2574,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"D-","body":"D — местность, где водятся/живут «марсиане».","keys":["марсианин"]}
 {"wid":2575,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «марсианин», житель Марса.","keys":["марсианин"]}
-{"wid":2576,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент «марсианской» культуры.","keys":["марсианский"]}
+{"wid":2576,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент «марсианской» культуры.","keys":["марсианский"]}
 {"wid":2577,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {maksi} «максимум».","keys":["максимум"]}
 {"wid":2578,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «суперкомпьютер».","keys":["суперкомпьютер"]}
 {"wid":2579,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {matma} «мать».","keys":["мать"]}
@@ -4896,7 +4896,7 @@
 {"wid":2657,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «француз» или «француженка».","keys":["француз","француженка"]}
 {"wid":2657,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«французский», французского происхождения.","keys":["французский"]}
 {"wid":2657,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«французы», совокупность таких людей.","keys":["француз"]}
-{"wid":2658,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент, особенность или выражение «французской» культуры.","keys":["французский"]}
+{"wid":2658,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент, особенность или выражение «французской» культуры.","keys":["французский"]}
 {"wid":2658,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«французский», относящийся к французской культуре.","keys":["французский"]}
 {"wid":2658,"position":3,"language":"ru","usage":"% korne","grammar":"ph","case_tags":null,"body":"«валторна», музыкальный инструмент.","keys":["валторна"]}
 {"wid":2658,"position":4,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«французский», совокупность таких элементов.","keys":["французский"]}
@@ -4978,7 +4978,7 @@
 {"wid":2694,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «африканский» язык или языки.","keys":["африканский"]}
 {"wid":2695,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «африканское» место или территория, область, населённая африканцами.","keys":["африканский"]}
 {"wid":2696,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «африканец» или африканцы.","keys":["африканец"]}
-{"wid":2697,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — «африканская» культура или культуры.","keys":["африканский"]}
+{"wid":2697,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «африканская» культура или культуры.","keys":["африканский"]}
 {"wid":2698,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — «африканского» происхождения.","keys":["африканский"]}
 {"wid":2699,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {forli} «сильнее».","keys":["сильнее"]}
 {"wid":2700,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {fruta} «плод».","keys":["плод"]}
@@ -5616,7 +5616,7 @@
 {"wid":2993,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «англичанин»/«англичанка».","keys":["англичанин","англичанка"]}
 {"wid":2993,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«английский», английского происхождения.","keys":["английский"]}
 {"wid":2993,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«англичане», совокупность таких лиц.","keys":["англичанин"]}
-{"wid":2994,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент/особенность/выражение «английской» культуры.","keys":["английский"]}
+{"wid":2994,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент/особенность/выражение «английской» культуры.","keys":["английский"]}
 {"wid":2994,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«английский», относящийся к английской культуре.","keys":["английский"]}
 {"wid":2994,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«английская культура», совокупность таких элементов.","keys":["английская культура"]}
 {"wid":2995,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"K-","body":"K — «англофон»/«носитель английского языка», говорящий на английском.","keys":["англофон","носитель английского языка"]}
@@ -6400,7 +6400,7 @@
 {"wid":3381,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «иврит»/«древнееврейский язык», элемент этого языка.","keys":["иврит","древнееврейский язык"]}
 {"wid":3382,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «еврейское»/«иудейское» место/территория, область, населённая евреями.","keys":["еврейский","иудейский"]}
 {"wid":3383,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «еврей»/«еврейка», человек еврейского происхождения.","keys":["еврей","еврейка"]}
-{"wid":3384,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент «еврейской» культуры.","keys":["еврейский"]}
+{"wid":3384,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент «еврейской» культуры.","keys":["еврейский"]}
 {"wid":3385,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — наука «ботаника».","keys":["ботаника"]}
 {"wid":3385,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«ботанический», относящийся к ботанике.","keys":["ботанический"]}
 {"wid":3385,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«ботаника», собирательное название явлений/разделов.","keys":["ботаника"]}
@@ -6466,7 +6466,7 @@
 {"wid":3425,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «швейцарец»/«швейцарка».","keys":["швейцарец","швейцарка"]}
 {"wid":3425,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«швейцарский», швейцарского происхождения.","keys":["швейцарский"]}
 {"wid":3425,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«швейцарский» народ, собирательное название.","keys":["швейцарец","швейцарский"]}
-{"wid":3426,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент, особенность или выражение «швейцарской» культуры.","keys":["швейцарский"]}
+{"wid":3426,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент, особенность или выражение «швейцарской» культуры.","keys":["швейцарский"]}
 {"wid":3426,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«швейцарский», относящийся к швейцарской культуре.","keys":["швейцарский"]}
 {"wid":3426,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«швейцарская» культура, собирательное название.","keys":["швейцарский"]}
 {"wid":3427,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «полушарие».","keys":["полушарие"]}
@@ -6565,7 +6565,7 @@
 {"wid":3484,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«индийский», азиатско-индийского происхождения.","keys":["индийский"]}
 {"wid":3484,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«индийцы», совокупность всех индийцев.","keys":["индиец"]}
 {"wid":3485,"position":1,"language":"ru","usage":"la %","grammar":"na","case_tags":null,"body":"«хинди», язык --.","keys":["хинди"]}
-{"wid":3486,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент, особенность или выражение «индийской» культуры.","keys":["индийский"]}
+{"wid":3486,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент, особенность или выражение «индийской» культуры.","keys":["индийский"]}
 {"wid":3486,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«индийский», относящийся к индийской культуре.","keys":["индийский"]}
 {"wid":3486,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«индийская» культура, совокупность таких элементов.","keys":["индийский"]}
 {"wid":3487,"position":1,"language":"ru","usage":"la %","grammar":"na","case_tags":null,"body":"«Индия», название страны.","keys":["Индия"]}
@@ -7400,7 +7400,7 @@
 {"wid":3959,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «канадец»/«канадка».","keys":["канадец","канадка"]}
 {"wid":3959,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«канадский», канадского происхождения.","keys":["канадский"]}
 {"wid":3959,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«канадский» народ, собирательное название.","keys":["канадский"]}
-{"wid":3960,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент, черта или проявление «канадской» культуры.","keys":["канадский"]}
+{"wid":3960,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент, черта или проявление «канадской» культуры.","keys":["канадский"]}
 {"wid":3960,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«канадский», относящийся к канадской культуре.","keys":["канадский"]}
 {"wid":3960,"position":3,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«канадская» культура, собирательное название.","keys":["канадский"]}
 {"wid":3961,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «сука»/«самка собаки».","keys":["сука","самка собаки"]}
@@ -8290,7 +8290,7 @@
 {"wid":4413,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «крест»/«распятие», символ Христа.","keys":["крест","распятие"]}
 {"wid":4414,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — разновидность «христианства», христианское вероучение.","keys":["христианство"]}
 {"wid":4414,"position":2,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«христианство», собирательное название вероучений.","keys":["христианство"]}
-{"wid":4415,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — проявление «христианства», элемент христианской культуры.","keys":["христианство"]}
+{"wid":4415,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — проявление «христианства», элемент христианской культуры.","keys":["христианство"]}
 {"wid":4415,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«христианский», относящийся к культуре.","keys":["христианский"]}
 {"wid":4416,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {kroli} «течь».","keys":["течь"]}
 {"wid":4417,"position":1,"language":"ru","usage":null,"grammar":"3n","case_tags":"B-FP","body":"B — «ледник» области F, движущийся в направлении P.","keys":["ледник"]}
@@ -8502,7 +8502,7 @@
 {"wid":4537,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«конфуцианский», относящийся к территории.","keys":["конфуцианский"]}
 {"wid":4538,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «конфуцианец», последователь конфуцианства.","keys":["конфуцианец"]}
 {"wid":4538,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«конфуцианский», относящийся к людям.","keys":["конфуцианский"]}
-{"wid":4539,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — проявление «конфуцианства», элемент конфуцианской культуры.","keys":["конфуцианство"]}
+{"wid":4539,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — проявление «конфуцианства», элемент конфуцианской культуры.","keys":["конфуцианство"]}
 {"wid":4539,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«конфуцианский», относящийся к культуре.","keys":["конфуцианский"]}
 {"wid":4540,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"K-B","body":"«охранник»/«сторож»/«часовой»/«дозорный» для чего-либо.","keys":["охранник","сторож","часовой","дозорный"]}
 {"wid":4540,"position":2,"language":"ru","usage":null,"grammar":"v","case_tags":null,"body":"«охранять»/«сторожить», наблюдать за чем-либо.","keys":["охранять","сторожить"]}
@@ -10525,7 +10525,7 @@
 {"wid":5658,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«исламский», относящийся к территории.","keys":["исламский"]}
 {"wid":5659,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «мусульманин», последователь ислама.","keys":["мусульманин"]}
 {"wid":5659,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«мусульманский»/«исламский», о человеке.","keys":["мусульманский","исламский"]}
-{"wid":5660,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — проявление «ислама», элемент исламской культуры.","keys":["ислам"]}
+{"wid":5660,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — проявление «ислама», элемент исламской культуры.","keys":["ислам"]}
 {"wid":5660,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«исламский», относящийся к культуре.","keys":["исламский"]}
 {"wid":5661,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-F","body":"B — «мышца»/«мускул» организма F.","keys":["мышца","мускул"]}
 {"wid":5661,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«мышечный»/«мускульный», относящийся к мышцам.","keys":["мышечный","мускульный"]}
@@ -16780,7 +16780,7 @@
 {"wid":9054,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «тибетский» язык.","keys":["тибетский"]}
 {"wid":9055,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — «тибетское» место/территория, регион, населённый тибетцами.","keys":["тибетский"]}
 {"wid":9056,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «тибетец»/«тибетка».","keys":["тибетец","тибетка"]}
-{"wid":9057,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент/черта/выражение «тибетской» культуры.","keys":["тибетский"]}
+{"wid":9057,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — элемент/черта/выражение «тибетской» культуры.","keys":["тибетский"]}
 {"wid":9058,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {tirca} «нить».","keys":["нить"]}
 {"wid":9059,"position":1,"language":"ru","usage":null,"grammar":"2a","case_tags":"G-J","body":"G более «проволочный»/«жилистый», чем J.","keys":["проволочный","жилистый"]}
 {"wid":9059,"position":2,"language":"ru","usage":"pu %","grammar":"n","case_tags":null,"body":"«жилистость»/«проволочность», частное свойство.","keys":["жилистость"]}
