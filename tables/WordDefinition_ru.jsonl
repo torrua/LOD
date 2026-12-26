@@ -981,7 +981,7 @@
 {"wid":601,"position":4,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«яркость»/«блеск»/«сияние», конкретное состояние.","keys":["яркость","блеск","сияние"]}
 {"wid":601,"position":5,"language":"ru","usage":"pu %","grammar":"n","case_tags":null,"body":"«яркость»/«блеск»/«сияние», свойство быть ярким.","keys":["яркость","блеск","сияние"]}
 {"wid":602,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «ветряная мельница».","keys":["ветряная мельница"]}
-{"wid":603,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «британский» вариант английского языка.","keys":["британский"]}
+{"wid":603,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «британский» вариант английского языка.","keys":["британский"]}
 {"wid":604,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «британская» территория, область, населённая британцами.","keys":["британский"]}
 {"wid":605,"position":1,"language":"ru","usage":null,"grammar":"2a","case_tags":"G-J","body":"G более «бурный»/«штормовой», чем J.","keys":["бурный","штормовой"]}
 {"wid":605,"position":2,"language":"ru","usage":null,"grammar":"v","case_tags":null,"body":"«бушевать»/«штормить», вести себя бурно.","keys":["бушевать","штормить"]}
@@ -4819,7 +4819,7 @@
 {"wid":2605,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «тушь для ресниц».","keys":["тушь для ресниц"]}
 {"wid":2606,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «очки».","keys":["очки"]}
 {"wid":2607,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «оптометрист».","keys":["оптометрист"]}
-{"wid":2608,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «мексиканский» язык, диалект, на котором говорят в Мексике.","keys":["мексиканский"]}
+{"wid":2608,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «мексиканский» язык, диалект, на котором говорят в Мексике.","keys":["мексиканский"]}
 {"wid":2609,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"K-D","body":"K «подмигивает» D.","keys":["подмигивать"]}
 {"wid":2609,"position":2,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«подмигивание», конкретный случай.","keys":["подмигивание"]}
 {"wid":2610,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «мексиканская местность», место, где живут мексиканцы.","keys":["мексиканская местность"]}
@@ -6454,7 +6454,7 @@
 {"wid":3416,"position":2,"language":"ru","usage":null,"grammar":"n","case_tags":null,"body":"«гелиотерапевт».","keys":["гелиотерапевт"]}
 {"wid":3416,"position":3,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"случай «гелиотерапии».","keys":["гелиотерапия"]}
 {"wid":3417,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «гелий», химический элемент 2 (He).","keys":["гелий"]}
-{"wid":3418,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «греческое» слово, звук речи или выражение; греческий язык.","keys":["греческий"]}
+{"wid":3418,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «греческое» слово, звук речи или выражение; греческий язык.","keys":["греческий"]}
 {"wid":3419,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «греческое» место или территория, область, населённая греками.","keys":["греческий"]}
 {"wid":3420,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «грек»/«гречанка» (человек).","keys":["грек","гречанка"]}
 {"wid":3421,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «греческой» культуры (обычай, искусство, артефакт и т.д.).","keys":["греческий"]}
@@ -10861,7 +10861,7 @@
 {"wid":5824,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {nedza} «рядом».","keys":["рядом"]}
 {"wid":5825,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"V-B","body":"V — «сразу»/«непосредственно»+«после» B.","keys":["сразу","непосредственно","после"]}
 {"wid":5825,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«следующий».","keys":["следующий"]}
-{"wid":5826,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «нидерландский»/«голландский» язык.","keys":["нидерландский","голландский"]}
+{"wid":5826,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «нидерландский»/«голландский» язык.","keys":["нидерландский","голландский"]}
 {"wid":5827,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «нидерландская»/«голландская» земля или территория, область проживания нидерландцев.","keys":["нидерландский","голландский"]}
 {"wid":5828,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «нидерландец»/«голландец».","keys":["нидерландец","голландец"]}
 {"wid":5829,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-B","body":"B — «смежный»/«прилегающий»/«сосед» (по дому/дверям) для B.","keys":["смежный","прилегающий","сосед"]}
@@ -13394,7 +13394,7 @@
 {"wid":7164,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {proju} «производить».","keys":["производить"]}
 {"wid":7165,"position":1,"language":"ru","usage":null,"grammar":"3n","case_tags":"B-PV","body":"B — «форма выпуска»/«форма продукта», вид, в котором проявляется продукт P процесса V.","keys":["форма выпуска","форма продукта"]}
 {"wid":7166,"position":1,"language":"ru","usage":null,"grammar":"4n","case_tags":"B-PFK","body":"B — «программа» для выполнения P на системе F, написанная K.","keys":["программа"]}
-{"wid":7167,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «прусский» язык (диалект).","keys":["прусский"]}
+{"wid":7167,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «прусский» язык (диалект).","keys":["прусский"]}
 {"wid":7168,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «прусское» место/территория, область, населённая пруссами.","keys":["прусский"]}
 {"wid":7169,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — «пруссак»/«прусский» человек.","keys":["пруссак","прусский"]}
 {"wid":7170,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B — элемент «прусской» культуры (обычай, искусство, артефакт и т.д.).","keys":["прусский"]}
@@ -16777,7 +16777,7 @@
 {"wid":9051,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-D","body":"B — «приёмный отец» D.","keys":["приёмный отец"]}
 {"wid":9052,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-S","body":"B — некоторое количество «птиалина» из источника S, амилазы слюны.","keys":["птиалин"]}
 {"wid":9053,"position":1,"language":"ru","usage":null,"grammar":"3n","case_tags":"B-CF","body":"B — «клавиша Shift»/«клавиша-модификатор», выбирающая набор символов C на клавиатуре/в системе F (по умолчанию верхний регистр).","keys":["клавиша Shift","клавиша-модификатор"]}
-{"wid":9054,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — «тибетский» язык.","keys":["тибетский"]}
+{"wid":9054,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «тибетский» язык.","keys":["тибетский"]}
 {"wid":9055,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"N-","body":"N — «тибетское» место/территория, регион, населённый тибетцами.","keys":["тибетский"]}
 {"wid":9056,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «тибетец»/«тибетка».","keys":["тибетец","тибетка"]}
 {"wid":9057,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — элемент/черта/выражение «тибетской» культуры.","keys":["тибетский"]}

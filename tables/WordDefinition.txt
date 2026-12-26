@@ -981,7 +981,7 @@
 601@4@po %@n@a/the «brightness»/«shine»/«brilliance», a state of being bright.@@
 601@5@pu %@n@a/the «brightness»/«luster»/«brilliance», a property of being bright.@@
 602@1@@1n@B is a «windmill».@@B-
-603@1@@1a@B is the «British» language.@@B-
+603@1@@1n@B is the «British» language.@@B-
 604@1@@1a@B is a «British» locale, a region inhabited by British.@@B-
 605@1@@2a@G is more «stormy»/«boisterous» than J.@@G-J
 605@2@@v@«storm», behave stormily.@@
@@ -4832,7 +4832,7 @@
 2605@1@@1n@B is a quantity of «mascara».@@B-
 2606@1@@1n@B is a (pair of) «eyeglasses»/«glasses»/«spectacles».@@B-
 2607@1@@1n@B is an «optometrist».@@B-
-2608@1@@1a@B is some «Mexican» language, the dialect spoken in Mexico.@@B-
+2608@1@@1n@B is some «Mexican» language, the dialect spoken in Mexico.@@B-
 2609@1@@2v@K «wink» at D.@@K-D
 2609@2@po %@n@a «wink», a specific instance.@@
 2610@1@@1a@B is a «Mexican locality», a place where Mexicans live.@@B-
@@ -6467,7 +6467,7 @@
 3416@2@@n@a «heliotherapist».@@
 3416@3@po %@n@an instance of «heliotherapy».@@
 3417@1@@1n@B is some «helium», element 2 (He).@@B-
-3418@1@@1a@B is a «Greek» word/speechsound/expression, the Greek language.@@B-
+3418@1@@1n@B is a «Greek» word/speechsound/expression, the Greek language.@@B-
 3419@1@@1a@B is a «Greek» place/territory, a region inhabited by Greeks.@@B-
 3420@1@@1n@B is a «Greek» (person).@@B-
 3421@1@@1a@B is «Greek», cultural aspect as custom/artform/artifact.@@B-
@@ -10874,7 +10874,7 @@
 5824@1@@af@a combining form of {nedza}, «next».@@
 5825@1@@2v@V is «just»/«immediately»+«after» B.@@V-B
 5825@2@@a@«following».@@
-5826@1@@1a@B is the «Dutch» language.@@B-
+5826@1@@1n@B is the «Dutch» language.@@B-
 5827@1@@1a@B is a «Dutch» place/territory, a region inhabited by Dutch.@@B-
 5828@1@@1a@B is a «Dutch» (person).@@B-
 5829@1@@2n@B is «adjacent»/«contiguous»/«next door neighbour»/«neighbor» of B.@@B-B
@@ -13419,7 +13419,7 @@
 7164@1@@af@a combining form of {proju}, «produce».@@
 7165@1@@3n@B is «output form»/«product form», the form in which the product P of process V is manifested.@@B-PV
 7166@1@@4n@B is a «program» for/to do P on system F written by K.@@B-PFK
-7167@1@@1a@B is «Prussian» language (dialect).@@B-
+7167@1@@1n@B is «Prussian» language (dialect).@@B-
 7168@1@@1a@B is a «Prussian» place/territory, a region inhabited by Prussians.@@B-
 7169@1@@1a@B is a «Prussian» person.@@B-
 7170@1@@1a@B is an instance of «Prussian» culture.@@B-
@@ -16806,7 +16806,7 @@
 9051@1@@2n@B is an «adoptive father» of D.@@B-D
 9052@1@@2n@B is some «ptyalin» of/from S, a salivary amylase.@@B-S
 9053@1@@3n@B is a «shift key»/«modifier key» selecting value set C on keyboard/system F, default upper case; a key which modifies the action of other keys.@@B-CF
-9054@1@@1a@N is the «Tibetan» language.@@N-
+9054@1@@1n@B is the «Tibetan» language.@@B-
 9055@1@@1a@N is a «Tibetan» place/territory, a region inhabited by Tibetans.@@N-
 9056@1@@1n@B is a «Tibetan» person.@@B-
 9057@1@@1n@N is an element/feature/expression of «Tibetan» culture.@@N-
