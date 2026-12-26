@@ -15055,7 +15055,7 @@
 8096@3@nu %@n@the «components»/«constituents» of a set, q.v.@@
 8097@1@@3v@K «set»/«put»/«place» B at/on D.@@K-BD
 8097@2@fu %@n@a «placing»/«localization» (of ... by ...), pert. to the -ing process.@@
-8098@1@@1n@J is «included» in/a «subset of» (set) F. E.g. mice are included among the rodents.@@F-
+8098@1@@2n@J is «included» in/a «subset of» (set) F. E.g. mice are included among the rodents.@@J-F
 8099@1@@a@«one or none»/at «most one» of ..., abbrev. of {sine}, a quantifying operator.@@
 8099@2@@af@at «most»/«only»/«just» ... of, upper bound marker, prefixed to quantifiers.@@
 8100@1@@i@«thanks»/«thank you»/I am «grateful for»/that, expression of gratitude.@@
