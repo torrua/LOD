@@ -215,7 +215,7 @@
 159@1@@1n@B is an «australopithecoid», similar in form to Australopithecus.@@B-
 160@1@@1a@B is «autistic», suffers from autism.@@B-
 160@2@po %@n@«autism», the condition.@@
-161@1@@l@«alpha», Greek lower case letter, one of pool of symbols.@@
+161@1@@l@«alpha»/(α), Greek lower case letter, one of a pool of symbols.@@
 162@1@@art@«a»/«an», in 'a man ... ' {ba mrenu}, some x is a man'.@@
 162@2@@ph@at «least» one /some ... <, a non designating variable>.@@
 162@3@@p@«anybody»/«anything», as in 'Get anybody'.@@
@@ -499,7 +499,7 @@
 331@2@fu %@n@an «orchestration», an orchestration of something.@@
 331@3@po %@n@an «orchestration», an act of -ing.@@
 332@1@@1n@B is some «benzene», the simplest aromatic hydrocarbon.@@B-
-333@1@@l@«beta», Greek lower case letter, one of a pool of symbols.@@
+333@1@@l@«beta»/(β), Greek lower case letter, one of a pool of symbols.@@
 334@1@@af@a combining form of {berti}, «carry».@@
 335@1@@1n@B is a «Moor», one of a North African people.@@B-
 336@1@@1n@V is «Moorish» culture, of a North African people.@@V-
@@ -1323,7 +1323,7 @@
 803@1@@c@«both» ... and not ... -- one word between mods.@@
 803@2@@c@«but»/«and»+not, bet. modified/fying words, e.g. 'wise but not good, man'.@@
 804@1@@2n@B is a «hundredth» part of F, international prefix.@@B-F
-805@1@@l@«chi», Greek lower case letter, one of a pool of symbols.@@
+805@1@@l@«chi»/(χ), Greek lower case letter, one of a pool of symbols.@@
 806@1@@2v@N «dampen»/«wet»/«moisten» D, nonintentional.@@N-D
 806@2@nu %@a@«wetted», a moistened thing, conv. form.@@
 807@1@@2v@K «cry»/«weep»/«shed tears» over S.@@K-S
@@ -3372,7 +3372,7 @@
 1849@1@@1n@B is a «European» person.@@B-
 1850@1@@1a@B is of «European»/«Caucasian» extraction.@@B-
 1851@1@@1n@N is a «European» culture.@@N-
-1852@1@@l@«epsilon», Greek lower case letter, one of a pool of symbols.@@
+1852@1@@l@«epsilon»/(ε), Greek lower case letter, one of a pool of symbols.@@
 1853@1@@c@«after», conjunction before clauses.@@
 1853@2@@pp@«after», operator before event terms.@@
 1853@3@@va@«will»/«shall» ..., sign of the future tense as in 'I shall be going', 'He will be a man'.@@
@@ -5537,7 +5537,7 @@
 2947@8@nu %@n@a «type», one with recurring instances ....@@
 2947@9@nu %@v@«recur», have recurrent instances ....@@
 2947@10@po nu %@n@a «recurrence», a case of a type -ing.@@
-2948@1@@l@«gamma», Greek lower case letter, one of a pool of symbols.@@
+2948@1@@l@«gamma»/(γ), Greek lower case letter, one of a pool of symbols.@@
 2949@1@@1a@K is «guest kind»/«hospitable», kind to guests.@@K-
 2950@1@@2v@K «receive»/«welcome» (guest) D.@@K-D
 2950@2@po %@n@an instance of «reception», the receiving of guests.@@
@@ -6879,7 +6879,7 @@
 3678@1@@i@Idon't «know»/have no «idea», an expression of ignorance/absence of knowledge/belief.@@
 3679@1@la %@na@the «United» States (the name of the country).@@
 3680@1@Aksfrrd %@na@Oxford «University», as used in names.@@
-3681@1@@l@«iota», Greek lower case letter, one of a pool of symbols.@@
+3681@1@@l@«iota»/(ι), Greek lower case letter, one of a pool of symbols.@@
 3682@1@@p@«who»/«which»/«that» (is), non identifying before phrases.@@
 3683@1@@p@«who»/«which»/«that»/«incidentally» is one of, non restrictive set membership.@@
 3684@1@@af@a combining form of {jaglo}, «angle».@@
@@ -6958,7 +6958,7 @@
 3724@1@@2n@B is a «health club» of F.@@B-F
 3725@1@@2a@N are «wholesome»/«healthful»/«sanitary» conditions for P.@@N-P
 3725@2@lopu %@n@«sanitation», mass property.@@
-3726@1@@l@«xi», Greek lower case letter, one of a pool of symbols.@@
+3726@1@@l@«xi»/(ξ), Greek lower case letter, one of a pool of symbols.@@
 3727@1@@af@a combining form of {djeta}, «debt».@@
 3728@1@@4v@K «borrow» B from D for P.@@K-BDP
 3728@2@@n@«borrower», one who -s.@@
@@ -7718,7 +7718,7 @@
 4109@1@@4n@P is a «question» about B put by S to D.@@P-BSD
 4109@2@fu %@n@a «questioner», one who poses a question.@@
 4109@3@nu %@n@a/the «subject», of a question, conv. form.@@
-4110@1@@l@«kappa», Greek lower case letter, one of a pool of symbols.@@
+4110@1@@l@«kappa»/(κ), Greek lower case letter, one of a pool of symbols.@@
 4111@1@@2a@K is/are «prompt»/«punctual» in doing P.@@K-P
 4111@2@lopu %@n@«promptness»/«punctuality», mass term.@@
 4112@1@@3v@K «spend»/«use» time V for/doing P.@@K-VP
@@ -8937,7 +8937,7 @@
 4793@1@@2n@B is a «lens»/«glass» of camera/apparatus/optical system F.@@B-F
 4793@2@@a@«optical», pert. to lenses.@@
 4793@3@lo %@n@«lenses», mass term.@@
-4794@1@@l@«lambda», Greek lower case letter, one of a pool of symbols.@@
+4794@1@@l@«lambda»/(λ), Greek lower case letter, one of a pool of symbols.@@
 4795@1@@3n@F is an «optical system» of lenses B for function P.@@F-BP
 4795@2@@a@«optical», pert. to optical systems.@@
 4796@1@@af@a combining form of {lelpi}, «level».@@
@@ -9583,7 +9583,7 @@
 5143@1@@2n@B is a/the «duke» of F.@@B-F
 5144@1@@2n@B is a/the «prince» of F.@@B-F
 5145@1@@1n@B is a «cock» (male bird).@@B-
-5146@1@@l@«mu», Greek lower case letter, one of a pool of symbols.@@
+5146@1@@l@«mu»/(μ), Greek lower case letter, one of a pool of symbols.@@
 5147@1@@af@a combining form of {merji}, «marry».@@
 5148@1@@2v@K «propose» marriage to D.@@K-D
 5148@2@po %@n@a marriage «proposal».@@
@@ -11059,7 +11059,7 @@
 5905@2@lopu %@n@«insight», mass property of having ....@@
 5906@1@@2v@K «invert»/«evert»/«turn inside out» B.@@K-B
 5906@2@po %@n@«inversion», an act of turning something inside out.@@
-5907@1@@l@«nu», Greek lower case letter, one of a pool of symbols.@@
+5907@1@@l@«nu»/(ν), Greek lower case letter, one of a pool of symbols.@@
 5908@1@@1n@B is some «neodymium», element 60 (Nd).@@B-
 5909@1@@1a@B is «neolithic», pert. to the new stone age.@@B-
 5910@1@@1n@B is some «neon», element 10 (Ne).@@B-
@@ -11870,7 +11870,7 @@
 6306@4@lopu %@n@«holiness»/«sacredness», mass term for property.@@
 6306@5@po %@n@a «holiness», a spec. state/condition.@@
 6306@6@pu %@n@a «holiness»/«sacredness», a spec. property.@@
-6307@1@@l@«sigma», Greek lower case letter, one of a pool of symbols.@@
+6307@1@@l@«sigma»/(σ), Greek lower case letter, one of a pool of symbols.@@
 6308@1@@1n@B is the «Pope».@@B-
 6309@1@@3n@B is a «holiday» of religion S to commemorate V.@@B-SV
 6310@1@@2n@B is a «shrine» for people/religion/belief system N.@@B-N
@@ -12462,7 +12462,7 @@
 6650@1@@2n@B is an «ovum» from S.@@B-S
 6651@1@@2n@B is an «ovary» from S, an egg producing organ.@@B-S
 6652@1@@1n@B is some «ozone», a triatomic form of «oxygen».@@B-
-6653@1@@l@«omega», greek lower case letter, one of a pool of symbols.@@
+6653@1@@l@«omega»/(ω), Greek lower case letter, one of a pool of symbols.@@
 6654@1@@av@«before», tense operator before predicates.@@
 6654@2@@c@«before», conjunction before clauses.@@
 6654@3@@pp@«before», operator before event terms.@@
@@ -12890,7 +12890,7 @@
 6888@2@@n@a «spur»/«goad»/«point»/«prong»/«tine», any pointed thing, see pointed.@@
 6888@3@nu %@a@«pointed»/«sharp», having a --.@@
 6888@4@pu nu %@n@a «sharpness», as of points, a property.@@
-6889@1@@l@«pi», Greek lower case letter, one of a pool of symbols.@@
+6889@1@@l@«pi»/(π), Greek lower case letter, one of a pool of symbols.@@
 6890@1@@1n@B is a «peptide», a subunit of proteins.@@B-
 6891@1@@af@a combining form of {pernu}, «person».@@
 6892@1@@2v@D «know»(s) person F.@@D-F
@@ -14092,7 +14092,7 @@
 7533@1@@1n@B is some «rhenium», element 75 (Re).@@B-
 7534@1@@3v@K «throw»/«cast»/«hurl»/«pitch» B to/at D.@@K-BD
 7534@2@po %@n@a «cast»/«hurl»/«pitch»/«throw», an act of -ing.@@
-7535@1@@l@«rho», Greek lower case letter, one of a pool of symbols.@@
+7535@1@@l@«rho»/(ρ), Greek lower case letter, one of a pool of symbols.@@
 7536@1@@af@a combining form of {retpi}, «reply».@@
 7537@1@@2v@K «know the answer» to question S.@@K-S
 7538@1@@3v@K «answer» question(s) V posed by S.@@K-VS
@@ -16710,7 +16710,7 @@
 8983@3@po %@n@an instance of «addition» (of a substance to a mixture).@@
 8984@1@@1n@B is a «tent», a transportable fabric shelter.@@B-
 8985@1@@1n@B is a «cape»/«mantle»/«cloak», a formless garment.@@B-
-8986@1@@l@«tau», Greek lower case letter, one of a pool of symbols.@@
+8986@1@@l@«tau»/(τ), Greek lower case letter, one of a pool of symbols.@@
 8987@1@@af@a combining form of {tepli}, «church».@@
 8988@1@@2n@B is a «church»/«temple window» in church/temple F.@@B-F
 8989@1@@3n@B is a «bishop»/«priest»/«cardinal»/«canon» over group F for religion N; any member of a church hierarchy.@@B-FN
@@ -17619,7 +17619,7 @@
 9506@1@@i@I am «sad»/«sympathetic»/«regretful» that ..., an exp. of sympathy/regret.@@
 9506@2@@i@«pardon» (me)/«excuse» (me), said when another must be disturbed.@@
 9506@3@@i@«alas»!/«oh» (dear)/«sorry»/what a «shame»/«pity» ..., an exp. of sympathy/regret.@@
-9507@1@@l@«upsilon», Greek lower case letter, one of a pool of symbols.@@
+9507@1@@l@«upsilon»/(υ), Greek lower case letter, one of a pool of symbols.@@
 9508@1@@av@«nearby»/«there», in the middle distance, loc. op.@@
 9508@2@@c@«near where»/«where», before event clauses.@@
 9508@3@@pp@«near»/«around» ... (a place), before terms/predicates.@@
@@ -17830,7 +17830,7 @@
 9608@1@@2n@B is an «antitoxin» to S.@@B-S
 9609@1@@3v@K «sting» D in/on N, a poisonous jab or bite.@@K-DN
 9609@2@po %@n@a «sting», an event of -ing.@@
-9610@1@@l@«psi», Greek lower case letter, one of a pool of symbols.@@
+9610@1@@l@«psi»/(ψ), Greek lower case letter, one of a pool of symbols.@@
 9611@1@@af@a combining form of {ve}, «nine».@@
 9612@1@@2n@B is a «nine member» subset of set F, a cardinal predicate; e.g. {Da besbo vera.} -- X is a baseball nine; {Da vera lea besbo.} -- X is a nine member group of baseball players.@@
 9613@1@@2n@a/the «ninth» term/member of series ..., an ordinal predicate.@@
@@ -18268,7 +18268,7 @@
 9822@1@@1n@B is a male «zebra».@@B-
 9823@1@@1n@B is a «zebra», non specific term.@@B-
 9824@1@@l@«z», Latin lower case letter, one of a pool of symbols.@@
-9825@1@@l@«zeta», Greek lower case letter, one of a pool of symbols.@@
+9825@1@@l@«zeta»/(ζ), Greek lower case letter, one of a pool of symbols.@@
 9826@1@@2n@B is the 10E-21st «quantity» of F (ISV zepto).@@B-F
 9827@1@@2n@F is 10E21 fold «quantity» of B (ISV zetta).@@F-B
 9828@1@-zi@af@the mark of «Greek» lower case vowel names as in {azi}/{ezi}/{izi}/etc.@@
