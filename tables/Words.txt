@@ -410,7 +410,7 @@
 410@Afx@Affix@@@JCB@1988@7+@bil(ti)@@@
 411@2-Cpx@Predicate@@@APL@1999@7+@bil(ti)+bi(lt)i@beautiful beautiful@@
 412@2-Cpx@Predicate@@@JCB@1990@3.3@bil(ti)+bi(vd)u@beautiful behaviour@@
-413@C-Prim@Predicate@bic@36%@L4@1975@2.4@3/6E militia  | 2/4C bieng | 3/7S militar | 2/7F militaire | 3/8G Militaer@@bicfoskoi | bicfregoi | bicgru | bickri | bicykompi | bicykrisio | bicykunkatca | bicysurgru | bicytcagru | kerbilca | murbilca | pebspubilca@
+413@C-Prim@Predicate@bic@36%@L4@1975@2.4@3/6E militia | 2/4C bieng | 3/7S militar | 2/7F militaire | 3/8G Militaer@@bicfoskoi | bicfregoi | bicgru | bickri | bicykompi | bicykrisio | bicykunkatca | bicysurgru | bicytcagru | kerbilca | murbilca | pebspubilca@
 414@2-Cpx@Predicate@@@RAM@1991@1.5@bil(ti)+ce(nj)a@beautiful become@@
 415@2-Cpx@Predicate@@@RAM@1991@1.5@bil(ti)+cko(zu)@beautiful cause@@
 416@2-Cpx@Predicate@@@JCB/RAM@1988@4.1@bil(ti)+da(nc)i@beautifully designed@@
@@ -7194,7 +7194,7 @@
 7209@2-Cpx@Predicate@@@L4@1975@1.0@pub(li)+cko(zu)@public cause@@
 7210@2-Cpx@Predicate@@@MP@1983@3.1@pub(li)+cu(ts)e@public say@@
 7211@3-Cpx@Predicate@@@JCB/RAM@1991@4.0@pub(li)+don(su)+ve(tc)i@public give event@@
-7212@3-Cpx@Predicate@@@JCB/RAM@1991@2.3@pub(li)+ka(s)f(a)+ta(kn)a@punish talk@@
+7212@3-Cpx@Predicate@@@JCB/RAM@1991@2.3@pub(li)+ka(s)f(a)+ta(kn)a@public punish talk@@
 7213@2-Cpx@Predicate@@@JCB/RAM@1990@3.3@pub(li)+kamki@publicly comic@@
 7214@2-Cpx@Predicate@@@JCB/RAM@1990@3.1@pub(li)+ka(kt)o@public do@@
 7215@2-Cpx@Predicate@@@L4@1975@2.3@pub(li)+la(nd)i@public land@@
@@ -7209,7 +7209,7 @@
 7224@S-Prim@Predicate@@@JCB@1988@7+@ISV@@@
 7225@2-Cpx@Predicate@@@RAM@1988@4.1@pub(li)+sri(te)@public writings@@
 7226@3-Cpx@Predicate@@@JCB/RAM@1988@3.2@pub(li)+sri(te)+fo(rm)a@public writing form@@
-7227@3-Cpx@Predicate@@@RAM@1987@2.7@pub(li)+tra(du)+cu(ts)e@publically true say@@
+7227@3-Cpx@Predicate@@@RAM@1987@2.7@pub(li)+tra(du)+cu(ts)e@publicly true say@@
 7228@3-Cpx@Predicate@@@JCB/RAM@1991@3.9@pub(li)+ve(tc)i+ce(nj)a@public event become@@
 7229@3-Cpx@Predicate@@@RAM@1988@3.2@pub(li)+viz(ka)+le(tc)i@publicly see let (exhibit)@@
 7230@3-Cpx@Predicate@@@FR@1987@3.6@pub(li)+zav(lo)+cu(ts)e@public bad say@@
@@ -7269,7 +7269,7 @@
 7284@Afx@Affix@@@JCB@1988@7+@pur(da)@@@
 7285@3-Cpx@Predicate@@@APL@2000@7+@pur(da)+buk(cu)+tu(rk)a@word book worker@@
 7286@2-Cpx@Predicate@@@L4@1975@7.4@pur(da)+bu(kc)u@word book@@
-7287@2-Cpx@Predicate@@@RAM@1988@4.7@pur(da)+cartu@purt map@@
+7287@2-Cpx@Predicate@@@RAM@1988@4.7@pur(da)+cartu@word map@@
 7288@3-Cpx@Predicate@@@L4@1975@4.4@pur(da)+cla(do)+ma(dz)o@word loud make@@
 7289@C-Prim@Predicate@@42%@L4@1975@1.0@3/3E poor | 2/4C chung@@purcytrida@
 7290@2-Cpx@Predicate@@@APL@1999@7+@purc(u)+y+trida@poor street@@
@@ -7417,7 +7417,7 @@
 7434@2-Cpx@Predicate@@@APL@1999@7+@rar+dja(no)+bu(kc)u@all knowledge book@@
 7435@1-Cpx@Predicate@@@RAM@1988@3.4@rar+djo(ri)@all member@@
 7436@1-Cpx@Predicate@@@RAM@1988@3.4@rar+dza(bi)@all existing@@
-7437@2-Cpx@Predicate@@@JCB@1988@7+@rar+fo(r)m(a)+ve(sl)o@universal form containr@@
+7437@2-Cpx@Predicate@@@JCB@1988@7+@rar+fo(r)m(a)+ve(sl)o@universal form container@@
 7438@1-Cpx@Predicate@@@L4@1975@2.2@rar+ge(nz)a@all agains@@
 7439@1-Cpx@Predicate@@@L4@1975@1.0@rar+ho(rt)o@all hours@@
 7440@Cpd@Struct@@@L4@1975@1.0@ra+ri@@@
@@ -7790,7 +7790,7 @@
 7808@2-Cpx@Predicate@@@L4@1975@4.7@ror+y+ra(nd)e+ma(dz)o@coil make@@
 7809@Afx@Affix@@@JCB@1988@7+@ro(f)s(u)@@@
 7810@Name@Name@@@L4@1975@1.0@R. Rossia@@@
-7811@2-Cpx@Predicate@@@L4@1975@1.6@ro(f)s(u)+vo(ls)i@rough voic@@
+7811@2-Cpx@Predicate@@@L4@1975@1.6@ro(f)s(u)+vo(ls)i@rough voice@@
 7812@Afx@Affix@@@JCB@1988@7+@(b)ro(c)u@@@
 7813@Afx@Affix@@@JCB@1988@7+@(m)roz(a)@@@
 7814@2-Cpx@Predicate@@@L4@1975@4.8@(m)roz(a)+du(rz)o@hammer do@@
@@ -8428,7 +8428,7 @@
 8449@Afx@Affix@@@JCB@1988@7+@so(r)m(e)@@@
 8450@2-Cpx@Predicate@@@L4@1975@4.1@so(r)m(e)+de(tr)a@sister daughter@@
 8451@2-Cpx@Predicate@@@AFL@2000@7+@so(r)m(e)+ku(mc)e@sister reciprocal@@
-8452@2-Cpx@Predicate@@@L4@1975@3.7@so(r)m(e)+su(nh)o@sistere son@@
+8452@2-Cpx@Predicate@@@L4@1975@3.7@so(r)m(e)+su(nh)o@sister son@@
 8453@Afx@Affix@@@JCB@1988@7+@son(da)@@@
 8454@2-Cpx@Predicate@@@L4@1975@1.4@son(da)+cu(ts)e@sound say@@
 8455@C-Prim@Predicate@soa son@29%@L4@1975@1.2@3/3S son ar | 2/3G ton | 3/5E sound@@belsoa | belsonpro | blosonmao | clataksoa | clifaosoa | clifaosonmao | cmabelsonpro | damsoa | ditysonmao | drasoa | drasonpro | dzosoa | gensoa | gudsoa | hansonmao | hatysonpro | hirsonpae | kinblosoa | kunsoa | kunsonpae | kuvlysonpro | ledsoa | muvblosoa | norvolsoa | pifsilsoa | prusysoa | prusysonmao | punfysoa | punfysonbia | rajysonpro | ritysonmao | rolsoa | rorsoa | satysonpro | soirsoa | soirsonpro | soncue | sondandi | sondandyveo | sonmao | sonpla | sonpro | sonrircko | sonrirda | sonrirmao | sonsii | taksoa | taksonkle | volsoa@
@@ -8621,7 +8621,7 @@
 8642@3-Cpx@Predicate@@@JCB@1993@2.6@sto(lo)+gud(bi)+ma(dz)o@remain good make@@
 8643@3-Cpx@Predicate@@@SLR@1995@7+@sto(lo)+her(fa)+ko(rv)a@stay hair curve@@
 8644@4-Cpx@Predicate@@@SLR@1995@7+@sto(lo)+her(fa)+ko(r)v(a)+du(rz)o@stay hair curve do@@
-8645@2-Cpx@Predicate@@@L4@1975@1.0@sto(lo)+ka(tl)i@asting quality@@
+8645@2-Cpx@Predicate@@@L4@1975@1.0@sto(lo)+ka(tl)i@lasting quality@@
 8646@3-Cpx@Predicate@@@L4@1975@1@sto(lo)+ka(tl)i+se(tc)i@stay quality set@@
 8647@2-Cpx@Predicate@@@L4@1975@1.9@sto(lo)+kamda@lasting fight@@
 8648@2-Cpx@Predicate@@@JCB/RAM@1991@4.4@sto(lo)+ke(cr)i@stay sad@@
@@ -9301,7 +9301,7 @@
 9324@Afx@Affix@@@JCB@1988@7+@tri(cu)@@@
 9325@Name@Name@@@JCB@1988@7+@Lin.@@@
 9326@Bor.@Predicate@@@JCB@1988@7+@Lin.@@@
-9327@3-Cpx@Predicate@@@SLR@1995@7+@tri(cu)+bi(ts)a+fi(ld)i@tree(s0 between fields@@
+9327@3-Cpx@Predicate@@@SLR@1995@7+@tri(cu)+bi(ts)a+fi(ld)i@tree(s) between fields@@
 9328@Name@Name@@@JCB@1988@7+@Lin.@@@
 9329@Bor.@Predicate@@@JCB@1988@7+@Lin.@@@
 9330@3-Cpx@Predicate@@@SLR@1995@7+@tri(cu)+cma(lo)+gru(pa)@tree small group@@
@@ -9372,7 +9372,7 @@
 9395@2-Cpx@Predicate@@@JFB@1987@2.5@tse(ro)+raznu@error reason@@
 9396@3-Cpx@Predicate@@@JCB/RAM@1987@2.5@tse(ro)+raz(nu)+to(gr)i@error reason agree@@
 9397@C-Prim@Predicate@tse@56%@L4@1975@1.8@2/2E err | 3/3C tso | 2/2S err ar | 2/4F erreur@@goztsefui | kamtsefui | negnurtse | noirtsetaa | povnurtse | seltsecue | seltsetaa | tsebiu | tsedaspa | tsedastaa | tsedasycue | tseflo | tsefucbiu | tsefucmao | tsefui | tsefuicea | tsefuicko | tsekovgoi | tsekukra | tsenordri | tsenordridou | tsepao | tserazdou | tseraznu | tseraztoi | tsetaa | tseveo@
-9398@2-Cpx@Predicate@@@SLR@1991@7+@tse(ro)+ta(kn)a@others error talk@@
+9398@2-Cpx@Predicate@@@SLR@1991@7+@tse(ro)+ta(kn)a@error talk@@
 9399@2-Cpx@Predicate@@@L4@1975@3.9@tse(ro)+ve(sl)o@error contain@@
 9400@Afx@Affix@@@JCB@1988@7+@tsi(me)@@@
 9401@2-Cpx@Predicate@@@JCB/RAM@1990@3.5@tsi(me)+dupma@crime deceive@@
