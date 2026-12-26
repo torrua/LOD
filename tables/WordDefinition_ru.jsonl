@@ -105,7 +105,7 @@
 {"wid":70,"position":2,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«аллергия», частное состояние повышенной чувствительности к веществу ….","keys":["аллергия"]}
 {"wid":71,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «ализарин», красящее вещество из марены.","keys":["ализарин"]}
 {"wid":72,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «аллофан».","keys":["аллофан"]}
-{"wid":73,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «алюминий», химический элемент 13.","keys":["алюминий"]}
+{"wid":73,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «алюминий», химический элемент 13 (Al).","keys":["алюминий"]}
 {"wid":74,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «щёлочь», основное вещество, противоположное кислоте.","keys":["щёлочь"]}
 {"wid":74,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«щелочной», имеющий щелочную реакцию.","keys":["щелочной"]}
 {"wid":75,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «алкоголь»/«спирт», часто о питьевом этаноле.","keys":["алкоголь","спирт"]}
@@ -172,7 +172,7 @@
 {"wid":126,"position":1,"language":"ru","usage":null,"grammar":"1a","case_tags":"B-","body":"B относится к «арабской культуре».","keys":["арабская культура"]}
 {"wid":127,"position":1,"language":"ru","usage":"lao %","grammar":"na","case_tags":null,"body":"«археоптерикс» (Archaeopteryx), ископаемая птица юрского периода.","keys":["археоптерикс"]}
 {"wid":128,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «серебро», химический элемент 47 (Ag).","keys":["серебро"]}
-{"wid":129,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «аргон», химический элемент 18, инертный газ.","keys":["аргон"]}
+{"wid":129,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «аргон», химический элемент 18 (Ar), инертный газ.","keys":["аргон"]}
 {"wid":130,"position":1,"language":"ru","usage":null,"grammar":"2a","case_tags":"G-J","body":"G более «серебристый», похожий на серебро, чем J.","keys":["серебристый"]}
 {"wid":130,"position":2,"language":"ru","usage":"pu %","grammar":"n","case_tags":null,"body":"«серебристость», частное свойство.","keys":["серебристость"]}
 {"wid":131,"position":1,"language":"ru","usage":null,"grammar":"2a","case_tags":"G-J","body":"G более «серебристый»/серебряного цвета, чем J.","keys":["серебристый"]}
@@ -1240,7 +1240,7 @@
 {"wid":746,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «печатный станок» (старинный, с подвижным набором).","keys":["печатный станок"]}
 {"wid":747,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {carbo} «углерод».","keys":["углерод"]}
 {"wid":748,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «углерод», химический элемент 6 (C).","keys":["углерод"]}
-{"wid":748,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«углеродный», относящийся к элементу 6.","keys":["углеродный"]}
+{"wid":748,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«углеродный», относящийся к элементу 6 (C).","keys":["углеродный"]}
 {"wid":748,"position":3,"language":"ru","usage":"% dioksidi","grammar":"ph","case_tags":null,"body":"«углекислый газ» (диоксид углерода).","keys":["углекислый газ","диоксид углерода"]}
 {"wid":749,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «углевод», соединение углерода, водорода и кислорода.","keys":["углевод"]}
 {"wid":750,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-S","body":"B — «карбонат» вещества S.","keys":["карбонат"]}
@@ -1867,7 +1867,7 @@
 {"wid":1085,"position":6,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«жизнь», частное состояние быть живым.","keys":["жизнь"]}
 {"wid":1085,"position":7,"language":"ru","usage":"pu %","grammar":"n","case_tags":null,"body":"«жизнь», свойство быть живым.","keys":["жизнь"]}
 {"wid":1086,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {cloro} «хлор».","keys":["хлор"]}
-{"wid":1087,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «хлор», элемент 17.","keys":["хлор"]}
+{"wid":1087,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «хлор», химический элемент 17 (Cl).","keys":["хлор"]}
 {"wid":1088,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «хлорофилл», светопоглощающее вещество растений.","keys":["хлорофилл"]}
 {"wid":1089,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {cluva} «любить».","keys":["любить"]}
 {"wid":1090,"position":1,"language":"ru","usage":null,"grammar":"3a","case_tags":"K-DV","body":"K «ласков»/«нежен» с D в своих поступках V.","keys":["ласковый","нежный"]}
@@ -9550,7 +9550,7 @@
 {"wid":5130,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"N-","body":"N — факт, закон или принцип, касающийся «рынка».","keys":["рынок"]}
 {"wid":5130,"position":2,"language":"ru","usage":"lo %","grammar":"n","case_tags":null,"body":"«наука о рынке» / «маркетинговая наука».","keys":["наука о рынке","маркетинговая наука"]}
 {"wid":5131,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"K-D","body":"K — «любовник» / «возлюбленный» / «парень» D.","keys":["любовник","возлюбленный","парень"]}
-{"wid":5132,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «менделевий», химический элемент 101 (Mv).","keys":["менделевий"]}
+{"wid":5132,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «менделевий», химический элемент 101 (Md).","keys":["менделевий"]}
 {"wid":5133,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-F","body":"B — «самец»/«мужчина», особь мужского пола вида F.","keys":["самец","мужчина"]}
 {"wid":5133,"position":2,"language":"ru","usage":null,"grammar":"a","case_tags":null,"body":"«мужской», относящийся к самцам или мужчинам.","keys":["мужской"]}
 {"wid":5133,"position":3,"language":"ru","usage":"lopu %","grammar":"n","case_tags":null,"body":"«мужественность»/«принадлежность к мужскому полу», собирательное название свойств.","keys":["мужественность","мужской"]}
@@ -11385,7 +11385,7 @@
 {"wid":6085,"position":7,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«аккуратность»/«порядок», частное состояние аккуратности.","keys":["аккуратность","порядок"]}
 {"wid":6085,"position":8,"language":"ru","usage":"po no %","grammar":"n","case_tags":null,"body":"состояние «беспорядка».","keys":["беспорядок"]}
 {"wid":6085,"position":9,"language":"ru","usage":"pu %","grammar":"n","case_tags":null,"body":"«аккуратность»/«упорядоченность», частное свойство.","keys":["аккуратность","упорядоченность"]}
-{"wid":6086,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — некоторое количество «азота», элемент 7.","keys":["азот"]}
+{"wid":6086,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «азот», химический элемент 7 (N).","keys":["азот"]}
 {"wid":6087,"position":1,"language":"ru","usage":null,"grammar":"2n","case_tags":"B-D","body":"B — «нитрат» D, соль азотной кислоты.","keys":["нитрат"]}
 {"wid":6088,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"K-B","body":"K «упорядочивает» / «расставляет» / «приводит в порядок» / «убирает» B.","keys":["упорядочивать","расставлять","приводить в порядок","убирать"]}
 {"wid":6088,"position":2,"language":"ru","usage":null,"grammar":"n","case_tags":null,"body":"«устроитель» / «организатор», тот, кто приводит в порядок.","keys":["устроитель","организатор"]}
@@ -16202,7 +16202,7 @@
 {"wid":8714,"position":2,"language":"ru","usage":"po %","grammar":"n","case_tags":null,"body":"«увеличение»/«расширение», действие или процесс, от глагола увеличиваться/расширяться.","keys":["увеличение","расширение"]}
 {"wid":8715,"position":1,"language":"ru","usage":null,"grammar":"2v","case_tags":"N-D","body":"N «раздувает»/«вызывает набухание» D (непреднамеренно), напр. «Влага раздувает сушёный горох».","keys":["раздувать","набухание"]}
 {"wid":8716,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «сульфаниламид», лекарственное средство.","keys":["сульфаниламид"]}
-{"wid":8717,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «сера», элемент 16.","keys":["сера"]}
+{"wid":8717,"position":1,"language":"ru","usage":null,"grammar":"1n","case_tags":"B-","body":"B — «сера», химический элемент 16 (S).","keys":["сера"]}
 {"wid":8718,"position":1,"language":"ru","usage":null,"grammar":"3v","case_tags":"K-DV","body":"K «увеличивает»/«раздувает» D посредством V (преднамеренно), напр. «Хирург увеличил ей грудь».","keys":["увеличивать","раздувать"]}
 {"wid":8719,"position":1,"language":"ru","usage":null,"grammar":"af","case_tags":null,"body":"словообразовательный элемент от {sumji} «сумма».","keys":["сумма"]}
 {"wid":8720,"position":1,"language":"ru","usage":null,"grammar":"3v","case_tags":"K-PS","body":"K «суммирует» P из (мн. ч.) множества S.","keys":["суммировать"]}

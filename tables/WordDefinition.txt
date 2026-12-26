@@ -105,7 +105,7 @@
 70@2@po %@n@«allergy», a specific condition of being allergic to substance ....@@
 71@1@@1n@B is some «alizarin», a colouring matter from madder.@@B-
 72@1@@1n@B is some «allophane».@@B-
-73@1@@1n@B is some «aluminum»/«aluminium», element 13.@@B-
+73@1@@1n@B is some «aluminum»/«aluminium», element 13 (Al).@@B-
 74@1@@1n@B is an «alkali», a basic substance, the opposite of acid.@@B-
 74@2@@a@«alkaline», having a basic reaction.@@
 75@1@@1n@B is an «alcohol», often used for ethanol, the beverage alcohol.@@B-
@@ -172,7 +172,7 @@
 126@1@@1a@B pertains to the «Arab» culture.@@B-
 127@1@lao %@na@«Archaeopteryx», a fossil Jurassic bird.@@
 128@1@@1n@B is some «silver», element 47 (Ag).@@B-
-129@1@@1n@B is some «argon», element 18, an inert gas.@@B-
+129@1@@1n@B is some «argon», element 18 (Ar), an inert gas.@@B-
 130@1@@2a@G is more «silvery», silver like than J.@@G-J
 130@2@pu %@n@a «silveriness», a spec. property.@@
 131@1@@2a@G is more «silvery»/silver colored than J.@@G-J
@@ -1240,7 +1240,7 @@
 746@1@@1n@B is a «printing press», of the old fashioned kind, with movable type.@@B-
 747@1@@af@a combining form of {carbo}, «carbon».@@
 748@1@@1n@B is some «carbon», element 6 (C).@@B-
-748@2@@a@«carbon», pert. to element 6.@@
+748@2@@a@«carbon», pert. to element 6 (C).@@
 748@3@% dioksidi@ph@«carbon dioxide».@@
 749@1@@1n@B is a «carbohydrate», a cpd. of carbon, hydrogen, and oxygen.@@B-
 750@1@@2n@B is a «carbonate» of S.@@B-S
@@ -1877,7 +1877,7 @@
 1085@6@po %@n@a «life», a spec. state of being alive.@@
 1085@7@pu %@n@some «life», a property of being alive.@@
 1086@1@@af@a combining form of {cloro}, «chlorine».@@
-1087@1@@1n@B is some «chlorine», element 17.@@B-
+1087@1@@1n@B is some «chlorine», element 17 (Cl).@@B-
 1088@1@@1n@B is some «chlorophyll», plant solar receptor material.@@B-
 1089@1@@af@a combining form of {cluva}, «love».@@
 1090@1@@3a@K is «affectionate» toward D in ways/by doing V.@@K-DV
@@ -9563,7 +9563,7 @@
 5130@1@@1n@N is a fact/law/principle about «market»(s).@@N-
 5130@2@lo %@n@«market science».@@
 5131@1@@2n@K is the «lover»/«boyfriend» of D.@@K-D
-5132@1@@1n@B is some «mendelevium», element 101, (Mv).@@B-
+5132@1@@1n@B is some «mendelevium», element 101 (Md).@@B-
 5133@1@@2n@B is a «male» of species F.@@B-F
 5133@2@@a@«male»/«masculine», pert. to males.@@
 5133@3@lopu %@n@«maleness», mass term of properties.@@
@@ -11410,7 +11410,7 @@
 6085@7@po %@n@a «neatness»/«order», a spec. state of being neat.@@
 6085@8@po no %@n@a state of «disorder»/«mess».@@
 6085@9@pu %@n@a «neatness»/«orderliness», a spec. property.@@
-6086@1@@1n@B is some «nitrogen», element 7.@@B-
+6086@1@@1n@B is some «nitrogen», element 7 (N).@@B-
 6087@1@@2n@B is a «nitrate» of D, a salt of nitric acid.@@B-D
 6088@1@@2v@K «arrange»/«fix up»/«set in order»/«straighten up» B.@@K-B
 6088@2@@n@an «arranger», one who -s.@@
@@ -16231,7 +16231,7 @@
 8714@2@po %@n@an «enlargement»/«expansion», an act/process of -ing.@@
 8715@1@@2v@N «swell» D, (nonintentional) "Moisture swells dried peas".@@N-D
 8716@1@@1n@B is some «sulfanilamide», a therapeutic drug.@@B-
-8717@1@@1n@B is some «sulfur»/«sulphur», element 16.@@B-
+8717@1@@1n@B is some «sulfur»/«sulphur», element 16 (S).@@B-
 8718@1@@3v@K (make) «swell»/«enlarge» D by V, (intentional) "The surgeon enlarged her breasts".@@K-DV
 8719@1@@af@a combining form of {sumji}, «sum».@@
 8720@1@@3v@K obtains sum/«sum»s P from (pl. set) S.@@K-PS
