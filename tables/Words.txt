@@ -10007,11 +10007,11 @@
 10053@Afx@Affix@@@JCB (?)@1988 (?)@7+?@vi(dr)e@@@
 10054@Afx@Affix@@@JCB (?)@1988 (?)@7+?@vi(dj)u@@@
 10055@Afx@Affix@@@JCB (?)@1988 (?)@7+?@vo(ls)i@@@
-10056@3-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@fur+dji(ne)+fo(rm)a@@@
+10056@3-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@fur+dji(ne)+fo(rm)a@3rd conv. join form@@
 10057@2-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@gi(nr)u+r+pu(rd)a@root word@@
 10058@2-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@pur(da)+kle(si)@word class@@
-10059@3-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@nur+cma(lo)+pu(rd)a@@@
-10060@3-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@nur+tak(na)+fo(rm)a@@@
+10059@3-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@nur+cma(lo)+pu(rd)a@conv. little word@@
+10060@3-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@nur+tak(na)+fo(rm)a@conv. talk form@@
 10061@2-Cpx@Predicate@@@RH@2013@N (grammar vocab project)@pur(da)+tcu(re)@word picture@@
 10062@Bor.@Predicate@@@RH@2014@@Sp. elefante@elephant@@
 10063@Bor.@Predicate@@@RH@2014@@Sp. elefante@elephant@@
@@ -10056,7 +10056,7 @@
 10103@LW@Struct@@@RH@2015@@@@@
 10104@LW@Struct@@@RH@2016@@@@@
 10105@LW@Struct@@@RH@2016@@@@@
-10106@2-Cpx@Predicate@@@UA@2016 (Really older. Omitted about 2000: see nui)@@nu(r)+letci@@@
+10106@2-Cpx@Predicate@@@UA@2016 (Really older. Omitted about 2000: see nui)@@nu(r)+letci@conv. let@@
 10107@Afx@Affix@@@JCB@1988@7+@bus(te)@@@
 10108@Afx@Affix@@@JCB@1988@7+@cli(ka)@@@
 10109@Afx@Affix@@@JCB@1988@7+@(d)ji(t)u@@@
